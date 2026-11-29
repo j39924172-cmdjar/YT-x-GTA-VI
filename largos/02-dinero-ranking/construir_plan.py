@@ -35,7 +35,7 @@ PUESTOS = [
 ]
 CAPITULOS = ["Don't bother", "Pocket money", "Real money", "Get rich", "Keep your money"]
 COLOR_PARTE = {1: "lila", 2: "amarillo", 3: "rosa", 4: "morado"}
-REGLA = ["Jason_Duval_05", "LT05", "Vice_City_24", "Lucia_Caminos_05", "LT29", "Jason_and_Lucia_20", "Vice_City_27"]
+REGLA = ["Jason_Duval_04", "LT05", "Vice_City_24", "Vice_City_15", "LT29", "Vice_City_27", "LT32"]
 FINAL = ["Vice_City_08", "LT32", UE + "01", "Jason_and_Lucia_16", "LT23", "Vice_City_08"]
 
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())

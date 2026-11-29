@@ -207,7 +207,10 @@ def titulo_golpe(fr, c, t):
         return
     fr.alpha_composite(Image.new("RGBA", (W, H), (8, 8, 16, 120)))
     esc = 1 + 1.2 * (1 - M.ease(k / 0.18))
-    t1 = M.texto_img(c["texto"], "Anton-Regular.ttf", 270, "amarillo", 10, "negro", True)
+    t1 = M.texto_img(c["texto"], "Anton-Regular.ttf", c.get("size", 270), "amarillo", 10, "negro", True)
+    if t1.width > W - 140:                     # que el título quepa siempre en pantalla
+        f = (W - 140) / t1.width
+        t1 = t1.resize((int(t1.width * f), int(t1.height * f)), Image.BILINEAR)
     t1 = t1.resize((int(t1.width * esc), int(t1.height * esc)), Image.BILINEAR) if esc != 1 else t1
     fr.alpha_composite(t1, (int(W / 2 - t1.width / 2), int(H * 0.44 - t1.height / 2)))
     b = M.ease((k - 0.25) / 0.25)

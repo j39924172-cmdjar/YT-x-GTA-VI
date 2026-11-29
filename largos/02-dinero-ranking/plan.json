@@ -3001,16 +3001,16 @@
    ]
   },
   {
-   "img": "capturas/Jason_Duval_05.jpg",
+   "img": "capturas/Jason_Duval_04.jpg",
    "desde": 649.16,
    "hasta": 653.76,
    "foco": [
-    0.45,
-    0.55
+    0.5,
+    0.4
    ],
    "foco_fin": [
-    0.39,
-    0.55
+    0.44,
+    0.4
    ],
    "zoom": [
     1.16,
@@ -3045,16 +3045,16 @@
    ]
   },
   {
-   "img": "capturas/Lucia_Caminos_05.jpg",
+   "img": "capturas/Vice_City_15.jpg",
    "desde": 660.56,
    "hasta": 665.16,
    "foco": [
-    0.6,
-    0.5
+    0.4,
+    0.45
    ],
    "foco_fin": [
-    0.54,
-    0.5
+    0.34,
+    0.45
    ],
    "zoom": [
     1.04,
@@ -3072,43 +3072,9 @@
    ]
   },
   {
-   "img": "capturas/Jason_and_Lucia_20.jpg",
+   "img": "capturas/Vice_City_27.jpg",
    "desde": 666.52,
    "hasta": 671.12,
-   "foco": [
-    0.45,
-    0.55
-   ],
-   "foco_fin": [
-    0.39,
-    0.55
-   ],
-   "zoom": [
-    1.04,
-    1.16
-   ]
-  },
-  {
-   "img": "capturas/Vice_City_27.jpg",
-   "desde": 671.12,
-   "hasta": 675.72,
-   "foco": [
-    0.5,
-    0.4
-   ],
-   "foco_fin": [
-    0.56,
-    0.4
-   ],
-   "zoom": [
-    1.16,
-    1.04
-   ]
-  },
-  {
-   "img": "capturas/Jason_Duval_05.jpg",
-   "desde": 675.72,
-   "hasta": 680.32,
    "foco": [
     0.6,
     0.5
@@ -3124,9 +3090,36 @@
   },
   {
    "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 73.85,
+   "desde": 671.12,
+   "hasta": 673.67,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_04.jpg",
+   "desde": 673.67,
+   "hasta": 678.27,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
    "inicio": 11.95,
-   "desde": 680.32,
-   "hasta": 682.52,
+   "desde": 678.27,
+   "hasta": 680.47,
    "zoom": [
     1.0,
     1.0
@@ -3134,8 +3127,8 @@
   },
   {
    "img": "capturas/Vice_City_24.jpg",
-   "desde": 682.52,
-   "hasta": 687.12,
+   "desde": 680.47,
+   "hasta": 685.07,
    "foco": [
     0.45,
     0.55
@@ -3150,16 +3143,16 @@
    ]
   },
   {
-   "img": "capturas/Lucia_Caminos_05.jpg",
-   "desde": 687.12,
-   "hasta": 691.72,
+   "img": "capturas/Vice_City_15.jpg",
+   "desde": 685.07,
+   "hasta": 689.67,
    "foco": [
-    0.5,
-    0.5
+    0.45,
+    0.55
    ],
    "foco_fin": [
-    0.56,
-    0.5
+    0.51,
+    0.55
    ],
    "zoom": [
     1.16,
@@ -3169,51 +3162,17 @@
   {
    "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
    "inicio": 67.12,
-   "desde": 691.72,
-   "hasta": 693.08,
+   "desde": 689.67,
+   "hasta": 691.03,
    "zoom": [
     1.0,
     1.0
    ]
   },
   {
-   "img": "capturas/Jason_and_Lucia_20.jpg",
-   "desde": 693.08,
-   "hasta": 697.68,
-   "foco": [
-    0.6,
-    0.5
-   ],
-   "foco_fin": [
-    0.6599999999999999,
-    0.5
-   ],
-   "zoom": [
-    1.16,
-    1.04
-   ]
-  },
-  {
    "img": "capturas/Vice_City_27.jpg",
-   "desde": 697.68,
-   "hasta": 702.28,
-   "foco": [
-    0.4,
-    0.45
-   ],
-   "foco_fin": [
-    0.34,
-    0.45
-   ],
-   "zoom": [
-    1.04,
-    1.16
-   ]
-  },
-  {
-   "img": "capturas/Jason_Duval_05.jpg",
-   "desde": 702.28,
-   "hasta": 706.88,
+   "desde": 691.03,
+   "hasta": 695.63,
    "foco": [
     0.5,
     0.5
@@ -3229,9 +3188,36 @@
   },
   {
    "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 73.85,
+   "desde": 695.63,
+   "hasta": 698.18,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_04.jpg",
+   "desde": 698.18,
+   "hasta": 702.78,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
    "inicio": 11.95,
-   "desde": 706.88,
-   "hasta": 709.08,
+   "desde": 702.78,
+   "hasta": 704.98,
    "zoom": [
     1.0,
     1.0
@@ -3239,7 +3225,7 @@
   },
   {
    "img": "capturas/Vice_City_24.jpg",
-   "desde": 709.08,
+   "desde": 704.98,
    "hasta": 710.22,
    "foco": [
     0.6,
