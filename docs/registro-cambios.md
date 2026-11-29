@@ -1,5 +1,10 @@
 # Registro de cambios (para pasar a la otra sesión de Claude)
 
+## 29/11/2026 · Largo 02 producido con un clic (encargo ri9knsvf2rf8rvptxpzz)
+- «Every Way to Make Money in GTA 6, Ranked» → título recomendado «How Jason Gets Rich in GTA 6: 11 Ways Ranked 💰» (La Bestia 8,2; «Every» no era verdad). Referencia elegida por el equipo: @HyxxGaming «What's the Point of Making Money in GTA 6?» (solo metadatos, vídeo no visto).
+- `largos/02-dinero-ranking/`: 11 puestos verificados en 4 niveles + ranking D-S + la regla del dinero (efectivo, BuckMe, Family Savings). 1.970 palabras, Fenrir (gancho 1,15 y cuerpo 0,76), 12:10, 1080p, −14 LUFS. `construir_plan.py`, `plan.json`, `capitulos.txt`, `publicacion.md`, `miniatura-prompt.md`, `fase1-estilo.md`, `guion.md`.
+- `shorts/montaje_largo.py`: el título de golpe se encoge para caber en pantalla.
+
 ## 22/11/2026 · Largo 01 producido con un clic
 - Regla de Adam: vídeos largos con UN CLIC (el equipo hace todo). Anotado en `docs/prompt-largos.md`, `docs/produccion-largo.md` y `CLAUDE.md`.
 - Nuevo `shorts/voz_larga.py` (Kokoro por párrafos con pausas) y `shorts/montaje_largo.py` (horizontal 1920×1080, contador redondo, pastillas, tarjetas de capítulo y de lista, render en paralelo, .srt, −14 LUFS).
