@@ -327,3 +327,4 @@
 - 29/11 11:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 25, 26, 27).
 - 29/11 14:17 · Fábrica (Ford): Short 25 «What Happens If Jason Robs a Bank in GTA 6? 💸» (Money Tricks #2, La Bestia 10/10; Fenrir, 49,3 s, APTO 10/10, −14,1 LUFS). examen.py: ahora cuenta fuentes con dominios .gg, .how, .io… Cola: 08, 24 y 25.
 - 29/11 14:53 · Preproducción continua: preparado el Short 28 «What Happens If Jason Becomes a Psycho in GTA 6? 💀» (idea 77, La Bestia 10/10). Preproducidos: 06, 26, 27, 28.
+- 29/11 17:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 26, 27, 28).
