@@ -329,3 +329,4 @@
 - 29/11 14:53 · Preproducción continua: preparado el Short 28 «What Happens If Jason Becomes a Psycho in GTA 6? 💀» (idea 77, La Bestia 10/10). Preproducidos: 06, 26, 27, 28.
 - 29/11 17:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 26, 27, 28).
 - 29/11 19:17 · Fábrica (Ford): Short 27 «What Happens If Jason Flips His Car in GTA 6? 🚗» (La Bestia 10/10), 47,3 s, Fenrir, examen APTO 10/10, −14 LUFS. Preproducido 27 → producido; cola: 08, 24, 25, 27.
+- 29/11 20:53 · Preproducción continua: nuevo Short 29 «What Happens If Jason Posts a Selfie in GTA 6? 📱» (idea 79, 🔥 10, La Bestia 10/10); Snapmatic sin publicar confirmado por Beebom, Insider Gaming y GTA Intel. Preproducidos: 06, 26, 28, 29.
