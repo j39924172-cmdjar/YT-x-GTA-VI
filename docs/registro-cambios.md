@@ -325,3 +325,4 @@
 - 29/11 08:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 25, 26, 27).
 - 29/11 09:23 · Investigación diaria: 4 ideas nuevas (77 psicópata y perfil permanente, 78 huracán, 79 apps del móvil, 80 caimán 🟡). Recomendadas: huracán (🔥 8,9) y psicópata (🔥 7,7). Largo nuevo: el Perfil Criminal explicado. X: sin publicaciones nuevas.
 - 29/11 11:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 25, 26, 27).
+- 29/11 14:17 · Fábrica (Ford): Short 25 «What Happens If Jason Robs a Bank in GTA 6? 💸» (Money Tricks #2, La Bestia 10/10; Fenrir, 49,3 s, APTO 10/10, −14,1 LUFS). examen.py: ahora cuenta fuentes con dominios .gg, .how, .io… Cola: 08, 24 y 25.

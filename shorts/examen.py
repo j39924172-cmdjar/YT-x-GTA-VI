@@ -114,7 +114,7 @@ class Examen:
                "Explica de dónde sale la idea o qué se descartó", aviso=True)
 
         # Nobita · verificación y derechos
-        urls = set(re.findall(r"(?:https?://)?(?:www\.)?[a-z0-9-]+\.(?:com|org|gov|net|co\.uk)[/\w.-]*", self.inv))
+        urls = set(re.findall(r"https?://(?:www\.)?[a-z0-9.-]+\.[a-z]{2,}[/\w.%-]*", self.inv)) | set(re.findall(r"(?:www\.)?[a-z0-9-]+\.(?:com|org|gov|net|co\.uk)[/\w.-]*", self.inv))
         self.r("nobita", len(urls) >= 1 and ("rockstargames.com" in self.inv or len(urls) >= 2), "Datos con fuente (Rockstar o 2 medios)", f"{len(urls)} fuentes")
         citas = re.findall(r"[\"“][^\"”]{15,}[\"”]", self.inv)
         self.r("nobita", len(citas) >= 3, "Al menos 3 citas literales en investigacion.md", f"{len(citas)} citas")

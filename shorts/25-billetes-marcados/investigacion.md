@@ -1,5 +1,5 @@
 # 25 · What Happens If Jason Robs a Bank in GTA 6? — investigación (Jarvis + Nobita)
-Estado: preproducción (27/11/2026, preproducción continua). Idea 64 del banco (recomendada el 26/11, 🔥 8,6). Serie Money Tricks #2 (el #1, Short 21, +559 en 6 h). 📡 radar «gta 6 how to rob bank», «how to open bank vault». 40-60 s. Sin spoilers de misiones.
+Estado: **producido** (29/11/2026, fábrica automática de Ford; voz Fenrir; título de La Bestia 10/10). Idea 64 del banco. Serie Money Tricks #2.
 
 ## Datos verificados (2 medios o más)
 1. **Los billetes de bancos y prestamistas salen marcados: no se pueden gastar, hay que llevarlos a un perista.**
