@@ -1,5 +1,5 @@
 # 27 · What Happens If Jason Flips His Car in GTA 6? — investigación (Jarvis + Nobita)
-Estado: preproducción (28/11/2026, preproducción continua). Idea 74 del banco (recomendada el 28/11, 🔥 9,2, La Bestia 10/10). Serie What Happens If #4 / cierra con Car Tricks. Referente: «5 Things I Didn't Know In GTA 6» (2,4 M). 40-60 s.
+Estado: producido (29/11/2026, fábrica de Ford; preproducido el 28/11). Idea 74 del banco (recomendada el 28/11, 🔥 9,2, La Bestia 10/10). Serie What Happens If #4 / cierra con Car Tricks. Referente: «5 Things I Didn't Know In GTA 6» (2,4 M). 40-60 s.
 
 ## Datos verificados (2 medios o más)
 1. **Si vuelcas el coche, puedes darle la vuelta tú mismo; el juego no lo explica.**
