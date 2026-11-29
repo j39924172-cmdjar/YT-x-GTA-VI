@@ -324,3 +324,4 @@
 - 28/11 20:53 · Preproducción continua: preparado el Short 27 «What Happens If Jason Flips His Car in GTA 6? 🚗» (idea 74, La Bestia 10/10; Scooter Bros con 3 fuentes). Preproducidos: 06, 25, 26, 27.
 - 29/11 08:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 25, 26, 27).
 - 29/11 09:23 · Investigación diaria: 4 ideas nuevas (77 psicópata y perfil permanente, 78 huracán, 79 apps del móvil, 80 caimán 🟡). Recomendadas: huracán (🔥 8,9) y psicópata (🔥 7,7). Largo nuevo: el Perfil Criminal explicado. X: sin publicaciones nuevas.
+- 29/11 11:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 25, 26, 27).
