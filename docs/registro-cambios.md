@@ -337,3 +337,4 @@
 - 29/11 20:53 · Preproducción continua: nuevo Short 29 «What Happens If Jason Posts a Selfie in GTA 6? 📱» (idea 79, 🔥 10, La Bestia 10/10); Snapmatic sin publicar confirmado por Beebom, Insider Gaming y GTA Intel. Preproducidos: 06, 26, 28, 29.
 - 30/11 08:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 26, 28, 29; ninguno con 🔥 < 3).
 - 30/11 09:23 · Investigación diaria: ideas 81-85 (sin blanca, Key Cloner = Car Tricks #6, cajas fuertes, almacén de Hamlet y largo «robar coches»). Recomendadas: «What Happens If Jason Is Too Broke» y «This GTA 6 Character Knows He's in a Video Game». En X: bulo de los clones y PC con archivos filtrados (evitar); huevos de pascua con mejoras de estadísticas y portal sin confirmar (🟡).
+- 30/11 11:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 26, 28, 29; 🔥 entre 6,9 y 8,7).
