@@ -341,3 +341,4 @@
 - 30/11 13:21 · Fábrica (Ford): cola llena (08, 24, 25, 27 sin subir); no produce.
 - 30/11 14:53 · Preproducción continua: sin cambios (4 preproducidos).
 - 30/11 17:53 · Preproducción continua: sin cambios (4 preproducidos).
+- 30/11 19:18 · Fábrica (Ford): cola llena; no produce.
