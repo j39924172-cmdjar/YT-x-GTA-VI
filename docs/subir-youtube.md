@@ -11,7 +11,8 @@ Petición de Adam (30/11-01/12/2026): «a partir de ahora tú me subas los víde
 
 ## Reglas
 - Se sube en **privado** con título, descripción, etiquetas, categoría Juegos, inglés, «Hecho para niños: No», «Contenido alterado: No».
-- Después se **programa** (`publishAt`): un Short por noche a las 00:30 de Madrid; el largo con al menos 6 h de separación.
+- Después se **programa** (`publishAt`) cada Short: uno por noche a las 00:30 de Madrid.
+- **Vídeos largos: NO se programan** (regla de Adam, 01/12/2026). Se quedan en privado sin fecha, como borrador, para que Adam ponga la miniatura hecha con el prompt de ChatGPT y lo publique él.
 - ⚠️ Mientras Google no audite la app, YouTube puede dejar los vídeos de la API bloqueados en privado aunque estén programados. Se comprueba tras la primera hora programada; si siguen privados, Adam los pasa a Público en YouTube Studio (1 toque).
 - No se puede: fijar comentarios ni subir subtítulos (el permiso «youtube» del modo TV no lo cubre). El comentario fijado lo pone Adam (texto en «Listo para subir»).
 
