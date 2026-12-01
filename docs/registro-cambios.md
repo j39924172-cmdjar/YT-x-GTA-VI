@@ -345,3 +345,4 @@
 - 30/11 20:53 · Preproducción continua: sin cambios (4 preproducidos).
 - 01/12 · YouTube: el equipo ya sube los vídeos con la API oficial (permiso OAuth de Adam, sin contraseña). Subidos y programados: Short 27 (mié 2/12 00:30), 25 (jue 3/12 00:30), largo 02 (jue 3/12 18:00), 24 (vie 4/12 00:30) y 08 (sáb 5/12 00:30), hora de Madrid. Herramienta shorts/subir_youtube.py, guía docs/subir-youtube.md, registro docs/subidas.json. Credenciales solo en el contenedor.
 - 01/12 · Regla de Adam: los vídeos largos se suben en privado SIN programar (borrador) para que Adam ponga la miniatura. Largo 02 desprogramado.
+- 01/12 08:53 · Preproducción continua: sin cambios (4 preproducidos).
