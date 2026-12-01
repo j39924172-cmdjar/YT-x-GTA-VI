@@ -351,3 +351,4 @@
 - 01/12 · Adam: los largos se quedan en borrador (él pone la miniatura y publica a las 18:00). El largo 02 ocupa el hueco del miércoles 2/12.
 - 01/12 · Adam: el largo nunca se publica ni se programa (queda en borradores de YouTube) y el prompt de miniatura se le pega en el chat. Ford actualizado.
 - 01/12 · Oficina v29: panel nuevo «📅 Calendario de publicación» (estado/calendario, lo genera shorts/calendario.py oficina) y «Listo para subir» explica que el equipo sube solo. Agenda del equipo actualizada con el trabajo real del calendario. 80/80 pruebas.
+- 01/12 11:53 · Preproducción continua: sin cambios (4 preproducidos).
