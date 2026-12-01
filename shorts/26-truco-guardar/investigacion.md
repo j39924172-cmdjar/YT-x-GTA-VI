@@ -1,5 +1,5 @@
 # 26 · What Happens If Jason Uses a Cheat in GTA 6? — investigación (Jarvis + Nobita)
-Estado: preproducción (28/11/2026, preproducción continua). Idea 73 del banco (nueva el 28/11, 🔥 8,1, La Bestia 10/10). Referente: Short viral «Important GTA 6 Tip: SAVE YOUR GAME!» (742 mil). Serie What Happens If #3. Enlaza con el Short 11 (truco de 250.000 $). 40-60 s.
+Estado: producido (01/12/2026, fábrica de Ford; preproducido el 28/11). Idea 73 del banco (nueva el 28/11, 🔥 8,1, La Bestia 10/10). Referente: Short viral «Important GTA 6 Tip: SAVE YOUR GAME!» (742 mil). Serie What Happens If #3. Enlaza con el Short 11 (truco de 250.000 $). 40-60 s.
 
 ## Datos verificados (2 medios o más)
 1. **Hay 15 huecos de guardado manual y un único autoguardado que se sobrescribe cada vez.**
