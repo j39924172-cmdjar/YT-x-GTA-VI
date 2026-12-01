@@ -357,3 +357,4 @@
 - 01/12 18:45 · ✅ El Short 27 se publicó solo a las 18:30 con la programación de la API (público). Calendario de la oficina actualizado.
 - 01/12 17:53 · Preproducción continua: sin cambios (4 preproducidos).
 - 01/12 19:18 · Fábrica (Ford): Short 26 «What Happens If Jason Uses a Cheat in GTA 6? 💀» (10/10), 48,6 s, APTO 9,8, −14 LUFS. Subido y programado: vie 4/12 18:30 (https://youtu.be/XEZNX_R8VJU).
+- 01/12 20:53 · Preproducción continua: nuevo Short 30 «What Happens If Jason Steals a Car Without Keys? 🔑» (Car Tricks #6, idea 82, La Bestia 10/10). Preproducidos: 06, 28, 29, 30.
