@@ -240,6 +240,13 @@
   .fmt-rank { display: flex; flex-wrap: wrap; gap: 6px; }
   .addref { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
   .addref input { flex: 1 1 240px; min-width: 0; }
+  .cal { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .cal li { display: grid; grid-template-columns: 92px 46px minmax(0, 1fr); gap: 8px; font-size: 13px; align-items: baseline; padding: 6px 8px; border-radius: 8px; background: color-mix(in srgb, var(--ink) 4%, transparent); }
+  .cal .f { font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); }
+  .cal .t { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; color: var(--pink); }
+  .cal .t.largo { color: var(--sun); }
+  .cal li.libre { opacity: .6; }
+  .cal small { display: block; color: var(--muted); font-size: 11.5px; }
   .charla { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
   .charla li { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; font-size: 13px; align-items: baseline; }
   .charla .f { font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); }
@@ -441,9 +448,15 @@
         </div>
       </section>
 
+      <section class="panel" id="calendario" aria-labelledby="hCal">
+        <div class="ph"><h2 id="hCal">📅 Calendario de publicación</h2><span class="chip" id="calChip">sin datos todavía</span></div>
+        <p class="note" id="calNota">L-M-J-V-S: 2 Shorts (00:30 y 18:30) · X y D: 1 vídeo largo (en borradores: Adam pone la miniatura y lo publica). Ford lo produce y lo sube a YouTube solo.</p>
+        <ul class="cal" id="calLista"><li class="muted">El equipo cargará aquí la semana en la próxima subida.</li></ul>
+      </section>
+
       <section class="panel" id="subir" aria-labelledby="hSubir">
         <div class="ph"><h2 id="hSubir">Listo para subir</h2><span class="chip" id="subirChip">nada pendiente</span></div>
-        <p class="note" id="subirHora">Mejor hora: de 00:00 a 03:00 (España).</p>
+        <p class="note" id="subirHora">El equipo los sube y programa solo en YouTube (ver 📅 Calendario). Aquí tienes los textos y el comentario fijado para ponerlo tú.</p>
         <div class="sube" id="subeLista"><p class="note">Cuando el equipo entregue un Short, aparecerá aquí con su título, descripción y comentario listos para copiar.</p></div>
       </section>
 
@@ -652,7 +665,7 @@
 
   // ================================================================ 3. ESTADO (base de datos de la página)
   let encargos = [], actividad = [];
-  const ESTADO = { inv: null, can: null, equipo: null, agenda: null, tendencias: null, publicar: null, virales: null, referentes: null, charla: null, largos: null };
+  const ESTADO = { inv: null, can: null, equipo: null, agenda: null, tendencias: null, publicar: null, virales: null, referentes: null, charla: null, largos: null, calendario: null };
   let subidos = {}, opiniones = [];
   const ACTIVOS = ["enviado", "en marcha"];
   const actual = () => encargos.find(e => ACTIVOS.includes(e.estado));
@@ -1045,6 +1058,19 @@
     if (L.prompt) $("promptTexto").textContent = L.prompt;
     if (L.prompt_flujo) $("promptFlujo").textContent = L.prompt_flujo;
     $("largosFmt").replaceChildren(...(L.formatos || []).slice(0, 8).map(f => h("span", { class: "chip" }, `${f.sin_partida ? "✅" : "🎮"} ${f.formato} · ${fmtVistas(f.vistas)}`)));
+  }
+  function renderCalendario() {
+    const c = ESTADO.calendario;
+    const items = c && Array.isArray(c.semana) ? c.semana : [];
+    const llenos = items.filter(i => i.ref).length;
+    $("calChip").textContent = items.length ? `${llenos}/${items.length} huecos cubiertos` : "sin datos todavía";
+    $("calChip").className = "chip" + (items.length && llenos === items.length ? " ok" : " sun");
+    if (!items.length) return;
+    $("calLista").replaceChildren(...items.map(i => h("li", { class: i.ref ? "" : "libre" },
+      h("span", { class: "f" }, i.cuando || ""),
+      h("span", { class: "t " + (i.tipo || "") }, i.tipo === "largo" ? "Largo" : "Short"),
+      h("span", {}, i.ref ? (ytOk(i.url) ? h("a", { href: i.url, target: "_blank", rel: "noopener" }, i.titulo || i.ref) : (i.titulo || i.ref)) : "— libre: lo prepara Ford —",
+        h("small", {}, i.estado || "")))));
   }
   function renderCharla() {
     const c = ESTADO.charla;
@@ -1531,6 +1557,7 @@
       db.doc("estado/referentes").onSnapshot(d => { ESTADO.referentes = d.exists ? d.data() : null; renderReferentes(); }, () => {});
       db.doc("estado/largos").onSnapshot(d => { ESTADO.largos = d.exists ? d.data() : null; renderLargos(); renderIdeas(); }, () => {});
       db.doc("estado/charla").onSnapshot(d => { ESTADO.charla = d.exists ? d.data() : null; renderCharla(); }, () => {});
+      db.doc("estado/calendario").onSnapshot(d => { ESTADO.calendario = d.exists ? d.data() : null; renderCalendario(); }, () => {});
       db.doc("estado/publicar").onSnapshot(d => { ESTADO.publicar = d.exists ? d.data() : null; renderSubir(); }, () => {});
       db.collection("subidos").limit(100).onSnapshot(snap => { subidos = Object.fromEntries(snap.docs.map(d => [d.id, d.data()])); renderSubir(); }, () => {});
       db.collection("opiniones").limit(200).onSnapshot(snap => { opiniones = snap.docs.map(d => ({ id: d.id, ...d.data() })); renderSubir(); }, () => {});

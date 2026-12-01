@@ -6,6 +6,7 @@ Horas (Madrid): Shorts a las 00:30 y a las 18:30 (más de 6 h entre ellos; 18:30
 
   python shorts/calendario.py siguiente        # primer hueco libre (fecha, tipo, publishAt en UTC) en las próximas 72 h
   python shorts/calendario.py semana           # huecos de los próximos 7 días y qué hay programado en cada uno
+  python shorts/calendario.py oficina /tmp/cal.json   # JSON para "estado"/"calendario" de la oficina
 
 Los huecos ocupados salen de docs/subidas.json: "programado" (programado en YouTube) o "hueco" (largo en borrador que Adam publica a esa hora).
 """
@@ -69,5 +70,28 @@ def semana() -> None:
         print(f"{DIAS[t.weekday()]:9} {t:%d/%m %H:%M}  {tipo:5}  {occ.get(utc(t), '— libre —')}")
 
 
+def oficina(salida: str = "/tmp/cal.json") -> None:
+    reg = json.loads(REGISTRO.read_text()) if REGISTRO.exists() else []
+    por_hueco = {(x.get("programado") or x.get("hueco")): x for x in reg if x.get("programado") or x.get("hueco")}
+    ahora = datetime.now(timezone.utc)
+    semana = []
+    for t, tipo in huecos(ahora - timedelta(hours=12), 7):
+        if t < ahora - timedelta(hours=12):
+            continue
+        x = por_hueco.get(utc(t))
+        item = {"cuando": f"{DIAS[t.weekday()][:3]} {t:%d/%m %H:%M}", "tipo": tipo, "publishAt": utc(t)}
+        if x:
+            pasado = t <= ahora
+            if x.get("programado"):
+                est = "✅ publicado" if pasado else "⏰ subido y programado"
+            else:
+                est = "📝 en borradores: Adam pone la miniatura y lo publica"
+            item.update({"ref": x["ref"], "titulo": x["titulo"], "url": f"https://www.youtube.com/watch?v={x['video_id']}", "estado": est})
+        semana.append(item)
+    Path(salida).write_text(json.dumps({"ts": int(ahora.timestamp() * 1000), "semana": semana}, ensure_ascii=False))
+    print(f"{sum(1 for i in semana if i.get('ref'))}/{len(semana)} huecos cubiertos → {salida}")
+
+
 if __name__ == "__main__":
-    {"siguiente": siguiente, "semana": semana}[(sys.argv[1:] or ["semana"])[0]]()
+    cmd, *args = sys.argv[1:] or ["semana"]
+    {"siguiente": siguiente, "semana": semana, "oficina": oficina}[cmd](*args)

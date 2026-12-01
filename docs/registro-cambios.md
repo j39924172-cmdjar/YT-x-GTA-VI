@@ -350,3 +350,4 @@
 - 01/12 · Calendario automático (Adam): L-M-J-V-S 2 Shorts (00:30 y 18:30), X y D 1 largo (18:00). Nuevo shorts/calendario.py; subir_youtube.py programa al subir, reprograma y renueva el permiso (permiso). Ford rellena el siguiente hueco y sube solo. Shorts ya subidos recolocados: 27 mar 1/12 18:30, 25 jue 00:30, 24 jue 18:30, 08 vie 00:30.
 - 01/12 · Adam: los largos se quedan en borrador (él pone la miniatura y publica a las 18:00). El largo 02 ocupa el hueco del miércoles 2/12.
 - 01/12 · Adam: el largo nunca se publica ni se programa (queda en borradores de YouTube) y el prompt de miniatura se le pega en el chat. Ford actualizado.
+- 01/12 · Oficina v29: panel nuevo «📅 Calendario de publicación» (estado/calendario, lo genera shorts/calendario.py oficina) y «Listo para subir» explica que el equipo sube solo. Agenda del equipo actualizada con el trabajo real del calendario. 80/80 pruebas.
