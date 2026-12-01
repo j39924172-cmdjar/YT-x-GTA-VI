@@ -353,3 +353,4 @@
 - 01/12 · Oficina v29: panel nuevo «📅 Calendario de publicación» (estado/calendario, lo genera shorts/calendario.py oficina) y «Listo para subir» explica que el equipo sube solo. Agenda del equipo actualizada con el trabajo real del calendario. 80/80 pruebas.
 - 01/12 11:53 · Preproducción continua: sin cambios (4 preproducidos).
 - 01/12 13:19 · Fábrica (Ford): calendario cubierto 72 h; no produce (siguiente hueco: vie 4/12 18:30).
+- 01/12 14:53 · Preproducción continua: sin cambios (4 preproducidos).
