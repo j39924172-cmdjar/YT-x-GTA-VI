@@ -18,7 +18,7 @@ Shorts a las 00:30 y 18:30 de Madrid; largos a las 18:00. Huecos: `python shorts
 - Se sube en **privado** con título, descripción, etiquetas, categoría Juegos, inglés, «Hecho para niños: No», «Contenido alterado: No».
 - Después se **programa** (`publishAt`) cada Short: uno por noche a las 00:30 de Madrid.
 - **Vídeos largos: NO se programan** (regla de Adam, 01/12/2026). Se quedan en privado sin fecha, como borrador, para que Adam ponga la miniatura hecha con el prompt de ChatGPT y lo publique él.
-- ⚠️ Mientras Google no audite la app, YouTube puede dejar los vídeos de la API bloqueados en privado aunque estén programados. Se comprueba tras la primera hora programada; si siguen privados, Adam los pasa a Público en YouTube Studio (1 toque).
+- ✅ Comprobado el 01/12/2026: el Short 27, programado por la API, se publicó solo a las 18:30 (estado «public»). La programación funciona sin que Adam toque nada.
 - No se puede: fijar comentarios ni subir subtítulos (el permiso «youtube» del modo TV no lo cubre). El comentario fijado lo pone Adam (texto en «Listo para subir»).
 
 ## Renovar el permiso

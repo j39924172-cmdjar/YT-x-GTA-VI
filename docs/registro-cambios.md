@@ -354,3 +354,4 @@
 - 01/12 11:53 · Preproducción continua: sin cambios (4 preproducidos).
 - 01/12 13:19 · Fábrica (Ford): calendario cubierto 72 h; no produce (siguiente hueco: vie 4/12 18:30).
 - 01/12 14:53 · Preproducción continua: sin cambios (4 preproducidos).
+- 01/12 18:45 · ✅ El Short 27 se publicó solo a las 18:30 con la programación de la API (público). Calendario de la oficina actualizado.
