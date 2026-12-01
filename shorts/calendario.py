@@ -7,7 +7,7 @@ Horas (Madrid): Shorts a las 00:30 y a las 18:30 (más de 6 h entre ellos; 18:30
   python shorts/calendario.py siguiente        # primer hueco libre (fecha, tipo, publishAt en UTC) en las próximas 72 h
   python shorts/calendario.py semana           # huecos de los próximos 7 días y qué hay programado en cada uno
 
-Los huecos ocupados salen de docs/subidas.json (campo "programado").
+Los huecos ocupados salen de docs/subidas.json: "programado" (programado en YouTube) o "hueco" (largo en borrador que Adam publica a esa hora).
 """
 from __future__ import annotations
 
@@ -38,7 +38,7 @@ def huecos(desde: datetime, dias: int = 7):
 
 def ocupados() -> dict[str, str]:
     reg = json.loads(REGISTRO.read_text()) if REGISTRO.exists() else []
-    return {x["programado"]: x["ref"] for x in reg if x.get("programado")}
+    return {(x.get("programado") or x.get("hueco")): x["ref"] + ("" if x.get("programado") else " (borrador: Adam pone miniatura y publica)") for x in reg if x.get("programado") or x.get("hueco")}
 
 
 def utc(t: datetime) -> str:

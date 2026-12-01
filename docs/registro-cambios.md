@@ -348,3 +348,4 @@
 - 01/12 08:53 · Preproducción continua: sin cambios (4 preproducidos).
 - 01/12 09:24 · Investigación diaria: ideas 86-90 (primera persona quitada por el parche del 30/11, lo que viene después de GTA 6, bulo del PC en Navidad, cámaras acorazadas y largo «todos los golpes a bancos»). Recomendadas: «What Happens After GTA 6?» y «What Happens If Jason Plays in First Person?». Bulos en X: PC el 25/12, retraso al 17/12, PC pirata.
 - 01/12 · Calendario automático (Adam): L-M-J-V-S 2 Shorts (00:30 y 18:30), X y D 1 largo (18:00). Nuevo shorts/calendario.py; subir_youtube.py programa al subir, reprograma y renueva el permiso (permiso). Ford rellena el siguiente hueco y sube solo. Shorts ya subidos recolocados: 27 mar 1/12 18:30, 25 jue 00:30, 24 jue 18:30, 08 vie 00:30.
+- 01/12 · Adam: los largos se quedan en borrador (él pone la miniatura y publica a las 18:00). El largo 02 ocupa el hueco del miércoles 2/12.

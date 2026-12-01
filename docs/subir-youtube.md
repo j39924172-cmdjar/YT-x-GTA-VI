@@ -12,7 +12,7 @@ Petición de Adam (30/11-01/12/2026): «a partir de ahora tú me subas los víde
 ## Calendario (Adam, 01/12/2026)
 Lunes 2 Shorts · Martes 2 Shorts · Miércoles 1 largo · Jueves 2 Shorts · Viernes 2 Shorts · Sábado 2 Shorts · Domingo 1 largo.
 Shorts a las 00:30 y 18:30 de Madrid; largos a las 18:00. Huecos: `python shorts/calendario.py semana`. Lo produce y sube Ford solo (14:17 y 20:17).
-- Largos: PENDIENTE de Adam si se programan solos a las 18:00 o se dejan en borrador para su miniatura (hasta que conteste: borrador + aviso).
+- **Largos: en BORRADOR** (Adam, 01/12/2026). Ford los sube sin programar el día antes de su hueco, marca el hueco en docs/subidas.json (campo "hueco") y avisa a Adam con el prompt de miniatura: Adam la pone y publica a las 18:00.
 
 ## Reglas
 - Se sube en **privado** con título, descripción, etiquetas, categoría Juegos, inglés, «Hecho para niños: No», «Contenido alterado: No».
