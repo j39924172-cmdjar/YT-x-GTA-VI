@@ -9,6 +9,11 @@ Petición de Adam (30/11-01/12/2026): «a partir de ahora tú me subas los víde
 - El token se pide en `https://www.googleapis.com/oauth2/v4/token` (en `oauth2.googleapis.com` el proxy añade otra credencial antigua y Google se queja).
 - Herramienta: `python shorts/subir_youtube.py canal | short NN | largo NN | estado <id>`. Registro en `docs/subidas.json`.
 
+## Calendario (Adam, 01/12/2026)
+Lunes 2 Shorts · Martes 2 Shorts · Miércoles 1 largo · Jueves 2 Shorts · Viernes 2 Shorts · Sábado 2 Shorts · Domingo 1 largo.
+Shorts a las 00:30 y 18:30 de Madrid; largos a las 18:00. Huecos: `python shorts/calendario.py semana`. Lo produce y sube Ford solo (14:17 y 20:17).
+- Largos: PENDIENTE de Adam si se programan solos a las 18:00 o se dejan en borrador para su miniatura (hasta que conteste: borrador + aviso).
+
 ## Reglas
 - Se sube en **privado** con título, descripción, etiquetas, categoría Juegos, inglés, «Hecho para niños: No», «Contenido alterado: No».
 - Después se **programa** (`publishAt`) cada Short: uno por noche a las 00:30 de Madrid.
