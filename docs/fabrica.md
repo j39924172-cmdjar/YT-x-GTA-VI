@@ -1,6 +1,7 @@
 # Fábrica automática — Ford (jefe de fábrica)
 
 > **Desde el 01/12/2026 (Adam): el equipo genera y SUBE solo según el calendario.** Lunes, martes, jueves, viernes y sábado: 2 Shorts (00:30 y 18:30 de Madrid). Miércoles y domingo: 1 vídeo largo (18:00). Ford rellena el primer hueco libre de `python shorts/calendario.py siguiente` y lo programa con `shorts/subir_youtube.py`. Lo de «cola llena» de abajo ya no se aplica: manda el calendario.
+> **Largos (regla fija de Adam, 01/12/2026): NUNCA se publican ni se programan.** Se suben en privado sin fecha (borradores de YouTube) y el prompt de miniatura COMPLETO se pega en el chat, en un bloque de código listo para copiar. Adam hace la miniatura y lo publica él.
 
 Creado el 27/11/2026 a petición de Adam («quiero más, mucho más»). Objetivo: que salgan **2 Shorts al día** sin esperar a que nadie pulse «Producir».
 Motivo (datos del canal): con Shorts nuevos el canal sube ~+2.000 visualizaciones cada 6 h; del 25 al 27/11, sin Shorts nuevos, bajó a +100.
