@@ -7,7 +7,7 @@ Motivo (datos del canal): con Shorts nuevos el canal sube ~+2.000 visualizacione
 Dos veces al día, a las **14:17 y 20:17 hora de Madrid** (antes de la franja de subida de 00:00-03:00 en España). Tarea programada «Fábrica automática (Ford)».
 
 ## Qué hace en cada turno
-1. **Antes de nada, mira la cola:** si en «Listo para subir» (`estado/publicar`) ya hay **4 o más** Shorts sin subir, NO produce (Adam no da abasto): anota «cola llena» en `actividad` y termina.
+1. **Antes de nada, mira la cola:** si en «Listo para subir» (`estado/publicar`) ya hay **4 o más** Shorts sin subir **ni programar** (los que están en `docs/subidas.json` ya están subidos y programados por el equipo desde el 01/12), NO produce (Adam no da abasto): anota «cola llena» en `actividad` y termina.
 2. **Elige** entre los preproducidos (`shorts/*/investigacion.md` con «Estado: preproducción») el de **mayor 🔥** en `estado/tendencias`, que no repita el formato del último Short producido. Si no hay ninguno, toma la idea ✅ del banco con más 🔥 que no tenga carpeta y la preproduce primero.
 3. **Produce** con `docs/produccion-short.md` (pasos 1-8) SIN cambiar sus reglas: historia con giro, 40-60 s, voz **Fenrir gratis** (`shorts/voz_gratis.py`, objetivo ~46 s), nunca créditos de Higgsfield, mayoría de clips oficiales, golpes con giro, examen APTO (0 ✗) y −14 LUFS.
 4. **Títulos (La Bestia):** 3 títulos con lo aprendido de los virales (personaje, 4-8 palabras, 1-2 MAYÚSCULAS, emoji, «What happens if…», aviso o contraste). Nunca un título que el vídeo no cumpla.
