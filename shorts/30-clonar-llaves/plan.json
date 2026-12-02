@@ -1,0 +1,613 @@
+{
+ "voz": "voz.mp3",
+ "palabras": "palabras.json",
+ "salida": "final.mp4",
+ "fuente": "Footage: Rockstar Games",
+ "marca": "VICECITY DAYS TV",
+ "musica": {
+  "bpm": 130,
+  "volumen": 0.3
+ },
+ "palabras_clave": [
+  "Jason",
+  "keys?",
+  "Easy.",
+  "slim",
+  "jim",
+  "out.",
+  "immobilizers.",
+  "start.",
+  "Key",
+  "Cloner.",
+  "phone.",
+  "WAINK",
+  "supercars",
+  "tracker.",
+  "cops",
+  "Follow",
+  "secrets."
+ ],
+ "escenas": [
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 0,
+   "hasta": 1.3,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 39.05,
+   "desde": 1.3,
+   "hasta": 2.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_02.jpg",
+   "desde": 2.6,
+   "hasta": 4.0,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "foco_fin": [
+    0.52,
+    0.5700000000000001
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 26.42,
+   "desde": 4.0,
+   "hasta": 5.3,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 5.3,
+   "hasta": 6.8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.jpg",
+   "desde": 6.8,
+   "hasta": 9.2,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "etiqueta": {
+    "texto": "OLD CAR",
+    "fondo": "amarillo",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.3,
+    "flecha": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 59.95,
+   "desde": 9.2,
+   "hasta": 10.9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 10.9,
+   "hasta": 12.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 33.68,
+   "desde": 12.4,
+   "hasta": 13.7,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 63.22,
+   "desde": 13.7,
+   "hasta": 14.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_01.jpg",
+   "desde": 14.4,
+   "hasta": 16.8,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "foco_fin": [
+    0.52,
+    0.5700000000000001
+   ],
+   "zoom": [
+    1.2,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 55.22,
+   "desde": 16.8,
+   "hasta": 18.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 11.95,
+   "desde": 18.4,
+   "hasta": 20.2,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_01.jpg",
+   "desde": 20.2,
+   "hasta": 22.6,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "foco_fin": [
+    0.52,
+    0.5700000000000001
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "etiqueta": {
+    "texto": "WON'T START",
+    "fondo": "rosa",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.4,
+    "flecha": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "img": "capturas/Jason_Duval_04.jpg",
+   "desde": 22.6,
+   "hasta": 25.0,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.42000000000000004,
+    0.47000000000000003
+   ],
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "etiqueta": {
+    "texto": "KEY CLONER",
+    "fondo": "amarillo",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.5,
+    "flecha": [
+     0.4,
+     0.25
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 35.12,
+   "desde": 25.0,
+   "hasta": 26.3,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 70.5,
+   "desde": 26.3,
+   "hasta": 28.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_18.jpg",
+   "desde": 28.6,
+   "hasta": 31.0,
+   "foco": [
+    0.6,
+    0.45
+   ],
+   "foco_fin": [
+    0.62,
+    0.47000000000000003
+   ],
+   "zoom": [
+    1.15,
+    1.3
+   ],
+   "etiqueta": {
+    "texto": "SCAN FIRST",
+    "fondo": "amarillo",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.4,
+    "flecha": [
+     0.6,
+     0.3
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 27.88,
+   "desde": 31.0,
+   "hasta": 32.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.9,
+   "desde": 32.4,
+   "hasta": 33.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_02.jpg",
+   "desde": 33.6,
+   "hasta": 36.0,
+   "foco": [
+    0.35,
+    0.5
+   ],
+   "foco_fin": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    1.2,
+    1.3
+   ],
+   "etiqueta": {
+    "texto": "ADVANCED TRACKER",
+    "fondo": "rosa",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.5,
+    "flecha": [
+     0.45,
+     0.45
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 39.05,
+   "desde": 36.0,
+   "hasta": 37.3,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 61.2,
+   "desde": 37.3,
+   "hasta": 39.2,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 11.25,
+   "desde": 39.2,
+   "hasta": 40.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 67.12,
+   "desde": 40.6,
+   "hasta": 41.9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 2.72,
+   "desde": 41.9,
+   "hasta": 43.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 43.6,
+   "hasta": 46.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 46.4,
+   "hasta": 49.8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.18,
+    1.05
+   ]
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "titulo",
+   "desde": 0,
+   "hasta": 2.55,
+   "lineas": [
+    [
+     "WHAT IF JASON",
+     "amarillo"
+    ],
+    [
+     "STEALS A CAR",
+     "blanco"
+    ],
+    [
+     "WITH NO KEYS?",
+     "rosa"
+    ]
+   ],
+   "pastilla": "GTA 6"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "IMMOBILIZER",
+   "desde": 17.0,
+   "hasta": 18.3,
+   "color": "amarillo",
+   "giro": false
+  },
+  {
+   "tipo": "golpe",
+   "texto": "KEY CLONER",
+   "desde": 23.0,
+   "hasta": 24.3,
+   "color": "amarillo",
+   "giro": false
+  },
+  {
+   "tipo": "golpe",
+   "texto": "COPS KNOW",
+   "desde": 39.1,
+   "hasta": 40.5,
+   "color": "rosa",
+   "giro": true
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 7.0,
+   "hasta": 14.3,
+   "items": [
+    {
+     "texto": "OLD CAR: SLIM JIM",
+     "fondo": "amarillo",
+     "icono": "ok",
+     "desde": 8.42,
+     "y": 760
+    },
+    {
+     "texto": "SOMEONE INSIDE: PULL",
+     "fondo": "rosa",
+     "color": "blanco",
+     "desde": 11.06,
+     "y": 880
+    }
+   ]
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 24.2,
+   "hasta": 31.5,
+   "items": [
+    {
+     "texto": "CHAPTER 3",
+     "fondo": "rosa",
+     "color": "blanco",
+     "desde": 24.8,
+     "y": 760
+    },
+    {
+     "texto": "ON YOUR PHONE",
+     "fondo": "amarillo",
+     "icono": "ok",
+     "desde": 27.6,
+     "y": 880
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "desde": 46.7,
+   "hasta": 99,
+   "lineas": [
+    "FOLLOW",
+    "FOR MORE GTA 6 SECRETS"
+   ]
+  }
+ ]
+}

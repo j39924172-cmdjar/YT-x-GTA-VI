@@ -1,5 +1,5 @@
 # 30 · What Happens If Jason Steals a Car Without Keys? (Car Tricks #6) — investigación (Jarvis + Nobita)
-Estado: preproducción (01/12/2026, preproducción continua). Idea 82 del banco (🔥 7,4; no recomendada en los 3 últimos días). Radar NUEVO «gta 6 how to get key cloner». Serie Car Tricks #6 (la que más sube). Enlaza con los Shorts 16, 19 (WAINK) y 23 (superdeportivos). 40-60 s.
+Estado: producido (02/12/2026, fábrica de Ford; preproducido el 01/12). Idea 82 del banco (🔥 7,4; no recomendada en los 3 últimos días). Radar NUEVO «gta 6 how to get key cloner». Serie Car Tricks #6 (la que más sube). Enlaza con los Shorts 16, 19 (WAINK) y 23 (superdeportivos). 40-60 s.
 
 ## Datos verificados (2 medios o más) · consulta 30/11-01/12/2026
 1. **No todos los coches se abren igual: los viejos con una ganzúa (slim jim), los ocupados se roban a la fuerza sin herramientas, y los modernos con inmovilizador electrónico necesitan el Key Cloner.**

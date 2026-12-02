@@ -361,3 +361,4 @@
 - 02/12 08:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 28, 29, 30).
 - 02/12 09:24 · Investigación diaria: ideas 91-94 (mapa con zonas guardadas, menú escondido del coche = Car Tricks #7, rumor PC 2027, largo «el futuro de GTA 6») y la idea 86 con un segundo giro (nuevo truco de primera persona). Recomendadas: «Why Did Rockstar Leave Part of Jason's Map Empty?» y «What Happens If Jason Opens His Car Menu?». Bulos: PC el 25/12, retraso al 17/12.
 - 02/12 11:53 · Preproducción continua: sin cambios (4 preproducidos).
+- 02/12 13:18 · Fábrica (Ford): Short 30 «What Happens If Jason Steals a Car Without Keys? 🔑» (Car Tricks #6, 10/10), 50,1 s, APTO 10/10, −14 LUFS. Programado sáb 5/12 00:30 (https://youtu.be/DreXLaa9P8s). Arreglo: la flecha «→» no existe en la fuente de las pastillas; usar «:».
