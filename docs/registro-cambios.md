@@ -365,3 +365,4 @@
 - 02/12 14:53 · Preproducción continua: nuevo Short 31 «What Happens If Jason Robs a Vault in GTA 6? 🏦» (Money Tricks #3, idea 89, La Bestia 10/10). Preproducidos: 06, 28, 29, 31.
 - 02/12 17:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 28, 29, 31).
 - 02/12 19:18 · Fábrica (Ford): Short 29 «What Happens If Jason Posts a Selfie in GTA 6? 📱» (10/10), 49,7 s, APTO 9,8, −14 LUFS. Programado sáb 5/12 18:30 (https://youtu.be/-pSy4xh4g0M).
+- 02/12 20:53 · Preproducción continua: nuevo Short 32 «What Happens If Jason Flies Into a Hurricane in GTA 6? 🌀» (idea 78, La Bestia 10/10, What Happens If #7). Preproducidos: 06, 28, 31, 32.
