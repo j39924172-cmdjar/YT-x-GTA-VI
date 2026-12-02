@@ -1,5 +1,5 @@
 # 29 · What Happens If Jason Posts a Selfie in GTA 6? — investigación (Jarvis + Nobita)
-Estado: preproducción (29/11/2026, preproducción continua). Idea 79 del banco (🔥 10 en el radar con «Every App on Jason's Phone»; no recomendada en los 3 últimos días). La Bestia 10/10. Serie What Happens If #6. Enlaza con los Shorts 19 (WAINK), 21 (BuckMe) y 27 (Scooter Bros). 40-60 s.
+Estado: producido (02/12/2026, fábrica de Ford; preproducido el 29/11). Idea 79 del banco (🔥 10 en el radar con «Every App on Jason's Phone»; no recomendada en los 3 últimos días). La Bestia 10/10. Serie What Happens If #6. Enlaza con los Shorts 19 (WAINK), 21 (BuckMe) y 27 (Scooter Bros). 40-60 s.
 
 ## Datos verificados (2 medios o más)
 1. **El móvil lo hace casi todo: WAINK escanea coches (cerradura, alarma, localizador, valor), Scooter Bros te trae tu coche registrado y BuckMe es el banco.**

@@ -364,3 +364,4 @@
 - 02/12 13:18 · Fábrica (Ford): Short 30 «What Happens If Jason Steals a Car Without Keys? 🔑» (Car Tricks #6, 10/10), 50,1 s, APTO 10/10, −14 LUFS. Programado sáb 5/12 00:30 (https://youtu.be/DreXLaa9P8s). Arreglo: la flecha «→» no existe en la fuente de las pastillas; usar «:».
 - 02/12 14:53 · Preproducción continua: nuevo Short 31 «What Happens If Jason Robs a Vault in GTA 6? 🏦» (Money Tricks #3, idea 89, La Bestia 10/10). Preproducidos: 06, 28, 29, 31.
 - 02/12 17:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 28, 29, 31).
+- 02/12 19:18 · Fábrica (Ford): Short 29 «What Happens If Jason Posts a Selfie in GTA 6? 📱» (10/10), 49,7 s, APTO 9,8, −14 LUFS. Programado sáb 5/12 18:30 (https://youtu.be/-pSy4xh4g0M).
