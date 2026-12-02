@@ -359,3 +359,4 @@
 - 01/12 19:18 · Fábrica (Ford): Short 26 «What Happens If Jason Uses a Cheat in GTA 6? 💀» (10/10), 48,6 s, APTO 9,8, −14 LUFS. Subido y programado: vie 4/12 18:30 (https://youtu.be/XEZNX_R8VJU).
 - 01/12 20:53 · Preproducción continua: nuevo Short 30 «What Happens If Jason Steals a Car Without Keys? 🔑» (Car Tricks #6, idea 82, La Bestia 10/10). Preproducidos: 06, 28, 29, 30.
 - 02/12 08:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 28, 29, 30).
+- 02/12 09:24 · Investigación diaria: ideas 91-94 (mapa con zonas guardadas, menú escondido del coche = Car Tricks #7, rumor PC 2027, largo «el futuro de GTA 6») y la idea 86 con un segundo giro (nuevo truco de primera persona). Recomendadas: «Why Did Rockstar Leave Part of Jason's Map Empty?» y «What Happens If Jason Opens His Car Menu?». Bulos: PC el 25/12, retraso al 17/12.
