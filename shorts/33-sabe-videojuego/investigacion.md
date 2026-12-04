@@ -1,5 +1,5 @@
 # 33 · This GTA 6 Character Knows He's in a Video Game — investigación
-Estado: preproducción (falta voz y montaje). Fecha: 04/12/2026. Origen: idea 50 del banco (✅). Nota 🔥 8,4 (estado/tendencias).
+Estado: producido 04/12 (subido, programado 07/12 18:30) (falta voz y montaje). Fecha: 04/12/2026. Origen: idea 50 del banco (✅). Nota 🔥 8,4 (estado/tendencias).
 
 ## Datos verificados
 1. **Una foto escondida en GTA San Andreas: The Definitive Edition (2021) mostraba una casa con palmeras y un ovni encima; esa misma casa está en GTA 6, en Belville.**
