@@ -366,3 +366,4 @@
 - 02/12 17:53 · Preproducción continua: sin cambios (4 preproducidos: 06, 28, 29, 31).
 - 02/12 19:18 · Fábrica (Ford): Short 29 «What Happens If Jason Posts a Selfie in GTA 6? 📱» (10/10), 49,7 s, APTO 9,8, −14 LUFS. Programado sáb 5/12 18:30 (https://youtu.be/-pSy4xh4g0M).
 - 02/12 20:53 · Preproducción continua: nuevo Short 32 «What Happens If Jason Flies Into a Hurricane in GTA 6? 🌀» (idea 78, La Bestia 10/10, What Happens If #7). Preproducidos: 06, 28, 31, 32.
+- 04/12 · Ford: largo 03 «10 Things GTA 6 Never Tells You About Stealing Cars 🚗» (2.154 palabras, Fenrir, 12:41, 1080p, −14 LUFS) en `largos/03-robar-coches/`. Subido en privado SIN programar (https://youtu.be/Aa6n_RUuR20) para el hueco del dom 06/12 18:00; Adam pone la miniatura (`miniatura-prompt.md`) y publica. Repaso del canal 04/12: 22.217 visualizaciones (+1.347); Shorts 25, 24 y 08 publicados solos.

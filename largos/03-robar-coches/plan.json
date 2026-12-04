@@ -1,0 +1,3486 @@
+{
+ "voz": "voz.mp3",
+ "palabras": "palabras.json",
+ "salida": "VCDT_L03_Stealing_Cars.mp4",
+ "duracion": 762.69,
+ "bpm": 100,
+ "musica": 0.09,
+ "musica_gancho": 0.26,
+ "gancho_hasta": 16.0,
+ "sfx": [
+  [
+   0,
+   "whoosh"
+  ],
+  [
+   2.67,
+   "whoosh"
+  ],
+  [
+   5.17,
+   "whoosh"
+  ],
+  [
+   7.0,
+   "whoosh"
+  ],
+  [
+   7.61,
+   "whoosh"
+  ],
+  [
+   8.85,
+   "whoosh"
+  ],
+  [
+   11.1,
+   "whoosh"
+  ],
+  [
+   11.89,
+   "whoosh"
+  ],
+  [
+   0.05,
+   "golpe"
+  ],
+  [
+   5.22,
+   "golpe"
+  ],
+  [
+   7.66,
+   "golpe"
+  ],
+  [
+   9.0,
+   "golpe"
+  ],
+  [
+   11.99,
+   "golpe"
+  ],
+  [
+   11.94,
+   "subida"
+  ]
+ ],
+ "escenas": [
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_01.jpg",
+   "desde": 0,
+   "hasta": 2.67,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.53,
+    0.5
+   ],
+   "zoom": [
+    1.2,
+    1.02
+   ],
+   "golpe": true,
+   "flash": true
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_01.jpg",
+   "desde": 2.67,
+   "hasta": 5.17,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "foco_fin": [
+    0.53,
+    0.55
+   ],
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "golpe": true,
+   "flash": true
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 5.17,
+   "hasta": 7.0,
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "golpe": true,
+   "flash": true
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 7.0,
+   "hasta": 7.61,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VAPID_BUGGY_03.jpg",
+   "desde": 7.61,
+   "hasta": 8.85,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.53,
+    0.5
+   ],
+   "zoom": [
+    1.18,
+    1.02
+   ],
+   "golpe": true,
+   "flash": true
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.jpg",
+   "desde": 8.85,
+   "hasta": 11.1,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.53,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "golpe": true
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 11.1,
+   "hasta": 11.89,
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "golpe": true,
+   "flash": true
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 11.89,
+   "hasta": 16.0,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.53,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "golpe": true,
+   "flash": true
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_02.jpg",
+   "desde": 16.0,
+   "hasta": 20.6,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_02.jpg",
+   "desde": 20.6,
+   "hasta": 25.05,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_01.jpg",
+   "desde": 25.05,
+   "hasta": 29.65,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 29.65,
+   "hasta": 31.45,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 31.45,
+   "hasta": 36.05,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_01.jpg",
+   "desde": 36.05,
+   "hasta": 40.65,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 26.42,
+   "desde": 40.65,
+   "hasta": 42.01,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_09.jpg",
+   "desde": 42.01,
+   "hasta": 46.61,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_02.jpg",
+   "desde": 46.61,
+   "hasta": 51.21,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_01.jpg",
+   "desde": 51.21,
+   "hasta": 55.81,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 55.81,
+   "hasta": 57.61,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 57.61,
+   "hasta": 62.21,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_01.jpg",
+   "desde": 62.21,
+   "hasta": 66.81,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 26.42,
+   "desde": 66.81,
+   "hasta": 68.17,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_09.jpg",
+   "desde": 68.17,
+   "hasta": 72.77,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_02.jpg",
+   "desde": 72.77,
+   "hasta": 78.71,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_04.jpg",
+   "desde": 78.71,
+   "hasta": 83.31,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 11.95,
+   "desde": 83.31,
+   "hasta": 85.51,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_04.jpg",
+   "desde": 85.51,
+   "hasta": 90.11,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Raul_Bautista_02.jpg",
+   "desde": 90.11,
+   "hasta": 94.71,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_02.jpg",
+   "desde": 94.71,
+   "hasta": 99.31,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 99.31,
+   "hasta": 103.91,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_04.jpg",
+   "desde": 103.91,
+   "hasta": 108.51,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 11.95,
+   "desde": 108.51,
+   "hasta": 110.71,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_04.jpg",
+   "desde": 110.71,
+   "hasta": 115.31,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Raul_Bautista_02.jpg",
+   "desde": 115.31,
+   "hasta": 119.91,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_02.jpg",
+   "desde": 119.91,
+   "hasta": 124.51,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 124.51,
+   "hasta": 129.11,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_04.jpg",
+   "desde": 129.11,
+   "hasta": 131.29,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.jpg",
+   "desde": 131.29,
+   "hasta": 135.89,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VAPID_BUGGY_03.jpg",
+   "desde": 135.89,
+   "hasta": 140.49,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Jason_and_Lucia_19.jpg",
+   "desde": 140.49,
+   "hasta": 145.09,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_03.jpg",
+   "desde": 145.09,
+   "hasta": 149.69,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_02.jpg",
+   "desde": 149.69,
+   "hasta": 154.29,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_03.jpg",
+   "desde": 154.29,
+   "hasta": 158.89,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.jpg",
+   "desde": 158.89,
+   "hasta": 163.49,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VAPID_BUGGY_03.jpg",
+   "desde": 163.49,
+   "hasta": 168.09,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Jason_and_Lucia_19.jpg",
+   "desde": 168.09,
+   "hasta": 172.69,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_03.jpg",
+   "desde": 172.69,
+   "hasta": 177.29,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_02.jpg",
+   "desde": 177.29,
+   "hasta": 181.89,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_03.jpg",
+   "desde": 181.89,
+   "hasta": 186.49,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.jpg",
+   "desde": 186.49,
+   "hasta": 191.09,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VAPID_BUGGY_03.jpg",
+   "desde": 191.09,
+   "hasta": 195.69,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Jason_and_Lucia_19.jpg",
+   "desde": 195.69,
+   "hasta": 200.29,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_03.jpg",
+   "desde": 200.29,
+   "hasta": 204.27,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_02.jpg",
+   "desde": 204.27,
+   "hasta": 208.87,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Raul_Bautista_03.jpg",
+   "desde": 208.87,
+   "hasta": 213.47,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 39.05,
+   "desde": 213.47,
+   "hasta": 214.8,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_04.jpg",
+   "desde": 214.8,
+   "hasta": 219.4,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Port_Gellhorn_03.jpg",
+   "desde": 219.4,
+   "hasta": 224.0,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_04.jpg",
+   "desde": 224.0,
+   "hasta": 228.6,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_02.jpg",
+   "desde": 228.6,
+   "hasta": 233.2,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Raul_Bautista_03.jpg",
+   "desde": 233.2,
+   "hasta": 237.8,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 39.05,
+   "desde": 237.8,
+   "hasta": 239.13,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_04.jpg",
+   "desde": 239.13,
+   "hasta": 243.73,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Port_Gellhorn_03.jpg",
+   "desde": 243.73,
+   "hasta": 248.33,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_04.jpg",
+   "desde": 248.33,
+   "hasta": 252.93,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_02.jpg",
+   "desde": 252.93,
+   "hasta": 255.12,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_01.jpg",
+   "desde": 255.12,
+   "hasta": 260.93,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_19.jpg",
+   "desde": 260.93,
+   "hasta": 265.53,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_06.jpg",
+   "desde": 265.53,
+   "hasta": 270.13,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_06.jpg",
+   "desde": 270.13,
+   "hasta": 274.73,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 274.73,
+   "hasta": 276.56,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Jason_and_Lucia_20.jpg",
+   "desde": 276.56,
+   "hasta": 281.16,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_01.jpg",
+   "desde": 281.16,
+   "hasta": 285.76,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_19.jpg",
+   "desde": 285.76,
+   "hasta": 290.36,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_06.jpg",
+   "desde": 290.36,
+   "hasta": 294.96,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_06.jpg",
+   "desde": 294.96,
+   "hasta": 299.56,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 299.56,
+   "hasta": 301.39,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Jason_and_Lucia_20.jpg",
+   "desde": 301.39,
+   "hasta": 305.99,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_01.jpg",
+   "desde": 305.99,
+   "hasta": 310.59,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_19.jpg",
+   "desde": 310.59,
+   "hasta": 312.97,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_02.jpg",
+   "desde": 312.97,
+   "hasta": 317.57,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 317.57,
+   "hasta": 319.4,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_06.jpg",
+   "desde": 319.4,
+   "hasta": 324.0,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_18.jpg",
+   "desde": 324.0,
+   "hasta": 328.6,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_03.jpg",
+   "desde": 328.6,
+   "hasta": 333.2,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 333.2,
+   "hasta": 336.8,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_02.jpg",
+   "desde": 336.8,
+   "hasta": 341.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 341.4,
+   "hasta": 343.23,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_06.jpg",
+   "desde": 343.23,
+   "hasta": 347.83,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_18.jpg",
+   "desde": 347.83,
+   "hasta": 352.43,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_03.jpg",
+   "desde": 352.43,
+   "hasta": 357.03,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 357.03,
+   "hasta": 360.63,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_02.jpg",
+   "desde": 360.63,
+   "hasta": 362.51,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 362.51,
+   "hasta": 364.34,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_06.jpg",
+   "desde": 364.34,
+   "hasta": 368.94,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VICE_CITY_STYLE_02.jpg",
+   "desde": 368.94,
+   "hasta": 373.54,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_EXCLUSIVE_LOOKS_05.jpg",
+   "desde": 373.54,
+   "hasta": 378.14,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VICE_CITY_STYLE_04.jpg",
+   "desde": 378.14,
+   "hasta": 382.74,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_SARAS_SALON_01.jpg",
+   "desde": 382.74,
+   "hasta": 387.34,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_22.jpg",
+   "desde": 387.34,
+   "hasta": 391.94,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 391.94,
+   "hasta": 393.77,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_06.jpg",
+   "desde": 393.77,
+   "hasta": 398.37,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VICE_CITY_STYLE_02.jpg",
+   "desde": 398.37,
+   "hasta": 402.97,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_EXCLUSIVE_LOOKS_05.jpg",
+   "desde": 402.97,
+   "hasta": 407.57,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VICE_CITY_STYLE_04.jpg",
+   "desde": 407.57,
+   "hasta": 412.17,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_SARAS_SALON_01.jpg",
+   "desde": 412.17,
+   "hasta": 416.77,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_22.jpg",
+   "desde": 416.77,
+   "hasta": 421.37,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 421.37,
+   "hasta": 423.2,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_06.jpg",
+   "desde": 423.2,
+   "hasta": 427.8,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VICE_CITY_STYLE_02.jpg",
+   "desde": 427.8,
+   "hasta": 432.4,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_EXCLUSIVE_LOOKS_05.jpg",
+   "desde": 432.4,
+   "hasta": 436.96,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 436.96,
+   "hasta": 442.65,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Port_Gellhorn_01.jpg",
+   "desde": 442.65,
+   "hasta": 447.25,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_03.jpg",
+   "desde": 447.25,
+   "hasta": 451.85,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Port_Gellhorn_04.jpg",
+   "desde": 451.85,
+   "hasta": 456.45,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_01.jpg",
+   "desde": 456.45,
+   "hasta": 461.05,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_22.jpg",
+   "desde": 461.05,
+   "hasta": 465.65,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Raul_Bautista_01.jpg",
+   "desde": 465.65,
+   "hasta": 470.25,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 470.25,
+   "hasta": 474.85,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Port_Gellhorn_01.jpg",
+   "desde": 474.85,
+   "hasta": 479.45,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_03.jpg",
+   "desde": 479.45,
+   "hasta": 484.05,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Port_Gellhorn_04.jpg",
+   "desde": 484.05,
+   "hasta": 488.65,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_01.jpg",
+   "desde": 488.65,
+   "hasta": 493.25,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_22.jpg",
+   "desde": 493.25,
+   "hasta": 497.67,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_01.jpg",
+   "desde": 497.67,
+   "hasta": 502.27,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_01.jpg",
+   "desde": 502.27,
+   "hasta": 506.87,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 506.87,
+   "hasta": 508.67,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VAPID_BUGGY_01.jpg",
+   "desde": 508.67,
+   "hasta": 513.27,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VAPID_GANADO_RETRO_BUILD_01.jpg",
+   "desde": 513.27,
+   "hasta": 517.87,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 517.87,
+   "hasta": 522.47,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_02.jpg",
+   "desde": 522.47,
+   "hasta": 527.07,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_01.jpg",
+   "desde": 527.07,
+   "hasta": 531.67,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_01.jpg",
+   "desde": 531.67,
+   "hasta": 536.27,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 536.27,
+   "hasta": 538.07,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VAPID_BUGGY_01.jpg",
+   "desde": 538.07,
+   "hasta": 542.67,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VAPID_GANADO_RETRO_BUILD_01.jpg",
+   "desde": 542.67,
+   "hasta": 547.27,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 547.27,
+   "hasta": 551.87,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_02.jpg",
+   "desde": 551.87,
+   "hasta": 556.47,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_01.jpg",
+   "desde": 556.47,
+   "hasta": 561.07,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_01.jpg",
+   "desde": 561.07,
+   "hasta": 565.67,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 565.67,
+   "hasta": 567.47,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VAPID_BUGGY_01.jpg",
+   "desde": 567.47,
+   "hasta": 572.99,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.jpg",
+   "desde": 572.99,
+   "hasta": 577.59,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 26.42,
+   "desde": 577.59,
+   "hasta": 578.95,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_03.jpg",
+   "desde": 578.95,
+   "hasta": 583.55,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_05.jpg",
+   "desde": 583.55,
+   "hasta": 588.15,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_04.jpg",
+   "desde": 588.15,
+   "hasta": 592.75,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_03.jpg",
+   "desde": 592.75,
+   "hasta": 597.35,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.jpg",
+   "desde": 597.35,
+   "hasta": 601.95,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 26.42,
+   "desde": 601.95,
+   "hasta": 603.31,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_03.jpg",
+   "desde": 603.31,
+   "hasta": 607.91,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_05.jpg",
+   "desde": 607.91,
+   "hasta": 612.51,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_04.jpg",
+   "desde": 612.51,
+   "hasta": 617.11,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_03.jpg",
+   "desde": 617.11,
+   "hasta": 621.71,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.jpg",
+   "desde": 621.71,
+   "hasta": 624.88,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_02.jpg",
+   "desde": 624.88,
+   "hasta": 629.48,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_04.jpg",
+   "desde": 629.48,
+   "hasta": 634.08,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VAPID_BUGGY_04.jpg",
+   "desde": 634.08,
+   "hasta": 638.68,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 638.68,
+   "hasta": 643.28,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_02.jpg",
+   "desde": 643.28,
+   "hasta": 647.88,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_04.jpg",
+   "desde": 647.88,
+   "hasta": 652.48,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VAPID_BUGGY_04.jpg",
+   "desde": 652.48,
+   "hasta": 657.08,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 657.08,
+   "hasta": 662.83,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_03.jpg",
+   "desde": 662.83,
+   "hasta": 667.43,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_02.jpg",
+   "desde": 667.43,
+   "hasta": 672.03,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_VAPID_BUGGY_03.jpg",
+   "desde": 672.03,
+   "hasta": 676.63,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_03.jpg",
+   "desde": 676.63,
+   "hasta": 681.23,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_RIDEOUT_CUSTOMS_02.jpg",
+   "desde": 681.23,
+   "hasta": 685.35,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_01.jpg",
+   "desde": 685.35,
+   "hasta": 689.95,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_02.jpg",
+   "desde": 689.95,
+   "hasta": 694.55,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 5.25,
+   "desde": 694.55,
+   "hasta": 696.02,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 696.02,
+   "hasta": 697.85,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_01.jpg",
+   "desde": 697.85,
+   "hasta": 702.45,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_SAFEHOUSE_VEHICLES_02.jpg",
+   "desde": 702.45,
+   "hasta": 707.05,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 5.25,
+   "desde": 707.05,
+   "hasta": 708.52,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 708.52,
+   "hasta": 710.35,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_27.jpg",
+   "desde": 710.39,
+   "hasta": 714.99,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_01.jpg",
+   "desde": 714.99,
+   "hasta": 719.59,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Port_Gellhorn_01.jpg",
+   "desde": 719.59,
+   "hasta": 724.19,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 724.19,
+   "hasta": 728.79,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_27.jpg",
+   "desde": 728.79,
+   "hasta": 733.39,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_GROTTI_CHEETAH_01.jpg",
+   "desde": 733.39,
+   "hasta": 739.03,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 739.03,
+   "hasta": 743.63,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 743.63,
+   "hasta": 745.43,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_01.jpg",
+   "desde": 745.43,
+   "hasta": 750.03,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 55.22,
+   "desde": 750.03,
+   "hasta": 751.83,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_26.jpg",
+   "desde": 751.83,
+   "hasta": 756.43,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 756.43,
+   "hasta": 761.03,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 761.03,
+   "hasta": 762.69,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "secretos": [
+  {
+   "n": "#10",
+   "titulo": "#10 · NO DEALERSHIPS",
+   "desde": 25.05,
+   "hasta": 78.71,
+   "color": "lila"
+  },
+  {
+   "n": "#9",
+   "titulo": "#9 · THE WAINK APP",
+   "desde": 78.71,
+   "hasta": 131.29,
+   "color": "lila"
+  },
+  {
+   "n": "#8",
+   "titulo": "#8 · LOCKS & IMMOBILIZERS",
+   "desde": 131.29,
+   "hasta": 204.27,
+   "color": "lila"
+  },
+  {
+   "n": "#7",
+   "titulo": "#7 · THE KEY CLONER",
+   "desde": 204.27,
+   "hasta": 255.12,
+   "color": "lila"
+  },
+  {
+   "n": "#6",
+   "titulo": "#6 · TRACKER COLORS",
+   "desde": 260.93,
+   "hasta": 312.97,
+   "color": "rosa"
+  },
+  {
+   "n": "#5",
+   "titulo": "#5 · SUPERCARS HATE SLOW",
+   "desde": 312.97,
+   "hasta": 362.51,
+   "color": "rosa"
+  },
+  {
+   "n": "#4",
+   "titulo": "#4 · COPS REMEMBER",
+   "desde": 362.51,
+   "hasta": 436.96,
+   "color": "rosa"
+  },
+  {
+   "n": "#3",
+   "titulo": "#3 · WHO BUYS IT",
+   "desde": 442.65,
+   "hasta": 497.67,
+   "color": "amarillo"
+  },
+  {
+   "n": "#2",
+   "titulo": "#2 · KEEPING A CAR",
+   "desde": 497.67,
+   "hasta": 572.99,
+   "color": "amarillo"
+  },
+  {
+   "n": "#1",
+   "titulo": "#1 · THE CHEAP CAR WINS",
+   "desde": 572.99,
+   "hasta": 624.88,
+   "color": "amarillo"
+  }
+ ],
+ "capitulos": [
+  {
+   "num": 1,
+   "titulo": "Before you touch the car",
+   "desde": 16.0
+  },
+  {
+   "num": 2,
+   "titulo": "While you drive",
+   "desde": 255.12
+  },
+  {
+   "num": 3,
+   "titulo": "Money or keep it",
+   "desde": 436.96
+  },
+  {
+   "num": 4,
+   "titulo": "Bonus round",
+   "desde": 624.88
+  }
+ ],
+ "tarjetas": [
+  {
+   "tipo": "grande",
+   "texto": "NO CAR DEALERSHIPS",
+   "desde": 0.05,
+   "hasta": 5.12
+  },
+  {
+   "tipo": "grande",
+   "texto": "SOME CARS CALL THE COPS",
+   "color": "rosa",
+   "desde": 5.22,
+   "hasta": 7.5600000000000005
+  },
+  {
+   "tipo": "grande",
+   "texto": "SOME WON'T EVEN START",
+   "color": "amarillo",
+   "desde": 7.66,
+   "hasta": 8.8
+  },
+  {
+   "tipo": "grande",
+   "texto": "NOT THE CAR YOU THINK",
+   "desde": 9.0,
+   "hasta": 11.84
+  },
+  {
+   "tipo": "titulo",
+   "texto": "10 THINGS GTA 6 NEVER TELLS YOU",
+   "sub": "ABOUT STEALING CARS",
+   "desde": 11.99,
+   "hasta": 15.95
+  },
+  {
+   "tipo": "lista",
+   "titulo": "My tip · #10",
+   "lineas": [
+    "EVERY PARKED CAR = A PRICE TAG"
+   ],
+   "desde": 65.38,
+   "hasta": 71.88
+  },
+  {
+   "tipo": "lista",
+   "titulo": "My tip · #9",
+   "lineas": [
+    "SCAN · DECIDE · WALK AWAY"
+   ],
+   "desde": 120.22,
+   "hasta": 126.72
+  },
+  {
+   "tipo": "lista",
+   "titulo": "My tip · #8",
+   "lineas": [
+    "OLD CARS & CARS WITH SOMEONE INSIDE"
+   ],
+   "desde": 192.26,
+   "hasta": 198.76
+  },
+  {
+   "tipo": "lista",
+   "titulo": "My tip · #7",
+   "lineas": [
+    "CLONE ONLY THE CARS YOU WANT"
+   ],
+   "desde": 245.62,
+   "hasta": 252.12
+  },
+  {
+   "tipo": "lista",
+   "titulo": "My tip · #6",
+   "lineas": [
+    "RED = STOP · YELLOW = THINK · NONE = GO"
+   ],
+   "desde": 307.82,
+   "hasta": 312.67
+  },
+  {
+   "tipo": "lista",
+   "titulo": "My tip · #5",
+   "lineas": [
+    "OPEN ROAD · NEVER BRAKE"
+   ],
+   "desde": 354.74,
+   "hasta": 361.24
+  },
+  {
+   "tipo": "lista",
+   "titulo": "My tip · #4",
+   "lineas": [
+    "CHANGE CAR + CHANGE CLOTHES"
+   ],
+   "desde": 425.36,
+   "hasta": 431.86
+  },
+  {
+   "tipo": "lista",
+   "titulo": "My tip · #3",
+   "lineas": [
+    "MATCH THE CAR TO THE BUYER"
+   ],
+   "desde": 489.66,
+   "hasta": 496.16
+  },
+  {
+   "tipo": "lista",
+   "titulo": "My tip · #2",
+   "lineas": [
+    "PICK YOUR 3 CARS WISELY"
+   ],
+   "desde": 565.94,
+   "hasta": 572.44
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "NO DEALERSHIP · YOU STEAL EVERY CAR",
+   "fondo": "rosa",
+   "desde": 36.74,
+   "hasta": 42.74
+  },
+  {
+   "tipo": "lista",
+   "titulo": "WAINK scan shows",
+   "lineas": [
+    "Locked?",
+    "Alarm on?",
+    "Tracker inside?",
+    "What it's worth",
+    "Cost to register it"
+   ],
+   "desde": 87.54,
+   "hasta": 109.28
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "PICK THE LOCK OR SMASH THE WINDOW",
+   "fondo": "amarillo",
+   "desde": 109.28,
+   "hasta": 114.28
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "NO MORE ONE-BUTTON HOTWIRE",
+   "fondo": "rosa",
+   "desde": 146.3,
+   "hasta": 152.3
+  },
+  {
+   "tipo": "lista",
+   "titulo": "How it opens",
+   "lineas": [
+    "OLD CAR · slim jim",
+    "SOMEONE INSIDE · pull them out",
+    "MODERN CAR · immobilizer = no start"
+   ],
+   "desde": 153.98,
+   "hasta": 179.12
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "CHAPTER 3 · A JOB FOR RANDY",
+   "fondo": "amarillo",
+   "desde": 209.58,
+   "hasta": 214.58
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "OPENS THE LOCK · NOT THE TRACKER",
+   "fondo": "rosa",
+   "desde": 229.22,
+   "hasta": 235.22
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Tracker colors",
+   "lineas": [
+    "NONE · clean",
+    "YELLOW · standard: you can deal with it",
+    "RED · advanced: pings your location"
+   ],
+   "desde": 268.42,
+   "hasta": 287.6
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Red tracker, early game",
+   "lineas": [
+    "Can't register it",
+    "Can't sell it",
+    "Can't store it"
+   ],
+   "desde": 287.6,
+   "hasta": 294.6
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "SLOW DOWN = THE CAR CALLS THE COPS",
+   "fondo": "rosa",
+   "desde": 324.14,
+   "hasta": 330.14
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Police only come if a crime is",
+   "lineas": [
+    "SEEN",
+    "REPORTED",
+    "or sets off an ALARM"
+   ],
+   "desde": 370.54,
+   "hasta": 374.38
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "COPS REMEMBER YOUR CAR & CLOTHES",
+   "fondo": "amarillo",
+   "desde": 381.98,
+   "hasta": 387.98
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "MASKS HELP · CAMERAS ARE WITNESSES",
+   "fondo": "rosa",
+   "desde": 410.72,
+   "hasta": 416.72
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Who buys it",
+   "lineas": [
+    "NO TRACKER · Moses (ch. 2) · ~$1,000",
+    "NONE or YELLOW · Pay and Spray",
+    "RED · Randy (Vice City)"
+   ],
+   "desde": 452.3,
+   "hasta": 485.04
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Keeping a car",
+   "lineas": [
+    "Register it · Moses · chapter 2",
+    "Only cars with NO tracker",
+    "3 cars at the start · buy garages",
+    "1st registration: FREE"
+   ],
+   "desde": 504.82,
+   "hasta": 538.6
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "SCOOTER BROS · ONLY REGISTERED CARS",
+   "fondo": "amarillo",
+   "desde": 550.78,
+   "hasta": 556.78
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Cheap car vs supercar",
+   "lineas": [
+    "Slim jim vs Key Cloner",
+    "No tracker vs red tracker",
+    "Moses buys it vs nobody (early)",
+    "Quiet vs calls the cops"
+   ],
+   "desde": 587.62,
+   "hasta": 613.44
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "THE BORING CAR IS THE SMART CAR",
+   "fondo": "rosa",
+   "desde": 618.02,
+   "hasta": 624.02
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "GREEN MAIBATSU PENUMBRA FF · VESPUCCI ISLAND",
+   "fondo": "amarillo",
+   "desde": 639.09,
+   "hasta": 645.09
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "OPEN THE TRUNK: A SNAKE",
+   "fondo": "rosa",
+   "desde": 654.65,
+   "hasta": 659.65
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "A CAT IN A STOLEN CAR ATTACKS YOU",
+   "fondo": "rosa",
+   "desde": 674.43,
+   "hasta": 679.43
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "SQUARE (PS) · X (XBOX) = DOOR SLAM",
+   "fondo": "amarillo",
+   "desde": 689.63,
+   "hasta": 695.63
+  },
+  {
+   "tipo": "lista",
+   "titulo": "The whole system",
+   "lineas": [
+    "1 · SCAN with WAINK",
+    "2 · Check the tracker color",
+    "NONE: Moses: sell or keep",
+    "YELLOW: Pay and Spray",
+    "RED: Randy (+ Key Cloner)",
+    "Seen? Change car + clothes"
+   ],
+   "desde": 710.59,
+   "hasta": 739.23
+  }
+ ]
+}
