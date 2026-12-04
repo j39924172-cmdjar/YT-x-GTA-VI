@@ -1,6 +1,6 @@
 # 33 · This GTA 6 Character Knows He's in a Video Game — guion (historia con giro)
-Estado: preproducción (El Chapo + Torrente + Pablito). Formato: secreto · historia con giro.
-Título (La Bestia, por puntuar con shorts/titulos.py al producir): **This GTA 6 Character Knows He's in a Video Game 🛸** · ES: *Este personaje de GTA 6 sabe que vive en un videojuego*
+Estado: producido 04/12 (El Chapo + Torrente + Pablito). Formato: secreto · historia con giro.
+Título (La Bestia 10.0): **What Happens If Jason Opens This Garage in GTA 6? 🛸** · ES: *¿Qué pasa si Jason abre este garaje en GTA 6?*
 Alternativos: "GTA 6 Hid This House in a 2021 Game 🛸" (*GTA 6 escondió esta casa en un juego de 2021*) · "What Happens If Jason Opens This Garage in GTA 6? 🛸" (*¿Qué pasa si Jason abre este garaje en GTA 6?*)
 Gancho (≤ 3 s): "One guy in GTA 6 knows he's in a video game." → bucle final con la misma frase.
 

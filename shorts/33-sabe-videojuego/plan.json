@@ -1,0 +1,570 @@
+{
+ "voz": "voz.mp3",
+ "palabras": "palabras.json",
+ "salida": "final.mp4",
+ "fuente": "Footage: Rockstar Games",
+ "marca": "VICECITY DAYS TV",
+ "musica": {
+  "bpm": 128,
+  "volumen": 0.3
+ },
+ "palabras_clave": [
+  "knows",
+  "2021,",
+  "UFO",
+  "saucer",
+  "Leonida.",
+  "Belville.",
+  "garage.",
+  "crazier.",
+  "everywhere.",
+  "video",
+  "game.",
+  "right.",
+  "never",
+  "Follow",
+  "secrets."
+ ],
+ "escenas": [
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 58.55,
+   "desde": 0.0,
+   "hasta": 1.14,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 67.12,
+   "desde": 1.14,
+   "hasta": 1.75,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 58.9,
+   "desde": 1.75,
+   "hasta": 3.16,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 55.22,
+   "desde": 3.16,
+   "hasta": 4.65,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 10.15,
+   "desde": 4.65,
+   "hasta": 6.14,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_02.jpg",
+   "desde": 6.14,
+   "hasta": 8.59,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 73.85,
+   "desde": 8.59,
+   "hasta": 10.52,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 10.52,
+   "hasta": 11.75,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_02.jpg",
+   "desde": 11.75,
+   "hasta": 14.56,
+   "foco": [
+    0.55,
+    0.55
+   ],
+   "foco_fin": [
+    0.5700000000000001,
+    0.5700000000000001
+   ],
+   "zoom": [
+    1.25,
+    1.08
+   ],
+   "etiqueta": {
+    "texto": "SAN ANDREAS REMASTER",
+    "fondo": "amarillo",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.3,
+    "flecha": [
+     0.55,
+     0.45
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 14.56,
+   "hasta": 15.96,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 39.05,
+   "desde": 15.96,
+   "hasta": 17.36,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 26.42,
+   "desde": 17.36,
+   "hasta": 18.5,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 14.25,
+   "desde": 18.5,
+   "hasta": 19.29,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 2.72,
+   "desde": 19.29,
+   "hasta": 21.22,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_03.jpg",
+   "desde": 21.22,
+   "hasta": 23.68,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "foco_fin": [
+    0.52,
+    0.5700000000000001
+   ],
+   "zoom": [
+    1.08,
+    1.2
+   ],
+   "etiqueta": {
+    "texto": "BELVILLE",
+    "fondo": "amarillo",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.2,
+    "flecha": [
+     0.5,
+     0.6
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 11.25,
+   "desde": 23.68,
+   "hasta": 24.91,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 24.91,
+   "hasta": 26.57,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 57.12,
+   "desde": 26.57,
+   "hasta": 27.71,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_03.jpg",
+   "desde": 27.71,
+   "hasta": 30.08,
+   "foco": [
+    0.4,
+    0.6
+   ],
+   "foco_fin": [
+    0.42000000000000004,
+    0.62
+   ],
+   "zoom": [
+    1.25,
+    1.1
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 9.08,
+   "desde": 30.08,
+   "hasta": 30.96,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 58.55,
+   "desde": 30.96,
+   "hasta": 32.1,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 32.1,
+   "hasta": 33.85,
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "foco_fin": [
+    0.47000000000000003,
+    0.52
+   ],
+   "zoom": [
+    1.2,
+    1.06
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.9,
+   "desde": 33.85,
+   "hasta": 36.04,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 36.04,
+   "hasta": 37.53,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 26.42,
+   "desde": 37.53,
+   "hasta": 38.94,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 38.94,
+   "hasta": 40.52,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.05,
+    1.15
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 5.25,
+   "desde": 40.52,
+   "hasta": 41.66,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 41.66,
+   "hasta": 44.99,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.18,
+    1.05
+   ]
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "titulo",
+   "desde": 0.0,
+   "hasta": 2.28,
+   "lineas": [
+    [
+     "HE KNOWS",
+     "amarillo"
+    ],
+    [
+     "IT'S A",
+     "blanco"
+    ],
+    [
+     "VIDEO GAME",
+     "rosa"
+    ]
+   ],
+   "pastilla": "GTA 6"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "2021",
+   "desde": 6.23,
+   "hasta": 7.54,
+   "color": "amarillo",
+   "giro": false
+  },
+  {
+   "tipo": "golpe",
+   "texto": "SAME HOUSE",
+   "desde": 21.13,
+   "hasta": 22.45,
+   "color": "amarillo",
+   "giro": false
+  },
+  {
+   "tipo": "golpe",
+   "texto": "IT'S A VIDEO GAME",
+   "desde": 34.46,
+   "hasta": 35.96,
+   "color": "rosa",
+   "giro": true
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 23.68,
+   "hasta": 26.66,
+   "items": [
+    {
+     "texto": "SAME GARAGE",
+     "fondo": "amarillo",
+     "icono": "ok",
+     "desde": 23.77,
+     "y": 700
+    },
+    {
+     "texto": "SAME PALM TREES",
+     "fondo": "amarillo",
+     "icono": "ok",
+     "desde": 24.91,
+     "y": 820
+    },
+    {
+     "texto": "SAME BUSHES",
+     "fondo": "rosa",
+     "color": "blanco",
+     "icono": "ok",
+     "desde": 26.05,
+     "y": 940
+    }
+   ]
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 30.08,
+   "hasta": 31.92,
+   "items": [
+    {
+     "texto": "NOTES EVERYWHERE",
+     "fondo": "rosa",
+     "color": "blanco",
+     "desde": 30.17,
+     "y": 820
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "desde": 42.09,
+   "hasta": 99,
+   "lineas": [
+    "FOLLOW",
+    "FOR MORE GTA 6 SECRETS"
+   ]
+  }
+ ]
+}

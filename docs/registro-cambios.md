@@ -373,3 +373,4 @@
 - 04/12 14:17 · Ford: Short 31 «What Happens If Jason Robs a Vault in GTA 6? 🏦» (Fenrir, 47,7 s, examen 9,8 APTO, −14 LUFS) subido y programado para el lun 07/12 00:30 (https://youtu.be/xlgrUSXzj4M).
 - 04/12 14:53 · Preproducción: Short 33 «This GTA 6 Character Knows He's in a Video Game 🛸» (idea 50, 🔥 8,4) preparado en shorts/33-sabe-videojuego (147 palabras, historia con giro). Vuelven a ser 4 preproducidos.
 - 04/12 17:53 · Preproducción: sin cambios (4 preproducidos: 06, 28, 32, 33).
+- 04/12 19:40 · Fábrica (Ford): Short 33 «What Happens If Jason Opens This Garage in GTA 6? 🛸» (La Bestia 10.0) producido: 44,9 s, examen 9,5 APTO, −14,1 LUFS. Subido https://youtu.be/evQ4MV9Rt_A programado lun 07/12 18:30. Quedan preproducidos 06, 28 y 32.
