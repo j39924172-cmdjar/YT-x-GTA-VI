@@ -1,5 +1,5 @@
 # 31 · What Happens If Jason Robs a Vault in GTA 6? — investigación (Jarvis + Nobita)
-Estado: preproducción (02/12/2026, preproducción continua). Idea 89 del banco (🔥 8,0; no recomendada en los 3 últimos días). Radar NUEVO «gta 6 how to rob vaults» / «how to open bank vault». Serie Money Tricks #3 (#1 = Short 21, #2 = Short 25). Enlaza con el largo 02 (n.º 1 del ranking). 40-60 s.
+Estado: producido 04/12 (02/12/2026, preproducción continua). Idea 89 del banco (🔥 8,0; no recomendada en los 3 últimos días). Radar NUEVO «gta 6 how to rob vaults» / «how to open bank vault». Serie Money Tricks #3 (#1 = Short 21, #2 = Short 25). Enlaza con el largo 02 (n.º 1 del ranking). 40-60 s.
 
 ## Datos verificados (2 medios o más) · consulta 29/11-02/12/2026
 1. **Las cámaras acorazadas de los grandes bancos son lo que más paga del juego.**

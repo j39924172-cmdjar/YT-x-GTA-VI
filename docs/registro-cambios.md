@@ -370,3 +370,4 @@
 - 04/12 08:53 · Preproducción: 4 Shorts preproducidos (06, 28, 31, 32) repasados, sin cambios. Agenda de la oficina actualizada.
 - 04/12 09:23 · Investigación diaria: ideas 95-99 (radio secreta con WAINK 🔥9,3, Car Tricks #7 derrapar 🔥8,8, Game Awards Players' Voice, camioneta de policía 🟡, largo «Every App on Jason's Phone»). Bulos en X: PC el 25/12 y «sin PC» (❌). Oficina: virales, investigación, tendencias, largos y referentes.
 - 04/12 11:53 · Preproducción: sin cambios (4 preproducidos, ninguno con 🔥 < 3).
+- 04/12 14:17 · Ford: Short 31 «What Happens If Jason Robs a Vault in GTA 6? 🏦» (Fenrir, 47,7 s, examen 9,8 APTO, −14 LUFS) subido y programado para el lun 07/12 00:30 (https://youtu.be/xlgrUSXzj4M).
