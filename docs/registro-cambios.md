@@ -380,3 +380,4 @@
 - 05/12 11:53 · Preproducción: sin cambios (4 preproducidos, todos con 🔥 alto).
 - 05/12 13:28 · Fábrica (Ford): Short 34 «What Happens If Rockstar Skips the 13-Year Wait? ⏱️» (La Bestia 7.7) producido: 42,6 s, examen 9,5 APTO, −14,1 LUFS. Subido https://youtu.be/UmGxPx3E7CU programado mar 08/12 00:30. Quedan preproducidos 06, 28 y 32.
 - 05/12 14:54 · Preproducción: Short 35 «What Happens If Jason Plays in First Person? 👀» (idea 86, 🔥 9,3) preparado en shorts/35-primera-persona (144 palabras; Kotaku, PC Games, Yahoo Tech). Preproducidos: 06, 28, 32, 35.
+- 05/12 17:53 · Preproducción: sin cambios (4 preproducidos: 06, 28, 32, 35).
