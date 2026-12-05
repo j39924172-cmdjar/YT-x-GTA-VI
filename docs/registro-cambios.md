@@ -376,3 +376,4 @@
 - 04/12 19:40 · Fábrica (Ford): Short 33 «What Happens If Jason Opens This Garage in GTA 6? 🛸» (La Bestia 10.0) producido: 44,9 s, examen 9,5 APTO, −14,1 LUFS. Subido https://youtu.be/evQ4MV9Rt_A programado lun 07/12 18:30. Quedan preproducidos 06, 28 y 32.
 - 04/12 20:55 · Preproducción: Short 34 «What Happens After GTA 6? Rockstar Already Answered ⏱️» (idea 87, 🔥 9,9) preparado en shorts/34-despues-gta6 (149 palabras, historia con giro; fuentes VGC y Kotaku). Preproducidos: 06, 28, 32, 34.
 - 05/12 08:54 · Preproducción: 4 preproducidos (06, 28, 32, 34); repaso sin cambios (Metacritic de GTA 6 sigue en 99; ninguno usa «Fact one»).
+- 05/12 09:27 · Investigación diaria: ideas 100-105 (portal a Vice City ✅, bloque de Mario ✅, guantes 🟡, cangrejo gigante 🟡, pitón del pantano 🟡, LARGO secretos de Vice City ✅). Recomendadas: Portal (🔥 9,6) y Block (🔥 10). Bulos en X: PC 25/12 y descalificación en The Game Awards.
