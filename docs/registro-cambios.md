@@ -382,3 +382,4 @@
 - 05/12 14:54 · Preproducción: Short 35 «What Happens If Jason Plays in First Person? 👀» (idea 86, 🔥 9,3) preparado en shorts/35-primera-persona (144 palabras; Kotaku, PC Games, Yahoo Tech). Preproducidos: 06, 28, 32, 35.
 - 05/12 17:53 · Preproducción: sin cambios (4 preproducidos: 06, 28, 32, 35).
 - 05/12 19:29 · Fábrica (Ford): Short 32 «What Happens If Jason Flies Into a Hurricane in GTA 6? 🌀» (La Bestia 10.0) producido: 47,7 s, examen 9,5 APTO, −14,2 LUFS; fuentes con URL y cita de Owen Shepherd. Subido https://youtu.be/4q6KJCMZjrA programado mar 08/12 18:30. Quedan preproducidos 06, 28 y 35.
+- 05/12 20:54 · Preproducción: Short 36 «What Happens If Jason Is Too Broke in GTA 6? 💸» (idea 81, 🔥 8,2) preparado en shorts/36-sin-blanca (131 palabras; GamesRadar+, Notebookcheck, cita de Rob Nelson). Preproducidos: 06, 28, 35, 36.
