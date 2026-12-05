@@ -1,5 +1,5 @@
 # Short 34 · What Happens After GTA 6? — investigación
-Estado: preproducción · Fecha: 04/12/2026 · Idea 87 del banco (🔥 9,9) · Formato: gran pregunta · noticia · historia con giro
+Estado: producido 05/12 (programado mar 08/12 00:30) · Fecha: 04/12/2026 · Idea 87 del banco (🔥 9,9) · Formato: gran pregunta · noticia · historia con giro
 
 ## Datos verificados
 1. ✅ **Rockstar dice que su próximo juego no tardará otros ocho años.** Lo dijeron sus jefes de estudio en una entrevista con Bloomberg (octubre de 2026).
@@ -11,9 +11,9 @@ Estado: preproducción · Fecha: 04/12/2026 · Idea 87 del banco (🔥 9,9) · F
 4. ✅ Entre GTA V (2013) y GTA VI (19/11/2026) pasaron 13 años.
 
 ## Citas literales (VGC citando a Bloomberg)
-- Phil Hooker: «The engine, the tools and the team we've built during this project will allow us to do things more quickly.»
-- Phil Hooker: «I feel confident that we can build on top of this and go more sideways than upwards to build more compelling content.»
-- Aaron Garbut: «We foundationally changed a lot of stuff on this project. But now it's done, and we're not going to rip it apart.»
+- Phil Hooker: “The engine, the tools and the team we've built during this project will allow us to do things more quickly.”
+- Phil Hooker: “I feel confident that we can build on top of this and go more sideways than upwards to build more compelling content.”
+- Aaron Garbut: “We foundationally changed a lot of stuff on this project. But now it's done, and we're not going to rip it apart.”
 
 ## Lo que NO decimos
 - Rockstar no ha dicho qué juego es (ni «GTA 7» ni Red Dead) ni fecha: no lo inventamos.

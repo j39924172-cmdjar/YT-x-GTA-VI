@@ -1,6 +1,6 @@
 # 34 · What Happens After GTA 6? Rockstar Already Answered ⏱️ — guion (historia con giro)
-Estado: preproducción (El Chapo + Torrente + Pablito). Formato: gran pregunta · noticia · historia con giro.
-Título: **What Happens After GTA 6? Rockstar Already Answered ⏱️** · ES: *¿Qué pasa después de GTA 6? Rockstar ya ha respondido*
+Estado: producido 05/12 (El Chapo + Torrente + Pablito). Formato: gran pregunta · noticia · historia con giro.
+Título (La Bestia 7.7): **What Happens If Rockstar Skips the 13-Year Wait? ⏱️** · ES: *¿Qué pasa si Rockstar se salta la espera de 13 años?*
 Alternativos: "Rockstar's Next Game Won't Take 8 Years ⏱️" (*El próximo juego de Rockstar no tardará 8 años*) · "Why Rockstar's Next Game Will Come Faster ⏱️" (*Por qué el próximo juego de Rockstar llegará antes*)
 Gancho (≤ 3 s): "Rockstar already told us what happens after GTA 6." → bucle final con la misma frase.
 
