@@ -377,3 +377,4 @@
 - 04/12 20:55 · Preproducción: Short 34 «What Happens After GTA 6? Rockstar Already Answered ⏱️» (idea 87, 🔥 9,9) preparado en shorts/34-despues-gta6 (149 palabras, historia con giro; fuentes VGC y Kotaku). Preproducidos: 06, 28, 32, 34.
 - 05/12 08:54 · Preproducción: 4 preproducidos (06, 28, 32, 34); repaso sin cambios (Metacritic de GTA 6 sigue en 99; ninguno usa «Fact one»).
 - 05/12 09:27 · Investigación diaria: ideas 100-105 (portal a Vice City ✅, bloque de Mario ✅, guantes 🟡, cangrejo gigante 🟡, pitón del pantano 🟡, LARGO secretos de Vice City ✅). Recomendadas: Portal (🔥 9,6) y Block (🔥 10). Bulos en X: PC 25/12 y descalificación en The Game Awards.
+- 05/12 11:53 · Preproducción: sin cambios (4 preproducidos, todos con 🔥 alto).
