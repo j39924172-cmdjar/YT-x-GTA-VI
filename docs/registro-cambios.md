@@ -385,3 +385,4 @@
 - 05/12 20:54 · Preproducción: Short 36 «What Happens If Jason Is Too Broke in GTA 6? 💸» (idea 81, 🔥 8,2) preparado en shorts/36-sin-blanca (131 palabras; GamesRadar+, Notebookcheck, cita de Rob Nelson). Preproducidos: 06, 28, 35, 36.
 - 06/12 08:53 · Preproducción: sin cambios (4 preproducidos: 06, 28, 35, 36).
 - 06/12 09:26 · Investigación diaria: ideas 106-111 (revistas de estilo con WAiNK ✅ —serie del móvil tras disparo del Short 29—, radio de fiestas ✅, música de GTA 6 en The Game Awards ✅, pestaña Explorar 🟡, casa navideña 🟡, LARGO desbloqueos ocultos ✅). Recomendadas: Magazine (🔥 8,9) y Radio (🔥 8,9). Bulo en X: descalificación en TGA.
+- 06/12 11:55 · Preproducción: ya hay 4 preproducidos (06, 28, 35, 36); repaso del Short 06 (sigue 99, empatado con Ocarina; «primero» solo con 1 fuente, no se usa). Sin Shorts nuevos.

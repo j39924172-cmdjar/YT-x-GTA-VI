@@ -25,3 +25,7 @@ Datos añadidos (re-comprobados el 22/11):
 ## Repaso 22/11 17:53 (Nobita)
 - Sigue en 99. El número de críticas ha subido (otros medios ya hablan de 150-168), así que el 118/147 es una foto del lanzamiento: el guion ahora dice «at launch».
 - Dot Esports dice que Metacritic coloca a GTA 6 primero de su lista histórica, por delante de Ocarina, por sus cálculos internos (https://dotesports.com/gta/news/gta-6-review-roundup). Es una sola fuente: no se usa hasta que lo confirme un segundo medio.
+
+## Repaso 06/12 11:55 (Nobita)
+- Sigue en 99 y empatado con Ocarina of Time (Dexerto, Digital Trends, TechTimes). No hay cifras nuevas de diciembre.
+- Que Metacritic lo ponga primero por su cálculo interno solo lo dice Dot Esports; un buscador lo atribuye también a VGC, pero no hemos podido abrir la nota (insider-gaming.com está bloqueado en la red). El guion se queda como está, con el empate: nada de «el número 1».
