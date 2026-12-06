@@ -389,3 +389,4 @@
 - 06/12 14:55 · Preproducción: 4 preproducidos; bucle final del Short 28 pulido (enlaza con el gancho). Sin Shorts nuevos.
 - 06/12 17:54 · Preproducción: 4 preproducidos repasados (frases ≤ 22 palabras, sin «Fact one»); sin cambios.
 - 06/12 20:00 · Fábrica (Ford): largo 04 «Jason's Phone Is the Most Dangerous Thing in GTA 6» (idea 99, 11:52, −14,0 LUFS, voz Fenrir) subido en privado sin fecha: https://youtu.be/kmB7956y9vQ. Adam pone la miniatura y lo publica el miércoles 09/12 a las 18:00. Subtítulos: la API devolvió 403 (subir subtitulos.srt a mano).
+- 06/12 20:54 · Preproducción: 4 preproducidos, sin cambios.
