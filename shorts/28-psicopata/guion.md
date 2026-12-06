@@ -8,3 +8,6 @@ Gancho (≤ 3 s): "What if Jason becomes a psycho?" → bucle final.
 - «Wait for it» → GIRO: estado final sin vuelta atrás (golpe «NO COMING BACK», giro).
 Visuales (mayoría clips): LT26 (atracador y explosión), LT31 NO (arma a cámara), LT21, LT13, LT10, LT30, LT18; capturas Jason_Duval_05 (tiroteo, «PSYCHO?»), Jason_Duval_18, Jason_and_Lucia_15 (atraco, «TWO PROFILES»), Vice_City_06 (policía), Vice_City_08 (CTA).
 ⚠️ Sin capturas del menú del Perfil Criminal: no decir «this is the menu».
+
+## Repaso 06/12 14:55 (Victillor)
+- Bucle del final más limpio: «…if Jason becomes a psycho.» enlaza con el gancho «What if Jason becomes a psycho?». Sin «Fact one».
