@@ -387,3 +387,4 @@
 - 06/12 09:26 · Investigación diaria: ideas 106-111 (revistas de estilo con WAiNK ✅ —serie del móvil tras disparo del Short 29—, radio de fiestas ✅, música de GTA 6 en The Game Awards ✅, pestaña Explorar 🟡, casa navideña 🟡, LARGO desbloqueos ocultos ✅). Recomendadas: Magazine (🔥 8,9) y Radio (🔥 8,9). Bulo en X: descalificación en TGA.
 - 06/12 11:55 · Preproducción: ya hay 4 preproducidos (06, 28, 35, 36); repaso del Short 06 (sigue 99, empatado con Ocarina; «primero» solo con 1 fuente, no se usa). Sin Shorts nuevos.
 - 06/12 14:55 · Preproducción: 4 preproducidos; bucle final del Short 28 pulido (enlaza con el gancho). Sin Shorts nuevos.
+- 06/12 17:54 · Preproducción: 4 preproducidos repasados (frases ≤ 22 palabras, sin «Fact one»); sin cambios.
