@@ -395,3 +395,4 @@
 - 07/12 11:54 · Preproducción: 4 preproducidos, sin cambios.
 - 07/12 14:26 · Fábrica (Ford): Short 06 «Is GTA 6 the Best Game Ever Made? 🏆» (43 s, −14,1 LUFS, examen 9,7/10 APTO, La Bestia 7,1) subido https://youtu.be/hGLdNkh_EgM, programado jueves 10/12 00:30. Oficina: publicar v90 (vista previa), calendario v16, equipo v27.
 - 07/12 15:55 · Preproducción: Short 06 ya producido → preparado el Short 37 «What Happens If Jason Opens This Farm Garage in GTA 6? 👻» (idea 112, coche poseído, P05 ESD; La Bestia 10/10). Preproducidos: 28, 35, 36, 37.
+- 07/12 18:53 · Preproducción: 4 preproducidos (28, 35, 36, 37), sin cambios.
