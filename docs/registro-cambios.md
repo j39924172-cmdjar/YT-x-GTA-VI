@@ -397,3 +397,4 @@
 - 07/12 15:55 · Preproducción: Short 06 ya producido → preparado el Short 37 «What Happens If Jason Opens This Farm Garage in GTA 6? 👻» (idea 112, coche poseído, P05 ESD; La Bestia 10/10). Preproducidos: 28, 35, 36, 37.
 - 07/12 18:53 · Preproducción: 4 preproducidos (28, 35, 36, 37), sin cambios.
 - 07/12 20:40 · Fábrica (Ford): Short 36 «What Happens If Jason Is Too Broke in GTA 6? 💸» (41,7 s, −14,2 LUFS, examen 9,8/10 APTO, La Bestia 10/10) subido https://youtu.be/-GBfayu7CZs, programado jueves 10/12 18:30. Voz rehecha más rápida para que el gancho dure ≤ 3 s. Preproducidos: 28, 35, 37.
+- 07/12 21:55 · Preproducción: Short 36 ya producido → preparado el Short 38 «GTA 6 Car Tricks #7: How to Drift Like a Pro 🚗» (idea 96, 🔥 9,2). Citas literales pendientes de comprobar al producir (la red bloquea las guías). Preproducidos: 28, 35, 37, 38.
