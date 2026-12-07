@@ -1,0 +1,551 @@
+{
+ "voz": "voz.mp3",
+ "palabras": "palabras.json",
+ "salida": "final.mp4",
+ "fuente": "Footage: Rockstar Games",
+ "marca": "VICECITY DAYS TV",
+ "musica": {
+  "bpm": 126,
+  "volumen": 0.3
+ },
+ "palabras_clave": [
+  "broke",
+  "stop.",
+  "pay",
+  "paid,",
+  "rules",
+  "money",
+  "more",
+  "crazier.",
+  "cash",
+  "Robberies.",
+  "Hustles.",
+  "world.",
+  "won't",
+  "enough",
+  "waits",
+  "Follow",
+  "secrets."
+ ],
+ "escenas": [
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 11.95,
+   "desde": 0.0,
+   "hasta": 1.93,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 7.02,
+   "desde": 1.93,
+   "hasta": 4.04,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_01.jpg",
+   "desde": 4.04,
+   "hasta": 6.5,
+   "foco": [
+    0.5,
+    0.42
+   ],
+   "foco_fin": [
+    0.52,
+    0.44
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "etiqueta": {
+    "texto": "BROKE?",
+    "fondo": "amarillo",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.3,
+    "flecha": [
+     0.5,
+     0.38
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 26.42,
+   "desde": 6.5,
+   "hasta": 7.65,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 5.25,
+   "desde": 7.65,
+   "hasta": 8.88,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 8.88,
+   "hasta": 10.46,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 10.46,
+   "hasta": 12.66,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.18,
+    1.05
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 35.12,
+   "desde": 12.66,
+   "hasta": 13.8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Raul_Bautista_02.jpg",
+   "desde": 13.8,
+   "hasta": 16.17,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "foco_fin": [
+    0.52,
+    0.47000000000000003
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 55.22,
+   "desde": 16.17,
+   "hasta": 17.32,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 63.22,
+   "desde": 17.32,
+   "hasta": 18.02,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 32.85,
+   "desde": 18.02,
+   "hasta": 18.63,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 39.05,
+   "desde": 18.63,
+   "hasta": 19.78,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 59.95,
+   "desde": 19.78,
+   "hasta": 22.5,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Boobie_Ike_01.jpg",
+   "desde": 22.5,
+   "hasta": 25.14,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "foco_fin": [
+    0.52,
+    0.47000000000000003
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "etiqueta": {
+    "texto": "THE HUSTLE",
+    "fondo": "rosa",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.3,
+    "flecha": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 25.14,
+   "hasta": 26.72,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 35.12,
+   "desde": 26.72,
+   "hasta": 27.86,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 27.86,
+   "hasta": 29.88,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "etiqueta": {
+    "texto": "THE OPEN WORLD",
+    "fondo": "amarillo",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.2,
+    "flecha": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 2.72,
+   "desde": 29.88,
+   "hasta": 32.08,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 9.08,
+   "desde": 32.08,
+   "hasta": 32.96,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 32.96,
+   "hasta": 34.81,
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "foco_fin": [
+    0.47000000000000003,
+    0.52
+   ],
+   "zoom": [
+    1.2,
+    1.05
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 11.95,
+   "desde": 34.81,
+   "hasta": 36.74,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 73.85,
+   "desde": 36.74,
+   "hasta": 38.94,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 38.94,
+   "hasta": 41.84,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "titulo",
+   "desde": 0.0,
+   "hasta": 2.55,
+   "lineas": [
+    [
+     "TOO",
+     "blanco"
+    ],
+    [
+     "BROKE",
+     "amarillo"
+    ],
+    [
+     "IN GTA 6?",
+     "rosa"
+    ]
+   ],
+   "pastilla": "JASON"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "STORY STOPS?",
+   "desde": 2.99,
+   "hasta": 4.48,
+   "color": "rosa",
+   "giro": false
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 6.86,
+   "hasta": 9.14,
+   "items": [
+    {
+     "texto": "FINISH A JOB",
+     "fondo": "amarillo",
+     "desde": 6.86,
+     "y": 760
+    },
+    {
+     "texto": "GET PAID",
+     "fondo": "amarillo",
+     "desde": 7.91,
+     "y": 880
+    },
+    {
+     "texto": "MOVE ON",
+     "fondo": "rosa",
+     "color": "blanco",
+     "desde": 8.53,
+     "y": 1000
+    }
+   ]
+  },
+  {
+   "tipo": "golpe",
+   "texto": "NEW RULES",
+   "desde": 10.9,
+   "hasta": 12.57,
+   "color": "amarillo",
+   "giro": false
+  },
+  {
+   "tipo": "golpe",
+   "texto": "MONEY MATTERS MORE",
+   "desde": 16.44,
+   "hasta": 18.11,
+   "color": "rosa",
+   "giro": false
+  },
+  {
+   "tipo": "golpe",
+   "texto": "PAY TO PROGRESS",
+   "desde": 22.59,
+   "hasta": 24.26,
+   "color": "amarillo",
+   "giro": false
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 26.81,
+   "hasta": 29.09,
+   "items": [
+    {
+     "texto": "ROBBERIES",
+     "fondo": "amarillo",
+     "icono": "ok",
+     "desde": 26.9,
+     "y": 760
+    },
+    {
+     "texto": "HUSTLES",
+     "fondo": "amarillo",
+     "icono": "ok",
+     "desde": 27.6,
+     "y": 880
+    },
+    {
+     "texto": "OPEN WORLD",
+     "fondo": "rosa",
+     "color": "blanco",
+     "icono": "ok",
+     "desde": 28.39,
+     "y": 1000
+    }
+   ]
+  },
+  {
+   "tipo": "golpe",
+   "texto": "MISSIONS AREN'T ENOUGH",
+   "desde": 31.03,
+   "hasta": 33.93,
+   "color": "rosa",
+   "giro": true
+  },
+  {
+   "tipo": "cta",
+   "desde": 39.2,
+   "hasta": 99,
+   "lineas": [
+    "FOLLOW",
+    "FOR MORE GTA 6 SECRETS"
+   ]
+  }
+ ]
+}

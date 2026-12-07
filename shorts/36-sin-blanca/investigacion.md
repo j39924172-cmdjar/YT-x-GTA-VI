@@ -1,5 +1,5 @@
 # Short 36 · What Happens If Jason Is Too Broke in GTA 6? — investigación
-Estado: preproducción · Fecha: 05/12/2026 · Idea 81 del banco (🔥 8,2) · Formato: ¿qué pasa si…? · cómo funciona · historia con giro
+Estado: producido 07/12, sale jueves 10/12 18:30 · Preparado: 05/12/2026 · Idea 81 del banco (🔥 8,2) · Formato: ¿qué pasa si…? · cómo funciona · historia con giro
 
 ## Datos verificados
 1. ✅ **Rockstar dice que el dinero importa más que nunca en la historia.** Rob Nelson (Rockstar) a IGN.
