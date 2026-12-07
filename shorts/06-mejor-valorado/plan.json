@@ -1,0 +1,535 @@
+{
+ "voz": "voz.mp3",
+ "palabras": "palabras.json",
+ "salida": "final.mp4",
+ "fuente": "Footage: Rockstar Games",
+ "marca": "VICECITY DAYS TV",
+ "musica": {
+  "bpm": 126,
+  "volumen": 0.3
+ },
+ "palabras_clave": [
+  "best",
+  "99",
+  "Metacritic.",
+  "one",
+  "Zelda,",
+  "1998.",
+  "perfect",
+  "ten.",
+  "98.",
+  "97.",
+  "beat",
+  "both",
+  "fight",
+  "Yes",
+  "no,",
+  "Follow",
+  "secrets."
+ ],
+ "escenas": [
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 0,
+   "hasta": 2.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 2.6,
+   "hasta": 4.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_01.jpg",
+   "desde": 4.4,
+   "hasta": 6.9,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "foco_fin": [
+    0.52,
+    0.47000000000000003
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "etiqueta": {
+    "texto": "METACRITIC: 99",
+    "fondo": "amarillo",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.3,
+    "flecha": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 55.22,
+   "desde": 6.9,
+   "hasta": 8.7,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 63.22,
+   "desde": 8.7,
+   "hasta": 9.5,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_27.jpg",
+   "desde": 9.5,
+   "hasta": 12.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.2,
+    1.05
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 26.42,
+   "desde": 12.6,
+   "hasta": 13.9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 5.25,
+   "desde": 13.9,
+   "hasta": 15.3,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 15.3,
+   "hasta": 17.1,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Jason_and_Lucia_16.jpg",
+   "desde": 17.1,
+   "hasta": 19.8,
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "foco_fin": [
+    0.52,
+    0.47000000000000003
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "etiqueta": {
+    "texto": "118 PERFECT SCORES",
+    "fondo": "rosa",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.3,
+    "flecha": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 7.02,
+   "desde": 19.8,
+   "hasta": 22.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 39.05,
+   "desde": 22.6,
+   "hasta": 23.9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 32.85,
+   "desde": 23.9,
+   "hasta": 24.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_15.jpg",
+   "desde": 24.6,
+   "hasta": 26.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.18,
+    1.05
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_01.jpg",
+   "desde": 26.6,
+   "hasta": 28.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ]
+  },
+  {
+   "img": "capturas/Leonida_Keys_01.jpg",
+   "desde": 28.6,
+   "hasta": 30.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.18,
+    1.05
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 35.12,
+   "desde": 30.6,
+   "hasta": 31.9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 2.72,
+   "desde": 31.9,
+   "hasta": 34.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 73.85,
+   "desde": 34.4,
+   "hasta": 36.9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_26.jpg",
+   "desde": 36.9,
+   "hasta": 39.0,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "etiqueta": {
+    "texto": "YES OR NO?",
+    "fondo": "amarillo",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.3,
+    "flecha": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 67.12,
+   "desde": 39.0,
+   "hasta": 40.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 40.4,
+   "hasta": 43.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.18,
+    1.05
+   ]
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "titulo",
+   "desde": 0,
+   "hasta": 2.55,
+   "lineas": [
+    [
+     "THE BEST",
+     "amarillo"
+    ],
+    [
+     "GAME",
+     "blanco"
+    ],
+    [
+     "EVER MADE?",
+     "rosa"
+    ]
+   ],
+   "pastilla": "GTA 6"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "99",
+   "desde": 5.3,
+   "hasta": 6.6,
+   "color": "amarillo",
+   "giro": false
+  },
+  {
+   "tipo": "golpe",
+   "texto": "ONLY ONE GAME",
+   "desde": 6.9,
+   "hasta": 8.9,
+   "color": "rosa",
+   "giro": false
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 9.8,
+   "hasta": 12.5,
+   "items": [
+    {
+     "texto": "ZELDA: OCARINA OF TIME",
+     "fondo": "amarillo",
+     "desde": 9.9,
+     "y": 760
+    },
+    {
+     "texto": "1998",
+     "fondo": "rosa",
+     "color": "blanco",
+     "desde": 11.4,
+     "y": 880
+    }
+   ]
+  },
+  {
+   "tipo": "golpe",
+   "texto": "118 PERFECT",
+   "desde": 18.0,
+   "hasta": 19.6,
+   "color": "amarillo",
+   "giro": false
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 20.1,
+   "hasta": 23.6,
+   "items": [
+    {
+     "texto": "IGN: 10",
+     "fondo": "amarillo",
+     "icono": "ok",
+     "desde": 20.2,
+     "y": 760
+    },
+    {
+     "texto": "GAMESPOT: 10",
+     "fondo": "rosa",
+     "color": "blanco",
+     "icono": "ok",
+     "desde": 22.2,
+     "y": 880
+    }
+   ]
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 27.2,
+   "hasta": 30.6,
+   "items": [
+    {
+     "texto": "GTA 4: 98",
+     "fondo": "amarillo",
+     "desde": 27.3,
+     "y": 760
+    },
+    {
+     "texto": "GTA 5: 97",
+     "fondo": "amarillo",
+     "desde": 28.8,
+     "y": 880
+    },
+    {
+     "texto": "GTA 6: 99",
+     "fondo": "rosa",
+     "color": "blanco",
+     "icono": "ok",
+     "desde": 30.0,
+     "y": 1000
+    }
+   ]
+  },
+  {
+   "tipo": "golpe",
+   "texto": "BEAT BOTH",
+   "desde": 31.0,
+   "hasta": 32.6,
+   "color": "rosa",
+   "giro": true
+  },
+  {
+   "tipo": "cta",
+   "desde": 40.6,
+   "hasta": 99,
+   "lineas": [
+    "FOLLOW",
+    "FOR MORE GTA 6 SECRETS"
+   ]
+  }
+ ]
+}

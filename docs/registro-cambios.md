@@ -393,3 +393,4 @@
 - 07/12 08:55 · Preproducción: 4 preproducidos; Short 35 re-comprobado (el truco del garaje sigue sin parche).
 - 07/12 09:40 · Investigación diaria: ideas 112-117 (Christine, el coche poseído ✅; coche de Dom ✅; búnker del presidente con tanque ✅; abandono por capítulos 🟡; búnker de Frampton 🟡; LARGO todos los easter eggs ✅). Recomendadas: coche de Dom (🔥 9,8) y búnker (🔥 9,1). Bulos en X: GTA 6 en PC el 25/12 y retraso al 17/12.
 - 07/12 11:54 · Preproducción: 4 preproducidos, sin cambios.
+- 07/12 14:26 · Fábrica (Ford): Short 06 «Is GTA 6 the Best Game Ever Made? 🏆» (43 s, −14,1 LUFS, examen 9,7/10 APTO, La Bestia 7,1) subido https://youtu.be/hGLdNkh_EgM, programado jueves 10/12 00:30. Oficina: publicar v90 (vista previa), calendario v16, equipo v27.

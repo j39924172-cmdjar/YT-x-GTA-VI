@@ -1,5 +1,5 @@
 # 06 · GTA 6 iguala la nota más alta de la historia — investigación (Jarvis + Nobita)
-Estado: **preproducción** (falta voz y montaje). Fecha: 19/11/2026. Origen: idea 7 del banco (investigación diaria, día de lanzamiento).
+Estado: producido (07/12/2026, fábrica de Ford) · sale el jueves 10/12 a las 00:30 de Madrid, el día de The Game Awards.
 
 ## Datos verificados (dos medios fiables o más)
 1. **99 en Metacritic al salir, empatado con The Legend of Zelda: Ocarina of Time como la nota más alta del sitio.**
