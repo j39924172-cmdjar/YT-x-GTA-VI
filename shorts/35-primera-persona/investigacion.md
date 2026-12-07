@@ -20,3 +20,6 @@ Estado: preproducción · Fecha: 05/12/2026 · Idea 86 del banco (🔥 9,3) · F
 - 🟡 Fecha del parche: 30/11 o 01/12 según el medio → no decir día.
 - 🟡 El truco del garaje puede caer en el próximo parche (se espera hacia el 07/12): revisar antes de producir. Si ya lo han quitado, cambiar el final: «And Rockstar patched that one too».
 - No hay modo oficial: no afirmar que vaya a llegar.
+
+## Repaso 07/12 08:55 (Nobita)
+- No hay noticias de un parche nuevo que quite el truco del garaje: lo último es la actualización 930.087.001 (v1.003, 30/11), que quitó el truco del móvil (Den of Geek, Gfinity, IBTimes UK, Dexerto). El final «For now, you still can» sigue valiendo. Volver a mirar justo antes de producir.
