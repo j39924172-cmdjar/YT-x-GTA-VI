@@ -392,3 +392,4 @@
 - 06/12 20:54 · Preproducción: 4 preproducidos, sin cambios.
 - 07/12 08:55 · Preproducción: 4 preproducidos; Short 35 re-comprobado (el truco del garaje sigue sin parche).
 - 07/12 09:40 · Investigación diaria: ideas 112-117 (Christine, el coche poseído ✅; coche de Dom ✅; búnker del presidente con tanque ✅; abandono por capítulos 🟡; búnker de Frampton 🟡; LARGO todos los easter eggs ✅). Recomendadas: coche de Dom (🔥 9,8) y búnker (🔥 9,1). Bulos en X: GTA 6 en PC el 25/12 y retraso al 17/12.
+- 07/12 11:54 · Preproducción: 4 preproducidos, sin cambios.
