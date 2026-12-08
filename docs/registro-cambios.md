@@ -404,3 +404,4 @@
 - 08/12 13:35 · Fábrica (Ford): Short 37 «What Happens If Jason Opens This Farm Garage in GTA 6? 👻» (49,2 s, −14,0 LUFS, examen 9,5/10 APTO, La Bestia 10/10) listo para el viernes 11/12 00:30. Pendiente de subir: el permiso de YouTube caducó (código nuevo enviado a Adam). Pausa de 1,4 s recortada en la matrícula.
 - 08/12 13:50 · Permiso de YouTube: el código LWG-JFT-BTVY caducó sin aprobar. Short 37 sigue pendiente de subir (viernes 11/12 00:30).
 - 08/12 14:55 · Preproducción: Short 37 ya producido → preparado el Short 39 «What Happens If Brands Try to Get Into GTA 6? 📺» (idea 120; La Bestia 8,6). Preproducidos: 28, 35, 38, 39.
+- 08/12 17:53 · Preproducción: 4 preproducidos (28, 35, 38, 39), sin cambios.
