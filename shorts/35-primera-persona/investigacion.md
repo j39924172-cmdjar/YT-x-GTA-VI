@@ -1,5 +1,5 @@
 # Short 35 · What Happens If Jason Plays in First Person? — investigación
-Estado: preproducción · Fecha: 05/12/2026 · Idea 86 del banco (🔥 9,3) · Formato: ¿qué pasa si…? · noticia · historia con giro
+Estado: producido 08/12, sale viernes 11/12 18:30 · Preparado: 05/12/2026 · Idea 86 del banco (🔥 9,3) · Formato: ¿qué pasa si…? · noticia · historia con giro
 
 ## Datos verificados
 1. ✅ **GTA 6 salió sin modo en primera persona oficial.** Rockstar no ha anunciado ese modo (Kotaku, Yahoo/Tech, Power Up Gaming).

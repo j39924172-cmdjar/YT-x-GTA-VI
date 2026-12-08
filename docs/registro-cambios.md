@@ -405,3 +405,4 @@
 - 08/12 13:50 · Permiso de YouTube: el código LWG-JFT-BTVY caducó sin aprobar. Short 37 sigue pendiente de subir (viernes 11/12 00:30).
 - 08/12 14:55 · Preproducción: Short 37 ya producido → preparado el Short 39 «What Happens If Brands Try to Get Into GTA 6? 📺» (idea 120; La Bestia 8,6). Preproducidos: 28, 35, 38, 39.
 - 08/12 17:53 · Preproducción: 4 preproducidos (28, 35, 38, 39), sin cambios.
+- 08/12 19:30 · Fábrica (Ford): Short 35 «What Happens If Jason Plays GTA 6 in First Person? 👀» (48,4 s, −14,1 LUFS, examen 9,5/10 APTO, La Bestia 10/10) listo para el viernes 11/12 18:30. Gancho acortado («…plays in first person?») para que dure ≤ 3 s. Pendientes de subir: 37 y 35 (permiso de YouTube, código XCM-ZFC-SQZJ enviado).
