@@ -1,0 +1,541 @@
+{
+ "voz": "voz.mp3",
+ "palabras": "palabras.json",
+ "salida": "final.mp4",
+ "fuente": "Footage: Rockstar Games",
+ "marca": "VICECITY DAYS TV",
+ "musica": {
+  "bpm": 120,
+  "volumen": 0.3
+ },
+ "palabras_clave": [
+  "possessed",
+  "farm.",
+  "garage.",
+  "Open",
+  "red",
+  "red.",
+  "crazier.",
+  "Christine,",
+  "Stephen",
+  "King's",
+  "phantom",
+  "plate.",
+  "Possessed.",
+  "Follow",
+  "secrets."
+ ],
+ "escenas": [
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 59.95,
+   "desde": 0,
+   "hasta": 2.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_02.jpg",
+   "desde": 2.6,
+   "hasta": 4.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_04.jpg",
+   "desde": 4.4,
+   "hasta": 7.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.18,
+    1.05
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 39.05,
+   "desde": 7.4,
+   "hasta": 8.7,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 8.7,
+   "hasta": 10.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Mount_Kalaga_National_Park_02.jpg",
+   "desde": 10.4,
+   "hasta": 12.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.05,
+    1.18
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 26.42,
+   "desde": 12.4,
+   "hasta": 13.8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 9.08,
+   "desde": 13.8,
+   "hasta": 14.8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_02.jpg",
+   "desde": 14.8,
+   "hasta": 16.6,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.47000000000000003,
+    0.5700000000000001
+   ],
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "etiqueta": {
+    "texto": "OPEN IT",
+    "fondo": "rosa",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.2,
+    "flecha": [
+     0.45,
+     0.55
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 16.6,
+   "hasta": 19.8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.jpg",
+   "desde": 19.8,
+   "hasta": 22.8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.05,
+    1.22
+   ],
+   "etiqueta": {
+    "texto": "LOOK CLOSER",
+    "fondo": "amarillo",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.4,
+    "flecha": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "img": "capturas/Grassrivers_08.jpg",
+   "desde": 22.8,
+   "hasta": 24.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.1,
+    1.3
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 2.72,
+   "desde": 24.4,
+   "hasta": 26.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 7.02,
+   "desde": 26.4,
+   "hasta": 28.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 35.12,
+   "desde": 28.6,
+   "hasta": 29.9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 55.22,
+   "desde": 29.9,
+   "hasta": 31.2,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 5.25,
+   "desde": 31.2,
+   "hasta": 32.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 73.85,
+   "desde": 32.6,
+   "hasta": 35.0,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 35.0,
+   "hasta": 36.8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Grassrivers_08.jpg",
+   "desde": 36.8,
+   "hasta": 39.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.3,
+    1.6
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.jpg",
+   "desde": 39.6,
+   "hasta": 42.6,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "foco_fin": [
+    0.52,
+    0.5700000000000001
+   ],
+   "zoom": [
+    1.2,
+    1.6
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 59.95,
+   "desde": 42.6,
+   "hasta": 45.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 45.6,
+   "hasta": 48.0,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 63.22,
+   "desde": 48.0,
+   "hasta": 49.3,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "titulo",
+   "desde": 0,
+   "hasta": 2.5,
+   "lineas": [
+    [
+     "POSSESSED",
+     "rosa"
+    ],
+    [
+     "CAR",
+     "blanco"
+    ],
+    [
+     "IN GTA 6?",
+     "amarillo"
+    ]
+   ],
+   "pastilla": "SECRET"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "HIDDEN ON A FARM",
+   "desde": 3.0,
+   "hasta": 4.4,
+   "color": "amarillo",
+   "giro": false
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 7.2,
+   "hasta": 11.4,
+   "items": [
+    {
+     "texto": "OLD FARMHOUSE",
+     "fondo": "amarillo",
+     "desde": 7.2,
+     "y": 760
+    },
+    {
+     "texto": "TINY GARAGE",
+     "fondo": "rosa",
+     "color": "blanco",
+     "desde": 10.1,
+     "y": 880
+    }
+   ]
+  },
+  {
+   "tipo": "golpe",
+   "texto": "OPEN THE DOOR",
+   "desde": 15.1,
+   "hasta": 16.6,
+   "color": "rosa",
+   "giro": false
+  },
+  {
+   "tipo": "golpe",
+   "texto": "RED HEADLIGHTS",
+   "desde": 21.5,
+   "hasta": 23.2,
+   "color": "rosa",
+   "giro": false
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 26.8,
+   "hasta": 31.3,
+   "items": [
+    {
+     "texto": "CHRISTINE",
+     "fondo": "rosa",
+     "color": "blanco",
+     "desde": 26.9,
+     "y": 760
+    },
+    {
+     "texto": "STEPHEN KING",
+     "fondo": "amarillo",
+     "desde": 28.8,
+     "y": 880
+    }
+   ]
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 34.3,
+   "hasta": 37.2,
+   "items": [
+    {
+     "texto": "PHANTOM CAR",
+     "fondo": "amarillo",
+     "icono": "ok",
+     "desde": 34.4,
+     "y": 820
+    }
+   ]
+  },
+  {
+   "tipo": "golpe",
+   "texto": "P05 ESD",
+   "desde": 40.6,
+   "hasta": 41.8,
+   "color": "amarillo",
+   "giro": false
+  },
+  {
+   "tipo": "golpe",
+   "texto": "POSSESSED",
+   "desde": 41.8,
+   "hasta": 43.2,
+   "color": "rosa",
+   "giro": true
+  },
+  {
+   "tipo": "cta",
+   "desde": 46.4,
+   "hasta": 99,
+   "lineas": [
+    "FOLLOW",
+    "FOR MORE GTA 6 SECRETS"
+   ]
+  }
+ ]
+}

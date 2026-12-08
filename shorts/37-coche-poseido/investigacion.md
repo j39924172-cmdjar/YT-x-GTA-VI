@@ -1,5 +1,5 @@
 # Short 37 · What Happens If Jason Opens This Farm Garage in GTA 6? — investigación
-Estado: preproducción · Fecha: 07/12/2026 · Idea 112 del banco · Formato: ¿qué pasa si…? · secreto · easter egg de terror · historia con giro
+Estado: producido 08/12, sale viernes 11/12 00:30 · Preparado: 07/12/2026 · Idea 112 del banco · Formato: ¿qué pasa si…? · secreto · easter egg de terror · historia con giro
 
 ## Datos verificados
 1. ✅ **En un garaje pequeño frente a una granja del norte del condado de Leonard hay un coche escondido.** (Dexerto wiki, Dread Central)
