@@ -23,3 +23,6 @@ Estado: preproducción · Fecha: 05/12/2026 · Idea 86 del banco (🔥 9,3) · F
 
 ## Repaso 07/12 08:55 (Nobita)
 - No hay noticias de un parche nuevo que quite el truco del garaje: lo último es la actualización 930.087.001 (v1.003, 30/11), que quitó el truco del móvil (Den of Geek, Gfinity, IBTimes UK, Dexerto). El final «For now, you still can» sigue valiendo. Volver a mirar justo antes de producir.
+
+## Repaso 08/12 08:55 (Nobita)
+- Sigue sin aparecer un parche que quite el truco del garaje. Lo último sigue siendo la actualización 930.087.001 (30/11), según Gfinity, Den of Geek, IBTimes UK y Kotaku. El final «For now, you still can» sigue valiendo.
