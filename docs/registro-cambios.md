@@ -400,3 +400,4 @@
 - 07/12 21:55 · Preproducción: Short 36 ya producido → preparado el Short 38 «GTA 6 Car Tricks #7: How to Drift Like a Pro 🚗» (idea 96, 🔥 9,2). Citas literales pendientes de comprobar al producir (la red bloquea las guías). Preproducidos: 28, 35, 37, 38.
 - 08/12 08:55 · Preproducción: 4 preproducidos (28, 35, 37, 38); el truco del Short 35 sigue sin parche.
 - 08/12 09:47 · Investigación diaria: ideas 118-122 (alienígena que te hace más fuerte ✅; peleas con peatones que escalan ✅; GTA 6 sin anuncios reales ✅; secreto zombi de Undead Nightmare 🟡; LARGO todas las mejoras permanentes ✅). Recomendadas: la pelea (🔥 8,9) y el alienígena (🔥 7,2). X: GTA VI en la final del Players' Voice (votar hasta el 9/12); «Online confirmado» sin fuente oficial.
+- 08/12 11:53 · Preproducción: 4 preproducidos (28, 35, 37, 38) con 🔥 alto, sin cambios. Permiso de YouTube caducado: código enviado a Adam.
