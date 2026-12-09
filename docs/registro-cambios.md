@@ -407,3 +407,4 @@
 - 08/12 17:53 · Preproducción: 4 preproducidos (28, 35, 38, 39), sin cambios.
 - 08/12 19:30 · Fábrica (Ford): Short 35 «What Happens If Jason Plays GTA 6 in First Person? 👀» (48,4 s, −14,1 LUFS, examen 9,5/10 APTO, La Bestia 10/10) listo para el viernes 11/12 18:30. Gancho acortado («…plays in first person?») para que dure ≤ 3 s. Pendientes de subir: 37 y 35 (permiso de YouTube, código XCM-ZFC-SQZJ enviado).
 - 08/12 21:15 · Preproducción: Short 40 «What Happens If Jason Opens This Portal in GTA 6? 🌀» (idea 100, 🔥 9,3; La Bestia 10). Datos en 6 medios; la moto y el color de la camisa no coinciden y se dejan fuera. Citas literales del cuerpo pendientes porque el proxy bloquea las webs. Lote: 28, 38, 39, 40.
+- 09/12 08:53 · Preproducción: lote lleno (28, 38, 39, 40). Ninguno baja de 🔥 3 y ninguno dice «Fact one». Las citas literales del 38 siguen bloqueadas por el proxy. Sin cambios.
