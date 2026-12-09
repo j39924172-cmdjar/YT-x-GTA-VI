@@ -409,3 +409,4 @@
 - 08/12 21:15 · Preproducción: Short 40 «What Happens If Jason Opens This Portal in GTA 6? 🌀» (idea 100, 🔥 9,3; La Bestia 10). Datos en 6 medios; la moto y el color de la camisa no coinciden y se dejan fuera. Citas literales del cuerpo pendientes porque el proxy bloquea las webs. Lote: 28, 38, 39, 40.
 - 09/12 08:53 · Preproducción: lote lleno (28, 38, 39, 40). Ninguno baja de 🔥 3 y ninguno dice «Fact one». Las citas literales del 38 siguen bloqueadas por el proxy. Sin cambios.
 - 09/12 09:23 · Investigación diaria: ideas 123-127 (árbol Old Goliath, Car Tricks #9 ajuste de conducción, NPC enfadados, bulo del PC 🟡, largo «Every Hidden Interaction»). Recomendadas hoy: 123 y 124. Bulo en X: GTA 6 en PC el 25/12 (falso).
+- 09/12 11:53 · Preproducción: lote lleno (28, 38, 39, 40). Con las notas nuevas, todos superan 🔥 3. Sin cambios. Siguiente cuando haya hueco: Car Tricks #9 (🔥 8,5).
