@@ -44,6 +44,12 @@ def leer() -> dict:
     if not shorts:  # respaldo si cambia el formato de la página
         for titulo, vistas in re.findall(r'"overlayMetadata":\{"primaryText":\{"content":"([^"]+)"\},"secondaryText":\{"content":"([^"]+)"', html):
             shorts.append({"id": "", "titulo": json.loads(f'"{titulo}"'), "vistas": numero(vistas)})
+    if not shorts:  # formato de diciembre de 2026: las vistas van en "secondRow"
+        for vid, titulo, vistas in re.findall(
+                r'"shortsLockupViewModel":\{"entityId":"shorts-shelf-item-([\w-]+)".*?"overlayMetadata":\{"primaryText":\{"content":"([^"]+)"\},"secondRow":\{"metadataParts":\[\{"text":\{"content":"([^"]+)"',
+                html, flags=re.S):
+            if vid not in {s["id"] for s in shorts}:
+                shorts.append({"id": vid, "titulo": json.loads(f'"{titulo}"'), "vistas": numero(vistas)})
     if not subs and not shorts:
         raise SystemExit("No se pudo leer el canal (¿www.youtube.com bloqueado o la página cambió?)")
     return {"fecha": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
