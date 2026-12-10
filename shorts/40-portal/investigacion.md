@@ -1,5 +1,5 @@
 # Short 40 · What Happens If Jason Opens This Portal in GTA 6? 🌀 — investigación
-Estado: preproducción · Fecha: 08/12/2026 · Idea 100 del banco (🔥 9,3) · Formato: secreto · ¿qué pasa si…? · historia con giro · 📡 X Trending «Vice City Portal Easter Egg»
+Estado: producido 10/12 · sale sábado 12/12 18:30 · Preproducido: 08/12/2026 · Idea 100 del banco (🔥 9,3) · Formato: secreto · ¿qué pasa si…? · historia con giro · 📡 X Trending «Vice City Portal Easter Egg»
 
 ## Datos (2 o más medios coinciden)
 1. ✅ **Un puzle de 12 subestaciones eléctricas por todo Leonida.** Hay que activarlas todas; después llega un mensaje de un número desconocido que te manda a la central de Turtle Head (VICE, Notebookcheck, GGRecon, Shacknews).

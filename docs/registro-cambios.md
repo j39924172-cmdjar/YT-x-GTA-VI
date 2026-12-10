@@ -421,3 +421,4 @@
 - 10/12 15:00 · Preproducción: Short 41 «What Happens If Jason Hits This Block in GTA 6? 🍄» (idea 101, La Bestia 10, 136 palabras) en shorts/41-bloque. Lote: 28, 39, 40, 41. Oficina: agenda v39, investigacion v54, actividad.
 - 10/12 17:48 · Repaso del canal: 21 suscriptores, 32.811 visualizaciones (+35). Huracán +26; el 36 ya publicado. Oficina: canal v82, publicar v107.
 - 10/12 17:53 · Preproducción: lote 4 de 4 (28, 39, 40, 41); formato correcto, nada que sustituir. Oficina: agenda v40, actividad.
+- 10/12 19:45 · Fábrica (Ford): Short 40 «What Happens If Jason Opens This Portal in GTA 6? 🌀» producido (51,8 s, −14,1 LUFS, examen 9,5 APTO) para el sábado 12/12 18:30 (2026-12-12T17:30Z). Pastilla «KENT PAUL» cambiada a «MALIBU CLUB» para no ponerla sobre otro personaje. Sin subir: código de YouTube MFB-JFB-FSBD pendiente de aprobar. Oficina: publicar v108, equipo v31, actividad.
