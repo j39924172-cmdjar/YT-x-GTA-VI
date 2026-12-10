@@ -1,0 +1,498 @@
+{
+ "voz": "voz.mp3",
+ "palabras": "palabras.json",
+ "salida": "final.mp4",
+ "fuente": "Footage: Rockstar Games",
+ "marca": "VICECITY DAYS TV",
+ "musica": {
+  "bpm": 128,
+  "volumen": 0.3
+ },
+ "palabras_clave": [
+  "wrong",
+  "fault.",
+  "handbrake.",
+  "speed",
+  "drift.",
+  "thing.",
+  "other",
+  "Countersteer",
+  "better.",
+  "rear-wheel",
+  "Wait",
+  "score",
+  "style.",
+  "Follow",
+  "secrets."
+ ],
+ "escenas": [
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 0,
+   "hasta": 1.8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 7.02,
+   "desde": 1.8,
+   "hasta": 4.1,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 26.42,
+   "desde": 4.1,
+   "hasta": 5.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 39.05,
+   "desde": 5.4,
+   "hasta": 6.9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 11.95,
+   "desde": 6.9,
+   "hasta": 9.0,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/ULTIMATE_EDITION_WYMAN_CAR_COLLECTION_02.jpg",
+   "desde": 9.0,
+   "hasta": 12.4,
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "foco_fin": [
+    0.52,
+    0.5700000000000001
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "etiqueta": {
+    "texto": "REAR WHEELS",
+    "fondo": "amarillo",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.4,
+    "flecha": [
+     0.62,
+     0.62
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 12.4,
+   "hasta": 14.2,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 59.95,
+   "desde": 14.2,
+   "hasta": 16.9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 2.72,
+   "desde": 16.9,
+   "hasta": 19.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 55.22,
+   "desde": 19.4,
+   "hasta": 21.5,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 21.5,
+   "hasta": 23.0,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 63.22,
+   "desde": 23.0,
+   "hasta": 25.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 5.25,
+   "desde": 25.4,
+   "hasta": 26.9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 7.02,
+   "desde": 26.9,
+   "hasta": 29.6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.jpg",
+   "desde": 29.6,
+   "hasta": 33.2,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "etiqueta": {
+    "texto": "LIGHT + POWERFUL",
+    "fondo": "rosa",
+    "pos": [
+     540,
+     1600
+    ],
+    "desde": 0.4,
+    "flecha": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 35.12,
+   "desde": 33.2,
+   "hasta": 35.3,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 35.3,
+   "hasta": 37.9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 37.9,
+   "hasta": 41.4,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.52,
+    0.52
+   ],
+   "zoom": [
+    1.18,
+    1.05
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 9.08,
+   "desde": 41.4,
+   "hasta": 43.0,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 11.95,
+   "desde": 43.0,
+   "hasta": 44.8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 32.85,
+   "desde": 44.8,
+   "hasta": 46.3,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 73.85,
+   "desde": 46.3,
+   "hasta": 48.9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.08
+   ]
+  }
+ ],
+ "capas": [
+  {
+   "tipo": "titulo",
+   "desde": 0,
+   "hasta": 2.3,
+   "lineas": [
+    [
+     "DRIFTING",
+     "amarillo"
+    ],
+    [
+     "WRONG?",
+     "blanco"
+    ],
+    [
+     "IN GTA 6",
+     "rosa"
+    ]
+   ],
+   "pastilla": "CAR TRICKS #7"
+  },
+  {
+   "tipo": "golpe",
+   "texto": "SPEED FIRST",
+   "desde": 9.3,
+   "hasta": 10.8,
+   "color": "amarillo",
+   "giro": false
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 12.5,
+   "hasta": 15.0,
+   "items": [
+    {
+     "texto": "X · PLAYSTATION",
+     "fondo": "amarillo",
+     "desde": 12.6,
+     "y": 760
+    },
+    {
+     "texto": "A · XBOX",
+     "fondo": "rosa",
+     "color": "blanco",
+     "desde": 13.5,
+     "y": 880
+    }
+   ]
+  },
+  {
+   "tipo": "golpe",
+   "texto": "STEER THE OTHER WAY",
+   "desde": 20.6,
+   "hasta": 22.0,
+   "color": "rosa",
+   "giro": false
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 22.6,
+   "hasta": 27.0,
+   "items": [
+    {
+     "texto": "TURN MORE",
+     "fondo": "amarillo",
+     "desde": 23.2,
+     "y": 760
+    },
+    {
+     "texto": "COUNTERSTEER MORE",
+     "fondo": "rosa",
+     "color": "blanco",
+     "desde": 25.7,
+     "y": 880
+    }
+   ]
+  },
+  {
+   "tipo": "golpe",
+   "texto": "REAR-WHEEL DRIVE",
+   "desde": 31.4,
+   "hasta": 32.9,
+   "color": "amarillo",
+   "giro": false
+  },
+  {
+   "tipo": "golpe",
+   "texto": "NO DRIFT SCORE",
+   "desde": 38.4,
+   "hasta": 40.0,
+   "color": "rosa",
+   "giro": true
+  },
+  {
+   "tipo": "pastillas",
+   "desde": 40.0,
+   "hasta": 42.7,
+   "items": [
+    {
+     "texto": "NO POINTS",
+     "fondo": "amarillo",
+     "icono": "no",
+     "desde": 40.0,
+     "y": 760
+    },
+    {
+     "texto": "NO RACES",
+     "fondo": "rosa",
+     "color": "blanco",
+     "icono": "no",
+     "desde": 40.8,
+     "y": 880
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "desde": 46.2,
+   "hasta": 99,
+   "lineas": [
+    "FOLLOW",
+    "FOR MORE GTA 6 SECRETS"
+   ]
+  }
+ ]
+}

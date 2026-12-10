@@ -1,5 +1,5 @@
 # Short 38 · GTA 6 Car Tricks #7: How to Drift Like a Pro — investigación
-Estado: preproducción · Fecha: 07/12/2026 · Idea 96 del banco (🔥 9,2) · Formato: truco · serie Car Tricks #7 · historia con giro
+Estado: producido 10/12 · sale sábado 12/12 00:30 · Fecha: 07/12/2026 · Idea 96 del banco (🔥 9,2) · Formato: truco · serie Car Tricks #7 · historia con giro
 
 ## Datos verificados (coinciden varias guías)
 1. ✅ **Se derrapa con el freno de mano (X en PS5, A en Xbox) mientras giras a velocidad; sin velocidad no hay derrape.** Según una guía, el propio texto de Ayuda del juego lo explica así (games.gg, allthings.how, TechWiser, GTABase).
@@ -14,6 +14,7 @@ Estado: preproducción · Fecha: 07/12/2026 · Idea 96 del banco (🔥 9,2) · F
 - Ayuda del juego, según games.gg: “hold the handbrake while turning at speed”.
 - Guías (games.gg/TheDroidGuy): “countersteer” para no trompear.
 - Mobsters Daily: Rockstar “has not published official drift stats”.
+- GamesRadar+ (titular, cita de Rockstar sobre la conducción): “GTA 6 driving is the best parts of GTA 4 but with the accessibility of GTA 5, says Rockstar boss” — https://www.gamesradar.com/games/grand-theft-auto/gta-6-driving-is-the-best-parts-of-gta-4-but-with-the-accessibility-of-gta-5-says-rockstar-boss/
 
 ## Cuidado
 - 🟡 El mejor coche NO es consenso (Elegy según games.gg; Vapid Dominator según Mobsters Daily) → decir «a light, powerful rear-wheel-drive car», sin nombrar uno.

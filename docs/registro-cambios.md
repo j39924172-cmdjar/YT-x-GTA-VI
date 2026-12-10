@@ -417,3 +417,4 @@
 - 10/12 08:53 · Preproducción: lote lleno (28, 38, 39, 40). Sin cambios.
 - 10/12 09:23 · Investigación diaria: ideas 128-132 (¿mapa pequeño?, truco del dinero, Manatees = Dolphins, caja de 399 $, largo «Every Real Place, Team and Brand GTA 6 Parodies»). Recomendadas hoy: 125 (NPC enfadados, 🔥 9,3) y 128. Bulo en X: PC el 25/12; «Rockstar parcheó el truco del dinero» sin confirmar.
 - 10/12 11:53 · Preproducción: lote lleno (28, 38, 39, 40), todos con 🔥 de 5 o más. Sin cambios.
+- 10/12 · Fábrica (Ford): Short 38 «GTA 6 Car Tricks #7: What Happens If Jason Pulls the Handbrake? 🚗» (La Bestia 10, 48,5 s, −14,0 LUFS, examen 9,5 APTO) para el sábado 12/12 00:30. Pendiente de subir con 37 y 35 (permiso de YouTube, código KVF-RDQ-SNJB).
