@@ -416,3 +416,4 @@
 - 09/12 23:49 · Repaso del canal: YouTube cambió el formato de la página de Shorts (las vistas van en «secondRow»); canal.py lee el formato nuevo. Short 06 publicado. 32.745 visualizaciones, 21 suscriptores.
 - 10/12 08:53 · Preproducción: lote lleno (28, 38, 39, 40). Sin cambios.
 - 10/12 09:23 · Investigación diaria: ideas 128-132 (¿mapa pequeño?, truco del dinero, Manatees = Dolphins, caja de 399 $, largo «Every Real Place, Team and Brand GTA 6 Parodies»). Recomendadas hoy: 125 (NPC enfadados, 🔥 9,3) y 128. Bulo en X: PC el 25/12; «Rockstar parcheó el truco del dinero» sin confirmar.
+- 10/12 11:53 · Preproducción: lote lleno (28, 38, 39, 40), todos con 🔥 de 5 o más. Sin cambios.
