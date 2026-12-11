@@ -428,3 +428,4 @@
 - 11/12 08:53 · Preproducción: lote 4 de 4 (28, 39, 41, 42); formato correcto, nada que sustituir. Oficina: agenda v42, actividad.
 - 11/12 09:23 · Investigación diaria: 4 ideas nuevas (133 cromos Panini, 134 BAFTA, 135 «Never Commits a Crime», 136 LARGO «Every Way to Get Rich»); 126 (PC) pasa a ✅. Recomendadas hoy: «Never Commits a Crime» (🔥 7,0) y «NFL team» (🔥 6,4). Bulo en X: Rob Nelson «sin online» en The Game Awards (Rockstar no estuvo). Aviso en el Short 35: posible parche del truco del garaje sin confirmar. Oficina: investigacion v56, virales v24, largos v20, referentes v21, tendencias v25.
 - 11/12 11:48 · Repaso del canal: 21 suscriptores (YouTube no los mostró; último dato), 33.853 visualizaciones (+10). Oficina: canal v85, publicar v111.
+- 11/12 11:53 · Preproducción: lote 4 de 4 (28, 39, 41, 42), nada que sustituir. Short 42: giro reforzado con GTABoom (3 medios dicen que el truco cayó el 8/12). Oficina: agenda v43, actividad.
