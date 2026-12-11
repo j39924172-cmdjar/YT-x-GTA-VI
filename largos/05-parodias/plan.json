@@ -3240,7 +3240,7 @@
    "lineas": [
     "Everglades = \"River of Grass\"",
     "Marjory Stoneman Douglas · 1947",
-    "River of Grass → GRASSRIVERS"
+    "River of Grass = GRASSRIVERS"
    ],
    "desde": 202.36,
    "hasta": 213.36
@@ -3256,8 +3256,8 @@
    "tipo": "lista",
    "titulo": "Fans matched",
    "lineas": [
-    "Airport → Miami International",
-    "Hotel Dixon → Hotel Victor, Ocean Drive",
+    "Airport = Miami International",
+    "Hotel Dixon = Hotel Victor, Ocean Drive",
     "20 landmarks mapped (Miami New Times)"
    ],
    "desde": 286.28,
@@ -3283,7 +3283,7 @@
    "lineas": [
     "Orange + turquoise",
     "A sea animal from Miami",
-    "Dolphins → MANATEES"
+    "Dolphins = MANATEES"
    ],
    "desde": 359.56,
    "hasta": 369.56
@@ -3299,11 +3299,11 @@
    "tipo": "lista",
    "titulo": "Every brand is fake",
    "lineas": [
-    "eCola → Coca-Cola",
-    "Pißwasser → cheap beer",
-    "Snapmatic → Instagram",
-    "Ryde Me → Uber",
-    "Weazel News → cable news"
+    "eCola = Coca-Cola",
+    "Pißwasser = cheap beer",
+    "Snapmatic = Instagram",
+    "Ryde Me = Uber",
+    "Weazel News = cable news"
    ],
    "desde": 420.06,
    "hasta": 444.74
@@ -3377,14 +3377,14 @@
    "tipo": "lista",
    "titulo": "Every real thing",
    "lineas": [
-    "Leonida → Florida (+1 mountain)",
-    "Ambrosia → Sweetest Town",
-    "Grassrivers → River of Grass",
-    "Leonida Keys → Florida Keys",
-    "Vice City → Miami (remixed)",
-    "Manatees → Dolphins",
-    "Brands → fake on purpose",
-    "Angry people → us"
+    "Leonida = Florida (+1 mountain)",
+    "Ambrosia = Sweetest Town",
+    "Grassrivers = River of Grass",
+    "Leonida Keys = Florida Keys",
+    "Vice City = Miami (remixed)",
+    "Manatees = Dolphins",
+    "Brands = fake on purpose",
+    "Angry people = us"
    ],
    "desde": 695.18,
    "hasta": 725.36
