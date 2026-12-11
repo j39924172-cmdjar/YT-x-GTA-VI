@@ -425,3 +425,4 @@
 - 10/12 20:53 · Preproducción: Short 42 «What Happens If Jason Uses the Money Glitch in GTA 6? 💰» (idea 129, La Bestia 10, 144 palabras). Novedad: tras la actualización del 8/12 los jugadores dicen que el truco ya no funciona (Sirus Gaming, Playday; no oficial) → es el giro. Lote: 28, 39, 41, 42. Oficina: agenda v41, investigacion v55.
 - 10/12 23:48 · Repaso del canal: 21 suscriptores, 33.818 visualizaciones (+1.007). El 36 «Too Broke» hace 1.000 en 6 h → propuesta de serie de dinero de Jason. Oficina: canal v83, publicar v109.
 - 11/12 05:48 · Repaso del canal: 21 suscriptores, 33.843 visualizaciones (+25). Oficina: canal v84, publicar v110.
+- 11/12 08:53 · Preproducción: lote 4 de 4 (28, 39, 41, 42); formato correcto, nada que sustituir. Oficina: agenda v42, actividad.
