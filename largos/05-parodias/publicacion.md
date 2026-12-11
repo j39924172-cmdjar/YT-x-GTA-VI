@@ -1,6 +1,6 @@
 # Vídeo largo 05 · Publicación (YouTube, vídeo normal horizontal)
 
-**Archivo:** `VCDT_L05_Every_Real_Thing.mp4` (1920×1080, 30 fps, DURACION) · **Subtítulos:** `subtitulos.srt` (se suben solos con el vídeo)
+**Archivo:** `VCDT_L05_Every_Real_Thing.mp4` (1920×1080, 30 fps, 12:28) · **Subtítulos:** `subtitulos.srt` (se suben solos con el vídeo)
 **Miniatura:** ver `miniatura-prompt.md` (prompt para ChatGPT)
 
 ## Título (elige uno)
@@ -14,7 +14,17 @@ Descartado: «What Happens If Jason Visits Real Florida in GTA 6?» (10/10) porq
 Everything in GTA 6 is a joke about real life. Leonida is Florida (with one mountain Florida never had), Ambrosia looks like America's Sweetest Town, Grassrivers flips the River of Grass, Vice City remixes Miami, the Vice City Manatees are the Dolphins, every brand is fake on purpose… and the angriest people in the game are a parody of us. Which one had you fooled?
 
 CHAPTERS
-CAPITULOS
+0:00 Intro
+0:26 The state: Leonida is Florida
+1:49 The towns: Ambrosia
+3:11 The wild side: Grassrivers and the Keys
+4:33 The city: Vice City vs Miami
+5:53 The team: Manatees vs Dolphins
+6:47 The brands: all fake on purpose
+8:07 The real shop
+9:24 The people: the biggest parody
+10:39 Bonus: the first Vice City
+11:34 Everything on one screen
 
 SOURCES
 Leonida, Ambrosia, Mount Kalaga, Vice City quotes: Rockstar Games (rockstargames.com/VI)
