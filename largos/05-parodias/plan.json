@@ -1,0 +1,2603 @@
+{
+ "voz": "voz.mp3",
+ "palabras": "palabras.json",
+ "salida": "VCDT_L05_Every_Real_Thing.mp4",
+ "duracion": 536.88,
+ "bpm": 100,
+ "musica": 0.09,
+ "musica_gancho": 0.26,
+ "gancho_hasta": 19.78,
+ "sfx": [
+  [
+   0,
+   "whoosh"
+  ],
+  [
+   3.45,
+   "whoosh"
+  ],
+  [
+   5.63,
+   "whoosh"
+  ],
+  [
+   8.55,
+   "whoosh"
+  ],
+  [
+   13.93,
+   "whoosh"
+  ],
+  [
+   16.07,
+   "whoosh"
+  ],
+  [
+   0.05,
+   "golpe"
+  ],
+  [
+   3.5,
+   "golpe"
+  ],
+  [
+   8.6,
+   "golpe"
+  ],
+  [
+   13.98,
+   "golpe"
+  ],
+  [
+   16.17,
+   "golpe"
+  ],
+  [
+   16.12,
+   "subida"
+  ]
+ ],
+ "escenas": [
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 0,
+   "hasta": 3.45,
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "golpe": true,
+   "flash": true
+  },
+  {
+   "img": "capturas/Mount_Kalaga_National_Park_04.jpg",
+   "desde": 3.45,
+   "hasta": 5.63,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.53,
+    0.5
+   ],
+   "zoom": [
+    1.18,
+    1.02
+   ],
+   "golpe": true,
+   "flash": true
+  },
+  {
+   "img": "capturas/Vice_City_22.jpg",
+   "desde": 5.63,
+   "hasta": 8.55,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.53,
+    0.5
+   ],
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "golpe": true,
+   "flash": true
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 8.55,
+   "hasta": 13.93,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.53,
+    0.5
+   ],
+   "zoom": [
+    1.15,
+    1.0
+   ],
+   "golpe": true,
+   "flash": true
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 7.02,
+   "desde": 13.93,
+   "hasta": 16.07,
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "golpe": true,
+   "flash": true
+  },
+  {
+   "img": "capturas/Vice_City_01.jpg",
+   "desde": 16.07,
+   "hasta": 19.78,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.53,
+    0.5
+   ],
+   "zoom": [
+    1.12,
+    1.0
+   ],
+   "golpe": true,
+   "flash": true
+  },
+  {
+   "img": "capturas/Vice_City_01.jpg",
+   "desde": 19.78,
+   "hasta": 24.38,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 24.38,
+   "hasta": 27.98,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Mount_Kalaga_National_Park_04.jpg",
+   "desde": 27.98,
+   "hasta": 32.58,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Mount_Kalaga_National_Park_02.jpg",
+   "desde": 32.58,
+   "hasta": 37.18,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 2.72,
+   "desde": 37.18,
+   "hasta": 39.36,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Mount_Kalaga_National_Park_01.jpg",
+   "desde": 39.36,
+   "hasta": 43.96,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Mount_Kalaga_National_Park_06.jpg",
+   "desde": 43.96,
+   "hasta": 48.56,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_01.jpg",
+   "desde": 48.56,
+   "hasta": 53.16,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 53.16,
+   "hasta": 56.76,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Mount_Kalaga_National_Park_04.jpg",
+   "desde": 56.76,
+   "hasta": 61.36,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Mount_Kalaga_National_Park_02.jpg",
+   "desde": 61.36,
+   "hasta": 65.96,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 2.72,
+   "desde": 65.96,
+   "hasta": 68.14,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Mount_Kalaga_National_Park_01.jpg",
+   "desde": 68.14,
+   "hasta": 72.74,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Mount_Kalaga_National_Park_06.jpg",
+   "desde": 72.74,
+   "hasta": 77.34,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_01.jpg",
+   "desde": 77.34,
+   "hasta": 80.64,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_02.jpg",
+   "desde": 80.64,
+   "hasta": 85.24,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_04.jpg",
+   "desde": 85.24,
+   "hasta": 89.84,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 39.05,
+   "desde": 89.84,
+   "hasta": 91.17,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_01.jpg",
+   "desde": 91.17,
+   "hasta": 95.77,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_05.jpg",
+   "desde": 95.77,
+   "hasta": 100.37,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 26.42,
+   "desde": 100.37,
+   "hasta": 101.73,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_02.jpg",
+   "desde": 101.73,
+   "hasta": 106.33,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_04.jpg",
+   "desde": 106.33,
+   "hasta": 110.93,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 39.05,
+   "desde": 110.93,
+   "hasta": 112.26,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_01.jpg",
+   "desde": 112.26,
+   "hasta": 116.86,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_05.jpg",
+   "desde": 116.86,
+   "hasta": 121.46,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 26.42,
+   "desde": 121.46,
+   "hasta": 122.82,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_02.jpg",
+   "desde": 122.82,
+   "hasta": 127.42,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_04.jpg",
+   "desde": 127.42,
+   "hasta": 132.02,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 39.05,
+   "desde": 132.02,
+   "hasta": 133.35,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_01.jpg",
+   "desde": 133.35,
+   "hasta": 137.95,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_05.jpg",
+   "desde": 137.95,
+   "hasta": 140.18,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Grassrivers_08.jpg",
+   "desde": 140.18,
+   "hasta": 144.78,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Grassrivers_03.jpg",
+   "desde": 144.78,
+   "hasta": 149.38,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 55.22,
+   "desde": 149.38,
+   "hasta": 151.18,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Grassrivers_01.jpg",
+   "desde": 151.18,
+   "hasta": 155.78,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Leonida_Keys_01.jpg",
+   "desde": 155.78,
+   "hasta": 160.38,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Leonida_Keys_03.jpg",
+   "desde": 160.38,
+   "hasta": 164.98,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Grassrivers_04.jpg",
+   "desde": 164.98,
+   "hasta": 169.58,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Leonida_Keys_05.jpg",
+   "desde": 169.58,
+   "hasta": 174.18,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Leonida_Keys_02.jpg",
+   "desde": 174.18,
+   "hasta": 178.78,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Grassrivers_08.jpg",
+   "desde": 178.78,
+   "hasta": 183.38,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Grassrivers_03.jpg",
+   "desde": 183.38,
+   "hasta": 187.98,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 55.22,
+   "desde": 187.98,
+   "hasta": 189.78,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Grassrivers_01.jpg",
+   "desde": 189.78,
+   "hasta": 194.38,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Leonida_Keys_01.jpg",
+   "desde": 194.38,
+   "hasta": 197.38,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 197.38,
+   "hasta": 201.98,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_27.jpg",
+   "desde": 201.98,
+   "hasta": 206.58,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 206.58,
+   "hasta": 208.41,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_26.jpg",
+   "desde": 208.41,
+   "hasta": 213.01,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_05.jpg",
+   "desde": 213.01,
+   "hasta": 217.61,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 11.95,
+   "desde": 217.61,
+   "hasta": 219.81,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_03.jpg",
+   "desde": 219.81,
+   "hasta": 224.41,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_15.jpg",
+   "desde": 224.41,
+   "hasta": 229.01,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_02.jpg",
+   "desde": 229.01,
+   "hasta": 233.61,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 233.61,
+   "hasta": 238.21,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_27.jpg",
+   "desde": 238.21,
+   "hasta": 242.81,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 47.02,
+   "desde": 242.81,
+   "hasta": 244.64,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_26.jpg",
+   "desde": 244.64,
+   "hasta": 249.24,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_05.jpg",
+   "desde": 249.24,
+   "hasta": 253.84,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 11.95,
+   "desde": 253.84,
+   "hasta": 256.04,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_03.jpg",
+   "desde": 256.04,
+   "hasta": 256.52,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_09.jpg",
+   "desde": 256.52,
+   "hasta": 261.12,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 261.12,
+   "hasta": 262.92,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 262.92,
+   "hasta": 267.52,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 35.12,
+   "desde": 267.52,
+   "hasta": 268.82,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_22.jpg",
+   "desde": 268.82,
+   "hasta": 273.42,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_09.jpg",
+   "desde": 273.42,
+   "hasta": 278.02,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 278.02,
+   "hasta": 279.82,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 279.82,
+   "hasta": 284.42,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 35.12,
+   "desde": 284.42,
+   "hasta": 285.72,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_22.jpg",
+   "desde": 285.72,
+   "hasta": 290.32,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_09.jpg",
+   "desde": 290.32,
+   "hasta": 294.92,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 40.48,
+   "desde": 294.92,
+   "hasta": 296.7,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_22.jpg",
+   "desde": 296.7,
+   "hasta": 301.3,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 67.12,
+   "desde": 301.3,
+   "hasta": 302.66,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Real_Dimez_02.jpg",
+   "desde": 302.66,
+   "hasta": 307.26,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_04.jpg",
+   "desde": 307.26,
+   "hasta": 311.86,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 63.22,
+   "desde": 311.86,
+   "hasta": 312.62,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Port_Gellhorn_04.jpg",
+   "desde": 312.62,
+   "hasta": 317.22,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_13.jpg",
+   "desde": 317.22,
+   "hasta": 321.82,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_22.jpg",
+   "desde": 321.82,
+   "hasta": 326.42,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 67.12,
+   "desde": 326.42,
+   "hasta": 327.78,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Real_Dimez_02.jpg",
+   "desde": 327.78,
+   "hasta": 332.38,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Jason_Duval_04.jpg",
+   "desde": 332.38,
+   "hasta": 336.98,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 63.22,
+   "desde": 336.98,
+   "hasta": 337.74,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Port_Gellhorn_04.jpg",
+   "desde": 337.74,
+   "hasta": 342.34,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.56,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_13.jpg",
+   "desde": 342.34,
+   "hasta": 346.94,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_22.jpg",
+   "desde": 346.94,
+   "hasta": 351.54,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 67.12,
+   "desde": 351.54,
+   "hasta": 352.9,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Real_Dimez_02.jpg",
+   "desde": 352.9,
+   "hasta": 354.88,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 354.88,
+   "hasta": 359.48,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 73.85,
+   "desde": 359.48,
+   "hasta": 362.03,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_15.jpg",
+   "desde": 362.03,
+   "hasta": 366.63,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 11.25,
+   "desde": 366.63,
+   "hasta": 368.0,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_26.jpg",
+   "desde": 368.0,
+   "hasta": 372.6,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 372.6,
+   "hasta": 377.2,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 73.85,
+   "desde": 377.2,
+   "hasta": 379.75,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_15.jpg",
+   "desde": 379.75,
+   "hasta": 384.35,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 11.25,
+   "desde": 384.35,
+   "hasta": 385.72,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_26.jpg",
+   "desde": 385.72,
+   "hasta": 390.32,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_24.jpg",
+   "desde": 390.32,
+   "hasta": 394.92,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 73.85,
+   "desde": 394.92,
+   "hasta": 397.47,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_15.jpg",
+   "desde": 397.47,
+   "hasta": 402.07,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 11.25,
+   "desde": 402.07,
+   "hasta": 403.44,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_26.jpg",
+   "desde": 403.44,
+   "hasta": 407.46,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Jason_and_Lucia_15.jpg",
+   "desde": 407.46,
+   "hasta": 412.06,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 7.02,
+   "desde": 412.06,
+   "hasta": 414.96,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_05.jpg",
+   "desde": 414.96,
+   "hasta": 419.56,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 59.95,
+   "desde": 419.56,
+   "hasta": 421.61,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_09.jpg",
+   "desde": 421.61,
+   "hasta": 426.21,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 5.25,
+   "desde": 426.21,
+   "hasta": 427.68,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Real_Dimez_02.jpg",
+   "desde": 427.68,
+   "hasta": 432.28,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Jason_and_Lucia_15.jpg",
+   "desde": 432.28,
+   "hasta": 436.88,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 7.02,
+   "desde": 436.88,
+   "hasta": 439.78,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_05.jpg",
+   "desde": 439.78,
+   "hasta": 444.38,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.51,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 59.95,
+   "desde": 444.38,
+   "hasta": 446.43,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_09.jpg",
+   "desde": 446.43,
+   "hasta": 451.03,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 5.25,
+   "desde": 451.03,
+   "hasta": 452.5,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Real_Dimez_02.jpg",
+   "desde": 452.5,
+   "hasta": 457.1,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Jason_and_Lucia_15.jpg",
+   "desde": 457.1,
+   "hasta": 462.14,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 462.14,
+   "hasta": 466.74,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 466.74,
+   "hasta": 470.34,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_13.jpg",
+   "desde": 470.34,
+   "hasta": 474.94,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 5.25,
+   "desde": 474.94,
+   "hasta": 476.41,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_01.jpg",
+   "desde": 476.41,
+   "hasta": 481.01,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.44,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 481.01,
+   "hasta": 485.61,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.34,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 485.61,
+   "hasta": 489.21,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_13.jpg",
+   "desde": 489.21,
+   "hasta": 493.81,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Pre-Load_Now.mp4",
+   "inicio": 5.25,
+   "desde": 493.81,
+   "hasta": 495.28,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_01.jpg",
+   "desde": 495.28,
+   "hasta": 499.88,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 499.88,
+   "hasta": 503.24,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Mount_Kalaga_National_Park_04.jpg",
+   "desde": 503.24,
+   "hasta": 507.84,
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "foco_fin": [
+    0.46,
+    0.45
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Ambrosia_04.jpg",
+   "desde": 507.84,
+   "hasta": 512.44,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.6599999999999999,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Grassrivers_08.jpg",
+   "desde": 512.44,
+   "hasta": 517.04,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "foco_fin": [
+    0.54,
+    0.5
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Leonida_Keys_01.jpg",
+   "desde": 517.04,
+   "hasta": 521.64,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "foco_fin": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_27.jpg",
+   "desde": 521.64,
+   "hasta": 525.08,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.04,
+    1.16
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_08.jpg",
+   "desde": 525.08,
+   "hasta": 529.68,
+   "foco": [
+    0.45,
+    0.55
+   ],
+   "foco_fin": [
+    0.39,
+    0.55
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  },
+  {
+   "video": "../../videos/oficiales/GTAVI_Launch_Trailer.mp4",
+   "inicio": 68.58,
+   "desde": 529.68,
+   "hasta": 533.28,
+   "zoom": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "img": "capturas/Vice_City_26.jpg",
+   "desde": 533.28,
+   "hasta": 536.88,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "foco_fin": [
+    0.56,
+    0.5
+   ],
+   "zoom": [
+    1.16,
+    1.04
+   ]
+  }
+ ],
+ "secretos": [
+  {
+   "n": "1",
+   "titulo": "THE STATE · LEONIDA = FLORIDA",
+   "desde": 19.78,
+   "hasta": 80.64,
+   "color": "lila"
+  },
+  {
+   "n": "2",
+   "titulo": "THE TOWNS · AMBROSIA",
+   "desde": 80.64,
+   "hasta": 140.18,
+   "color": "amarillo"
+  },
+  {
+   "n": "3",
+   "titulo": "THE WILD SIDE · GRASSRIVERS & KEYS",
+   "desde": 140.18,
+   "hasta": 197.38,
+   "color": "rosa"
+  },
+  {
+   "n": "4",
+   "titulo": "THE CITY · VICE CITY",
+   "desde": 197.38,
+   "hasta": 256.52,
+   "color": "lila"
+  },
+  {
+   "n": "5",
+   "titulo": "THE TEAM · MANATEES",
+   "desde": 256.52,
+   "hasta": 296.7,
+   "color": "amarillo"
+  },
+  {
+   "n": "6",
+   "titulo": "THE BRANDS · ALL FAKE",
+   "desde": 296.7,
+   "hasta": 354.88,
+   "color": "rosa"
+  },
+  {
+   "n": "7",
+   "titulo": "THE REAL SHOP",
+   "desde": 354.88,
+   "hasta": 407.46,
+   "color": "amarillo"
+  },
+  {
+   "n": "8",
+   "titulo": "THE PEOPLE · US",
+   "desde": 407.46,
+   "hasta": 462.14,
+   "color": "lila"
+  },
+  {
+   "n": "+",
+   "titulo": "BONUS · THE FIRST VICE CITY",
+   "desde": 462.14,
+   "hasta": 503.24,
+   "color": "rosa"
+  }
+ ],
+ "capitulos": [
+  {
+   "num": 1,
+   "titulo": "The State",
+   "desde": 19.78
+  },
+  {
+   "num": 2,
+   "titulo": "The Towns",
+   "desde": 80.64
+  },
+  {
+   "num": 3,
+   "titulo": "The Wild Side",
+   "desde": 140.18
+  },
+  {
+   "num": 4,
+   "titulo": "The City",
+   "desde": 197.38
+  },
+  {
+   "num": 5,
+   "titulo": "The Team",
+   "desde": 256.52
+  },
+  {
+   "num": 6,
+   "titulo": "The Brands",
+   "desde": 296.7
+  },
+  {
+   "num": 7,
+   "titulo": "The Real Shop",
+   "desde": 354.88
+  },
+  {
+   "num": 8,
+   "titulo": "The People",
+   "desde": 407.46
+  }
+ ],
+ "tarjetas": [
+  {
+   "tipo": "grande",
+   "texto": "EVERYTHING IS A JOKE",
+   "desde": 0.05,
+   "hasta": 3.4
+  },
+  {
+   "tipo": "grande",
+   "texto": "THE STATE · THE CITIES · THE TEAM",
+   "color": "amarillo",
+   "desde": 3.5,
+   "hasta": 8.5
+  },
+  {
+   "tipo": "grande",
+   "texto": "A WHOLE FAKE FLORIDA",
+   "color": "rosa",
+   "desde": 8.6,
+   "hasta": 13.88
+  },
+  {
+   "tipo": "grande",
+   "texto": "THE LAST ONE IS ABOUT YOU",
+   "desde": 13.98,
+   "hasta": 16.02
+  },
+  {
+   "tipo": "titulo",
+   "texto": "EVERY REAL THING GTA 6 PARODIES",
+   "sub": "PLACES · TEAMS · BRANDS",
+   "desde": 16.17,
+   "hasta": 19.73
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "ROCKSTAR: \"THE SUNSHINE STATE\"",
+   "fondo": "amarillo",
+   "desde": 25.98,
+   "hasta": 31.98
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "SUNSHINE STATE = FLORIDA",
+   "fondo": "rosa",
+   "desde": 29.72,
+   "hasta": 34.72
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Real Florida's highest point",
+   "lineas": [
+    "Britton Hill",
+    "345 ft · 105 m",
+    "Lowest high point of all 50 states"
+   ],
+   "desde": 62.04,
+   "hasta": 71.04
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "FLORIDA: NO MOUNTAINS · LEONIDA: MOUNT KALAGA",
+   "fondo": "amarillo",
+   "desde": 72.36,
+   "hasta": 78.36
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "ALLIED CRYSTAL SUGAR REFINERY",
+   "fondo": "amarillo",
+   "desde": 89.64,
+   "hasta": 95.64
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Real Florida · Clewiston",
+   "lineas": [
+    "\"America's Sweetest Town\"",
+    "A huge sugar refinery",
+    "Cane burned Oct–Mar",
+    "Locals call it \"black snow\""
+   ],
+   "desde": 100.72,
+   "hasta": 112.72
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "ROCKSTAR NEVER CONFIRMED IT",
+   "fondo": "rosa",
+   "desde": 129.22,
+   "hasta": 134.22
+  },
+  {
+   "tipo": "lista",
+   "titulo": "The name is a clue",
+   "lineas": [
+    "Everglades = \"River of Grass\"",
+    "Marjory Stoneman Douglas · 1947",
+    "River of Grass → GRASSRIVERS"
+   ],
+   "desde": 148.92,
+   "hasta": 159.92
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "SEVEN MILE BRIDGE · ~6.8 MILES",
+   "fondo": "amarillo",
+   "desde": 170.96,
+   "hasta": 176.96
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Fans matched",
+   "lineas": [
+    "Airport → Miami International",
+    "Hotel Dixon → Hotel Victor, Ocean Drive",
+    "20 landmarks mapped (Miami New Times)"
+   ],
+   "desde": 207.02,
+   "hasta": 218.02
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "INSPIRATIONS · NOT COPIES",
+   "fondo": "rosa",
+   "desde": 225.88,
+   "hasta": 231.88
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "\"THE SUN AND FUN CAPITAL OF AMERICA\"",
+   "fondo": "amarillo",
+   "desde": 245.42,
+   "hasta": 251.42
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Manatees vs Dolphins",
+   "lineas": [
+    "Orange + turquoise",
+    "A sea animal from Miami",
+    "Dolphins → MANATEES"
+   ],
+   "desde": 261.22,
+   "hasta": 271.22
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "REAL JERSEY · $69.99",
+   "fondo": "amarillo",
+   "desde": 276.72,
+   "hasta": 282.72
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Every brand is fake",
+   "lineas": [
+    "eCola → Coca-Cola",
+    "Pißwasser → cheap beer",
+    "Snapmatic → Instagram",
+    "Ryde Me → Uber",
+    "Weazel News → cable news"
+   ],
+   "desde": 305.92,
+   "hasta": 323.42
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "TAKE-TWO: NO REAL ADS",
+   "fondo": "rosa",
+   "desde": 330.44,
+   "hasta": 336.44
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "\"ALL THE BRANDS ARE MADE UP\"",
+   "fondo": "amarillo",
+   "desde": 338.18,
+   "hasta": 344.18
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "$399 · THE GAME IS NOT INSIDE",
+   "fondo": "rosa",
+   "desde": 368.06,
+   "hasta": 375.06
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Panini · Dec 18",
+   "lineas": [
+    "Fictional athletes",
+    "Packs of 4 · base set of 70",
+    "Gold legend card: only 1 in the world"
+   ],
+   "desde": 377.48,
+   "hasta": 389.48
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "DRIVERS YELL BACK",
+   "fondo": "rosa",
+   "desde": 413.0,
+   "hasta": 418.0
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "\"A FUNNY VERSION OF THE WORLD WE ALL LIVE IN TODAY\"",
+   "fondo": "amarillo",
+   "desde": 440.16,
+   "hasta": 448.16
+  },
+  {
+   "tipo": "pastilla",
+   "texto": "IT'S NOT FLORIDA. IT'S US.",
+   "fondo": "rosa",
+   "desde": 453.36,
+   "hasta": 459.36
+  },
+  {
+   "tipo": "lista",
+   "titulo": "The portal",
+   "lineas": [
+    "12 substations",
+    "Turtle Head · Reactor 2 · at night",
+    "Malibu Club · PS2 graphics",
+    "Tommy Vercetti's shirt"
+   ],
+   "desde": 476.66,
+   "hasta": 492.66
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Every real thing",
+   "lineas": [
+    "Leonida → Florida (+1 mountain)",
+    "Ambrosia → Sweetest Town",
+    "Grassrivers → River of Grass",
+    "Leonida Keys → Florida Keys",
+    "Vice City → Miami (remixed)",
+    "Manatees → Dolphins",
+    "Brands → fake on purpose",
+    "Angry people → us"
+   ],
+   "desde": 503.44,
+   "hasta": 525.28
+  }
+ ]
+}
