@@ -433,3 +433,4 @@
 - 11/12 14:53 · Preproducción: lote 4 de 4 (28, 39, 41, 42), sin cambios. Oficina: agenda v44, actividad.
 - 11/12 17:48 · Repaso del canal: 21 suscriptores, 33.868 visualizaciones (+15). Oficina: canal v86, publicar v112.
 - 11/12 17:53 UTC · Preproducción: lote 4/4 (28, 39, 41, 42), notas 🔥 ≥ 5.6, sin cambios. Agenda v45.
+- 11/12 19:17 UTC · Ford: hueco sáb 12/12 00:30 ya cubierto (Short 38 producido). Permiso YouTube caducado: código pedido a Adam, esperando para subir 37, 35, 38, 40 y Largo 05.
