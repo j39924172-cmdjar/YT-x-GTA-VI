@@ -26,3 +26,4 @@ Estado: producido 08/12, sale viernes 11/12 18:30 · Preparado: 05/12/2026 · Id
 
 ## Repaso 08/12 08:55 (Nobita)
 - Sigue sin aparecer un parche que quite el truco del garaje. Lo último sigue siendo la actualización 930.087.001 (30/11), según Gfinity, Den of Geek, IBTimes UK y Kotaku. El final «For now, you still can» sigue valiendo.
+- ⚠️ 11/12: una cuenta de fans en X (@GTAVI_Countdown) dice que la actualización del 8/12 quitó el truco del garaje. NINGÚN medio fiable lo confirma (Game Informer, Insider Gaming, Player.One y TweakTown no lo mencionan). ANTES DE SUBIR: volver a mirar; si 2 medios lo confirman, cambiar el final a «And Rockstar patched that one too» y volver a montar.
