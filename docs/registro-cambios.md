@@ -432,3 +432,4 @@
 - 11/12 13:55 · Fábrica (Ford): largo 05 «What Happens If You Compare GTA 6 to Real Florida? 🌴» (idea 132, La Bestia 8,6; 1.922 palabras, 12:28, −14,0 LUFS, voz Fenrir 0,75) producido para el domingo 13/12 18:00. Flechas «→» cambiadas por «=» (la fuente no tiene ese glifo). SIN SUBIR: el código GYB-FJK-YJZQ caducó sin aprobar. Oficina: largos v21, actividad.
 - 11/12 14:53 · Preproducción: lote 4 de 4 (28, 39, 41, 42), sin cambios. Oficina: agenda v44, actividad.
 - 11/12 17:48 · Repaso del canal: 21 suscriptores, 33.868 visualizaciones (+15). Oficina: canal v86, publicar v112.
+- 11/12 17:53 UTC · Preproducción: lote 4/4 (28, 39, 41, 42), notas 🔥 ≥ 5.6, sin cambios. Agenda v45.
