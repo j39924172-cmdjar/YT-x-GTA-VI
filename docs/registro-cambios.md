@@ -436,3 +436,4 @@
 - 11/12 19:17 UTC · Ford: hueco sáb 12/12 00:30 ya cubierto (Short 38 producido). Permiso YouTube caducado: código pedido a Adam, esperando para subir 37, 35, 38, 40 y Largo 05.
 - 11/12 · Código ZDN-DDK-KWTF caducó sin aprobar. No se pide otro hasta el próximo Ford o hasta que Adam escriba «permiso».
 - 11/12 20:53 UTC · Preproducción: lote 4/4 sin cambios. Agenda v46.
+- 11/12 23:48 UTC · Canal: 21 subs, 33.883 visualizaciones (+15). canal v87, publicar v113.
