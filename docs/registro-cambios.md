@@ -442,3 +442,4 @@
 - 12/12 09:23 UTC · Investigación diaria: ideas 137-141 (Juego del Año con 8 premios, Lucía/Manni L. Perez, coche fantasma Car Tricks #10, 60 M estimados, largo «primer mes»). Recomendadas: Lucía (🔥 10) y Juego del Año (🔥 8,3). Bulo X: PC el 25/12. Short 42: nota 🟡 de maleteros. referentes v22, largos v22, virales v25, investigacion v57, tendencias v26.
 - 12/12 11:48 UTC · Canal: 21 subs, 33.896 visualizaciones (+0). canal v89, publicar v115.
 - 12/12 11:53 UTC · Preproducción: lote 4/4, notas 🔥 5,6-9,8, sin cambios. Agenda v48.
+- 12/12 13:17 UTC · Ford: no hace falta producir; las próximas 72 h ya están cubiertas con los Shorts 40, 38, 37 y 35 (y el Largo 05). Código YouTube SJK-CFG-KPYL pedido a Adam.
