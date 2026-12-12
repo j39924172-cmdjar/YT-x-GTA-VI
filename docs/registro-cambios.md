@@ -444,3 +444,4 @@
 - 12/12 11:53 UTC · Preproducción: lote 4/4, notas 🔥 5,6-9,8, sin cambios. Agenda v48.
 - 12/12 13:17 UTC · Ford: no hace falta producir; las próximas 72 h ya están cubiertas con los Shorts 40, 38, 37 y 35 (y el Largo 05). Código YouTube SJK-CFG-KPYL pedido a Adam.
 - 12/12 · Código SJK-CFG-KPYL caducó sin aprobar. Siguiente intento: próximo Ford o cuando Adam escriba «permiso».
+- 12/12 14:53 UTC · Preproducción: lote 4/4 sin cambios. Agenda v49.
