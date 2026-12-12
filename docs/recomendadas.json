@@ -1,97 +1,101 @@
 {
- "_regla": "Un título recomendado no se vuelve a recomendar en 3 días. Cada recomendación diaria lleva al menos 1 idea nueva (no recomendada nunca). Los preproducidos van en su sección, no se repiten como 'producir hoy' cada vez.",
- "historial": {
-  "2026-11-19": [
-   "Press Both Sticks in GTA 6 Right Now",
-   "This GTA 6 Parrot Knows Where the Money Is"
-  ],
-  "2026-11-20": [
-   "Press Both Sticks in GTA 6 Right Now",
-   "How to Switch to Lucia in GTA 6",
-   "5 Things in GTA 6 That Are TOO Real"
-  ],
-  "2026-11-21": [
-   "GTA 6 Took Away These 5 Things From GTA 5",
-   "Is GTA 6 the Best Game Ever Made?",
-   "5 Things in GTA 6 That Are TOO Real",
-   "Yellow or Red? GTA 6's Car Tracker Trick",
-   "GTA 6 Hid Paul Walker's Car in a Garage"
-  ],
-  "2026-11-22": [
-   "Will We Wait 13 Years for GTA 7?",
-   "How to Make Money in Every Chapter of GTA 6"
-  ],
-  "2026-11-23": [
-   "GTA 6's Cash Has Red Dead Presidents on It",
-   "How Money Works in GTA 6"
-  ],
-  "2026-11-24": [
-   "Michael's Boat Is in GTA 6?!",
-   "GTA 6 Car Tricks #3: Who Buys Your Stolen Car?"
-  ],
-  "2026-11-25": [
-   "GTA 6 Money Tricks: Your Bank Has a Limit",
-   "Bigfoot Is Real in GTA 6"
-  ],
-  "2026-11-26": [
-   "GTA 6 Car Tricks #5: Don't Steal Supercars (Yet)",
-   "GTA 6 Money Tricks #2: Bank Cash Is a Trap"
-  ],
-  "2026-11-27": [
-   "GTA 6 Car Tricks #3: You Can't Buy Cars. Here's the Trick",
-   "GTA 6 Cops Remember Your Outfit"
-  ],
-  "2026-11-28": [
-   "What Happens If Jason Flips His Car in GTA 6? 🚗",
-   "Michael's Boat Is in GTA 6?!"
-  ],
-  "2026-11-29": [
-   "What Happens If Jason Flies Into a Hurricane in GTA 6? 🌀",
-   "What Happens If Jason Becomes a Psycho in GTA 6? 💀"
-  ],
-  "2026-11-30": [
-   "What Happens If Jason Is Too Broke in GTA 6? 💸",
-   "This GTA 6 Character Knows He's in a Video Game"
-  ],
-  "2026-12-01": [
-   "What Happens After GTA 6? Rockstar Just Answered ⏱️",
-   "What Happens If Jason Plays in First Person? 👀"
-  ],
-  "2026-12-02": [
-   "Why Did Rockstar Leave Part of Jason's Map Empty? 🗺️",
-   "What Happens If Jason Opens His Car Menu? 🚗"
-  ],
-  "2026-12-04": [
-   "What Happens If Jason Scans a Poster in GTA 6? 📻",
-   "GTA 6 Car Tricks #7: How to Drift Like a Pro 🚗"
-  ],
-  "2026-12-05": [
-   "What Happens If Jason Opens This Portal in GTA 6? 🌀",
-   "What Happens If Jason Hits This Block in GTA 6? 🍄"
-  ],
-  "2026-12-06": [
-   "What Happens If Jason Scans a Magazine in GTA 6? 💇",
-   "What Happens If Jason Turns On the Radio in GTA 6? 📻"
-  ],
-  "2026-12-07": [
-   "What Happens If Jason Finds Dom's Car in GTA 6? 🏁",
-   "What Happens If Jason Opens the President's Bunker in GTA 6? 🪖"
-  ],
-  "2026-12-08": [
-   "What Happens If Jason Starts a Fight in GTA 6? 👊",
-   "What Happens If Jason Frees the Alien in GTA 6? 👽"
-  ],
-  "2026-12-09": [
-   "What Happens If Jason and Lucia Carve This Tree in GTA 6? 🌳",
-   "GTA 6 Car Tricks #9: The Setting That Fixes Your Driving 🚗"
-  ],
-  "2026-12-10": [
-   "Why Is Everyone So Angry in GTA 6? 😤",
-   "Is GTA 6's Map Too Small? 🗺️"
-  ],
-  "2026-12-11": [
-   "What Happens If Jason Never Commits a Crime in GTA 6? 😇",
-   "GTA 6's Football Team Is a Real NFL Team in Disguise 🏈"
-  ]
- }
+  "_regla": "Un título recomendado no se vuelve a recomendar en 3 días. Cada recomendación diaria lleva al menos 1 idea nueva (no recomendada nunca). Los preproducidos van en su sección, no se repiten como 'producir hoy' cada vez.",
+  "historial": {
+    "2026-11-19": [
+      "Press Both Sticks in GTA 6 Right Now",
+      "This GTA 6 Parrot Knows Where the Money Is"
+    ],
+    "2026-11-20": [
+      "Press Both Sticks in GTA 6 Right Now",
+      "How to Switch to Lucia in GTA 6",
+      "5 Things in GTA 6 That Are TOO Real"
+    ],
+    "2026-11-21": [
+      "GTA 6 Took Away These 5 Things From GTA 5",
+      "Is GTA 6 the Best Game Ever Made?",
+      "5 Things in GTA 6 That Are TOO Real",
+      "Yellow or Red? GTA 6's Car Tracker Trick",
+      "GTA 6 Hid Paul Walker's Car in a Garage"
+    ],
+    "2026-11-22": [
+      "Will We Wait 13 Years for GTA 7?",
+      "How to Make Money in Every Chapter of GTA 6"
+    ],
+    "2026-11-23": [
+      "GTA 6's Cash Has Red Dead Presidents on It",
+      "How Money Works in GTA 6"
+    ],
+    "2026-11-24": [
+      "Michael's Boat Is in GTA 6?!",
+      "GTA 6 Car Tricks #3: Who Buys Your Stolen Car?"
+    ],
+    "2026-11-25": [
+      "GTA 6 Money Tricks: Your Bank Has a Limit",
+      "Bigfoot Is Real in GTA 6"
+    ],
+    "2026-11-26": [
+      "GTA 6 Car Tricks #5: Don't Steal Supercars (Yet)",
+      "GTA 6 Money Tricks #2: Bank Cash Is a Trap"
+    ],
+    "2026-11-27": [
+      "GTA 6 Car Tricks #3: You Can't Buy Cars. Here's the Trick",
+      "GTA 6 Cops Remember Your Outfit"
+    ],
+    "2026-11-28": [
+      "What Happens If Jason Flips His Car in GTA 6? 🚗",
+      "Michael's Boat Is in GTA 6?!"
+    ],
+    "2026-11-29": [
+      "What Happens If Jason Flies Into a Hurricane in GTA 6? 🌀",
+      "What Happens If Jason Becomes a Psycho in GTA 6? 💀"
+    ],
+    "2026-11-30": [
+      "What Happens If Jason Is Too Broke in GTA 6? 💸",
+      "This GTA 6 Character Knows He's in a Video Game"
+    ],
+    "2026-12-01": [
+      "What Happens After GTA 6? Rockstar Just Answered ⏱️",
+      "What Happens If Jason Plays in First Person? 👀"
+    ],
+    "2026-12-02": [
+      "Why Did Rockstar Leave Part of Jason's Map Empty? 🗺️",
+      "What Happens If Jason Opens His Car Menu? 🚗"
+    ],
+    "2026-12-04": [
+      "What Happens If Jason Scans a Poster in GTA 6? 📻",
+      "GTA 6 Car Tricks #7: How to Drift Like a Pro 🚗"
+    ],
+    "2026-12-05": [
+      "What Happens If Jason Opens This Portal in GTA 6? 🌀",
+      "What Happens If Jason Hits This Block in GTA 6? 🍄"
+    ],
+    "2026-12-06": [
+      "What Happens If Jason Scans a Magazine in GTA 6? 💇",
+      "What Happens If Jason Turns On the Radio in GTA 6? 📻"
+    ],
+    "2026-12-07": [
+      "What Happens If Jason Finds Dom's Car in GTA 6? 🏁",
+      "What Happens If Jason Opens the President's Bunker in GTA 6? 🪖"
+    ],
+    "2026-12-08": [
+      "What Happens If Jason Starts a Fight in GTA 6? 👊",
+      "What Happens If Jason Frees the Alien in GTA 6? 👽"
+    ],
+    "2026-12-09": [
+      "What Happens If Jason and Lucia Carve This Tree in GTA 6? 🌳",
+      "GTA 6 Car Tricks #9: The Setting That Fixes Your Driving 🚗"
+    ],
+    "2026-12-10": [
+      "Why Is Everyone So Angry in GTA 6? 😤",
+      "Is GTA 6's Map Too Small? 🗺️"
+    ],
+    "2026-12-11": [
+      "What Happens If Jason Never Commits a Crime in GTA 6? 😇",
+      "GTA 6's Football Team Is a Real NFL Team in Disguise 🏈"
+    ],
+    "2026-12-12": [
+      "Who Plays Lucia in GTA 6? She Just Won an Award 🎭",
+      "What Happens If GTA 6 Wins Game of the Year? 🏆"
+    ]
+  }
 }

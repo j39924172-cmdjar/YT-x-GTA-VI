@@ -33,3 +33,4 @@ Estado: preproducción · Fecha: 10/12/2026 · Idea 129 del banco · Formato: ¿
 ## Repaso 11/12
 - ✓ El giro se refuerza: ya son 3 medios (Sirus Gaming, Playday, GTABoom) los que dicen que el 8/12 dejó de funcionar. Sigue sin estar en las notas oficiales → mantener «players testing it say… Rockstar never said a thing».
 - ✓ Encaja como serie de dinero con el 36 «Too Broke» (1.000 visualizaciones en 6 h): candidato a producir antes que los demás.
+- Repaso 12/12: PowerUp Gaming (09/12) dice que aún se duplican bolsas en maleteros tras el parche. 🟡 una sola fuente: no cambiar la voz; revisar antes de montar.

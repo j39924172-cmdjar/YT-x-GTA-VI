@@ -439,3 +439,4 @@
 - 11/12 23:48 UTC · Canal: 21 subs, 33.883 visualizaciones (+15). canal v87, publicar v113.
 - 12/12 05:48 UTC · Canal: 21 subs, 33.896 visualizaciones (+13). canal v88, publicar v114.
 - 12/12 08:53 UTC · Preproducción: lote 4/4 sin cambios. Agenda v47.
+- 12/12 09:23 UTC · Investigación diaria: ideas 137-141 (Juego del Año con 8 premios, Lucía/Manni L. Perez, coche fantasma Car Tricks #10, 60 M estimados, largo «primer mes»). Recomendadas: Lucía (🔥 10) y Juego del Año (🔥 8,3). Bulo X: PC el 25/12. Short 42: nota 🟡 de maleteros. referentes v22, largos v22, virales v25, investigacion v57, tendencias v26.
