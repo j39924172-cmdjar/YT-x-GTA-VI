@@ -456,3 +456,4 @@
 - 13/12 09:23 UTC · Investigación diaria: ideas 142-145 (voz en la radio, Platypus IV, archivo en la BnF, largo «misterios sin resolver»). Corregida la idea 140: el actor de Jason es Dylan Rourke (público desde el 19/11). Recomendadas: barco (🔥 7,8) y canción (🔥 7,3). Bulos X: PC el 25/12; rumor de 5 capítulos con Niko en enero. 🟡 bajada de Metacritic a 98 sin confirmar. referentes v23, largos v23, virales v26, investigacion v58, tendencias v27.
 - 13/12 11:48 UTC · Canal: 21 subs, 33.896 visualizaciones (+0). canal v93, publicar v119.
 - 13/12 11:53 UTC · Preproducción: lote 4/4, notas 🔥 7,4-10, sin cambios. Agenda v53.
+- 13/12 13:17 UTC · Ford: hueco de hoy = Largo 05 (producido). Calendario 72 h cubierto. Código YouTube MLS-DKJ-BNCT pedido.
