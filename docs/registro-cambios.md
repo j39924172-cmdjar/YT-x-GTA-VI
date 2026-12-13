@@ -457,3 +457,4 @@
 - 13/12 11:48 UTC · Canal: 21 subs, 33.896 visualizaciones (+0). canal v93, publicar v119.
 - 13/12 11:53 UTC · Preproducción: lote 4/4, notas 🔥 7,4-10, sin cambios. Agenda v53.
 - 13/12 13:17 UTC · Ford: hueco de hoy = Largo 05 (producido). Calendario 72 h cubierto. Código YouTube MLS-DKJ-BNCT pedido.
+- 13/12 · Código MLS-DKJ-BNCT caducó sin aprobar.
