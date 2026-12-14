@@ -468,3 +468,4 @@
 - 14/12 05:48 UTC · Canal: 21 subs, 33.896 visualizaciones (+0). canal v96, publicar v122.
 - 14/12 08:53 UTC · Preproducción: lote 4/4 sin cambios. Agenda v57.
 - 14/12 09:23 UTC · Investigación diaria: ideas 146-149 (demonio de Capri, contenedor Backrooms, cabaña 7304, largo salas secretas). Recomendadas: demonio + saltar del coche. Bulo X: PC 25/12. Oficina: referentes v24, largos v24, virales v27, investigacion v59, tendencias v28.
+- 14/12 11:48 UTC · Repaso canal: 21 subs, 33.897 vistas (+1). Oficina: canal v97, publicar v123.
