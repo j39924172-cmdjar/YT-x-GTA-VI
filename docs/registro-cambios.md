@@ -470,3 +470,4 @@
 - 14/12 09:23 UTC · Investigación diaria: ideas 146-149 (demonio de Capri, contenedor Backrooms, cabaña 7304, largo salas secretas). Recomendadas: demonio + saltar del coche. Bulo X: PC 25/12. Oficina: referentes v24, largos v24, virales v27, investigacion v59, tendencias v28.
 - 14/12 11:48 UTC · Repaso canal: 21 subs, 33.897 vistas (+1). Oficina: canal v97, publicar v123.
 - 14/12 11:53 UTC · Preproducción: lote 4/4 sin cambios (notas 39=9,1 · 41=8,1 · 28=6,3 · 42=6,1). Agenda v58.
+- 14/12 13:17 UTC · Ford: hueco lunes 14/12 18:30 (short). Permiso YouTube caducado (invalid_grant); código NRZT-DLHK enviado a Adam. Listos: 40, 38, 37, 35 + Largo 05.
