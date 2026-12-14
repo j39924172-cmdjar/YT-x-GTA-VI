@@ -473,3 +473,4 @@
 - 14/12 13:17 UTC · Ford: hueco lunes 14/12 18:30 (short). Permiso YouTube caducado (invalid_grant); código NRZT-DLHK enviado a Adam. Listos: 40, 38, 37, 35 + Largo 05.
 - 14/12 13:47 UTC · Código NRZT-DLHK caducado sin aprobar; sigue invalid_grant. Hueco 18:30 sin cubrir.
 - 14/12 14:53 UTC · Preproducción: lote 4/4 sin cambios. Agenda v59.
+- 14/12 17:48 UTC · Repaso canal: 21 subs, 33.897 vistas (+0). Oficina: canal v98, publicar v124.
