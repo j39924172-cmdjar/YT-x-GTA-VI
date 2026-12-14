@@ -472,3 +472,4 @@
 - 14/12 11:53 UTC · Preproducción: lote 4/4 sin cambios (notas 39=9,1 · 41=8,1 · 28=6,3 · 42=6,1). Agenda v58.
 - 14/12 13:17 UTC · Ford: hueco lunes 14/12 18:30 (short). Permiso YouTube caducado (invalid_grant); código NRZT-DLHK enviado a Adam. Listos: 40, 38, 37, 35 + Largo 05.
 - 14/12 13:47 UTC · Código NRZT-DLHK caducado sin aprobar; sigue invalid_grant. Hueco 18:30 sin cubrir.
+- 14/12 14:53 UTC · Preproducción: lote 4/4 sin cambios. Agenda v59.
