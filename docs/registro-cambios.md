@@ -476,3 +476,4 @@
 - 14/12 17:48 UTC · Repaso canal: 21 subs, 33.897 vistas (+0). Oficina: canal v98, publicar v124.
 - 14/12 17:53 UTC · Preproducción: lote 4/4 sin cambios. Agenda v60.
 - 14/12 19:17 UTC · Ford: hueco martes 15/12 00:30. invalid_grant; código DGX-LNC-JBRC enviado.
+- 14/12 19:47 UTC · Código DGX-LNC-JBRC caducado sin aprobar; sigue invalid_grant.
