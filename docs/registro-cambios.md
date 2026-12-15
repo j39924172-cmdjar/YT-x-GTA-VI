@@ -490,3 +490,4 @@
 - 15/12 17:48 UTC · Repaso canal: 21 subs, 33.897 vistas (+0). Oficina: canal v102, publicar v128.
 - 15/12 17:53 UTC · Preproducción: lote 4/4 sin cambios. Agenda v65.
 - 15/12 19:17 UTC · Ford: hueco largo miércoles 16/12 18:00 (Largo 05 ya producido). invalid_grant; código TSN-KMG-XFDV enviado.
+- 15/12 19:47 UTC · Código TSN-KMG-XFDV caducado sin aprobar; sigue invalid_grant.
