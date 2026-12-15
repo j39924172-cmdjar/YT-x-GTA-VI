@@ -487,3 +487,4 @@
 - 15/12 13:17 UTC · Ford: hueco martes 15/12 18:30. invalid_grant; código LKNH-WZZK enviado.
 - 15/12 13:47 UTC · Código LKNH-WZZK caducado sin aprobar; sigue invalid_grant.
 - 15/12 14:53 UTC · Preproducción: lote 4/4 sin cambios. Agenda v64.
+- 15/12 17:48 UTC · Repaso canal: 21 subs, 33.897 vistas (+0). Oficina: canal v102, publicar v128.
