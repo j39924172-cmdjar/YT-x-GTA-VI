@@ -34,3 +34,4 @@ Estado: preproducción · Fecha: 10/12/2026 · Idea 129 del banco · Formato: ¿
 - ✓ El giro se refuerza: ya son 3 medios (Sirus Gaming, Playday, GTABoom) los que dicen que el 8/12 dejó de funcionar. Sigue sin estar en las notas oficiales → mantener «players testing it say… Rockstar never said a thing».
 - ✓ Encaja como serie de dinero con el 36 «Too Broke» (1.000 visualizaciones en 6 h): candidato a producir antes que los demás.
 - Repaso 12/12: PowerUp Gaming (09/12) dice que aún se duplican bolsas en maleteros tras el parche. 🟡 una sola fuente: no cambiar la voz; revisar antes de montar.
+- Repaso 15/12: Player.One («Money Glitch Patched in December Update») y DLCompare confirman que el 8/12 quitó la duplicación; Rockstar no lo nombra en las notas → el giro pasa a ✅ (2 medios). La voz ya lo dice bien.
