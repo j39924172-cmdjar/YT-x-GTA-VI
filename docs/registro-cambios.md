@@ -499,3 +499,4 @@
 - 16/12 11:48 UTC · Repaso del canal (Taison): 33.897 visualizaciones (+0), 21 suscriptores; canal v105, publicar v131.
 - 16/12 11:53 UTC · Preproducción: lote 4/4 (28, 39, 41, 42) sin cambios; agenda v68.
 - 16/12 13:20 UTC · Ford: hueco largo mié 16/12 18:00; permiso caducado (invalid_grant), código nuevo enviado a Adam (30 min).
+- 16/12 13:50 UTC · Ford: el código CPX-CVB-FKJC caducó sin aprobar; Largo 05 sigue sin subir.
