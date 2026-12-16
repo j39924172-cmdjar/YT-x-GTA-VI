@@ -501,3 +501,4 @@
 - 16/12 13:20 UTC · Ford: hueco largo mié 16/12 18:00; permiso caducado (invalid_grant), código nuevo enviado a Adam (30 min).
 - 16/12 13:50 UTC · Ford: el código CPX-CVB-FKJC caducó sin aprobar; Largo 05 sigue sin subir.
 - 16/12 14:53 UTC · Preproducción: lote 4/4 sin cambios; agenda v69.
+- 16/12 17:48 UTC · Repaso del canal: 33.897 visualizaciones (+0), 21 suscriptores; canal v106, publicar v132.
