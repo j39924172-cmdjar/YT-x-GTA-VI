@@ -493,3 +493,4 @@
 - 15/12 19:47 UTC · Código TSN-KMG-XFDV caducado sin aprobar; sigue invalid_grant.
 - 15/12 20:53 UTC · Preproducción: lote 4/4 sin cambios. Agenda v66.
 - 15/12 23:48 UTC · Repaso canal: 21 subs, 33.897 vistas (+0). Oficina: canal v103, publicar v129.
+- 16/12 05:48 UTC · Repaso canal: 21 subs, 33.897 vistas (+0). Oficina: canal v104, publicar v130.
