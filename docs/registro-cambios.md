@@ -495,3 +495,4 @@
 - 15/12 23:48 UTC · Repaso canal: 21 subs, 33.897 vistas (+0). Oficina: canal v103, publicar v129.
 - 16/12 05:48 UTC · Repaso canal: 21 subs, 33.897 vistas (+0). Oficina: canal v104, publicar v130.
 - 16/12 08:53 UTC · Preproducción: lote 4/4 sin cambios. Agenda v67.
+- 16/12 09:23 UTC · Investigación diaria: ideas 154-157 (gafas, hombre inmortal, almacén Black Eagle, largo GTA 6 Online). Recomendadas: gafas + almacén. Bulos X: «no habrá online», «hype -90%». Oficina: referentes v26, largos v26, virales v29, investigacion v61, tendencias v30.
