@@ -504,3 +504,4 @@
 - 16/12 17:48 UTC · Repaso del canal: 33.897 visualizaciones (+0), 21 suscriptores; canal v106, publicar v132.
 - 16/12 17:53 UTC · Preproducción: lote 4/4 sin cambios; agenda v70.
 - 16/12 19:20 UTC · Ford: hueco Short jue 17/12 00:30; permiso caducado, código nuevo enviado a Adam (30 min). El hueco del Largo 05 (mié 18:00) pasó sin subir.
+- 16/12 19:50 UTC · Ford: el código XFR-TJH-ZHHZ caducó sin aprobar; nada subido.
