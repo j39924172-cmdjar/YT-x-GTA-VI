@@ -498,3 +498,4 @@
 - 16/12 09:23 UTC · Investigación diaria: ideas 154-157 (gafas, hombre inmortal, almacén Black Eagle, largo GTA 6 Online). Recomendadas: gafas + almacén. Bulos X: «no habrá online», «hype -90%». Oficina: referentes v26, largos v26, virales v29, investigacion v61, tendencias v30.
 - 16/12 11:48 UTC · Repaso del canal (Taison): 33.897 visualizaciones (+0), 21 suscriptores; canal v105, publicar v131.
 - 16/12 11:53 UTC · Preproducción: lote 4/4 (28, 39, 41, 42) sin cambios; agenda v68.
+- 16/12 13:20 UTC · Ford: hueco largo mié 16/12 18:00; permiso caducado (invalid_grant), código nuevo enviado a Adam (30 min).
