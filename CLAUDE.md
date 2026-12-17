@@ -1,5 +1,7 @@
 # CLAUDE.md — VICECITY DAYS TV
 
+> ⏸️ **PROYECTO EN PAUSA desde el 17/12/2026 (decisión de Adam).** Las 4 rutinas automáticas (repaso del canal, preproducción, investigación diaria y fábrica Ford) están desactivadas. No investigues, produzcas, subas ni toques la oficina hasta que Adam dé la señal para volver.
+
 **Lee primero `docs/vicecity-estado.md`.** Es la FUENTE DE VERDAD del proyecto (documento maestro de Antonio).
 Si algo de este repositorio lo contradice, manda el documento maestro. Si ves una forma mejor de hacer algo
 o algo no se puede aplicar, avisa a Antonio ANTES de cambiarlo.

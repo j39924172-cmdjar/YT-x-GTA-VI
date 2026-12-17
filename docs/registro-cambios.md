@@ -512,3 +512,4 @@
 - 17/12 09:23 UTC · Investigación diaria: ideas 158-161 (cámara del turista, Electric Fang, perro fiel 🟡, LARGO Ultimate Edition); recomendadas cámara y Electric Fang; bulos: PC 25/12 y retraso al 17/12. Oficina: referentes v27, largos v27, virales v30, investigacion v62, tendencias v31.
 - 17/12 11:48 UTC · Repaso del canal: 33.897 visualizaciones (+0), 21 suscriptores; canal v109, publicar v135.
 - 17/12 11:53 UTC · Preproducción: lote 4/4 sin cambios (🔥 28 7,7 · 41 7,0 · 42 6,4); agenda v73.
+- 17/12 12:05 UTC · ⏸️ **PROYECTO EN PAUSA (Adam).** Desactivadas las 4 rutinas: repaso del canal (trig_017hV7…), preproducción (trig_016LhT…), investigación diaria (trig_01KUgB…) y fábrica Ford (trig_01QFrk…). Nada de producir ni subir hasta que Adam dé la señal. Para volver: reactivar esas 4 rutinas (enabled=true) y pedir un permiso nuevo de YouTube. Pendiente al volver: Shorts 40, 38, 37 y 35 y Largo 05 (borrador).
